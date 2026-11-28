@@ -4,3 +4,10 @@
 
 /* Consulta por fecha: búsqueda e institución arriba; año, mes y día abajo. */
 .dof-filters{grid-template-columns:repeat(6,minmax(0,1fr))}.dof-filters label{grid-column:span 2;min-width:0}.dof-filters label:first-child{grid-column:span 4}.dof-filters input,.dof-filters select{box-sizing:border-box}.dof-filters select:disabled{background:#f2f5f8;color:var(--dof-muted)}@media(max-width:650px){.dof-filters{grid-template-columns:1fr}.dof-filters label,.dof-filters label:first-child{grid-column:auto}}
+
+/* Paginación común del Monitor, catálogo y Observatorio. */
+.dof-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dof-pagination{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0}
+.dof-pagination .dof-button:disabled{opacity:.55;cursor:default}
+.dof-page-indicator{font-weight:650;color:var(--dof-muted);text-align:center;font-size:14px}
+@media(max-width:650px){.dof-cards{grid-template-columns:1fr}.dof-pagination{gap:8px}.dof-pagination .dof-button{padding:9px 12px}}
