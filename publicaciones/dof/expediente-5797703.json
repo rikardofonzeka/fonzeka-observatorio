@@ -1,0 +1,101 @@
+{
+  "codigo_dof": "5797703",
+  "fecha_dof": "2026-09-02",
+  "institucion": "SENER",
+  "titulo": "SENER amplía el registro de almacenamiento hasta octubre y mantiene el cierre de generación",
+  "tema": "Calendario de proyectos estratégicos de generación y almacenamiento",
+  "resumen": "SENER distingue los calendarios de registro y solicitud de estudios: mantiene el cierre de generación el 2 de septiembre de 2026 y amplía hasta el 30 de octubre de 2026 el correspondiente a almacenamiento.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5797703",
+  "tipo": "Acuerdo modificatorio de convocatoria",
+  "contexto": "La convocatoria original del 15 de mayo fijaba la etapa 2 del 25 de mayo al 25 de agosto; el 26 de mayo se movió al 2 de junio–2 de septiembre; el 10 de julio se mantuvo esa ventana y se precisaron las reglas y etapas de evaluación.",
+  "cambio": "La tercera modificación solo cambia la columna temporal de la etapa 2: conserva la ventana de generación del 2 de junio al 2 de septiembre y extiende la de almacenamiento del 2 de junio al 30 de octubre. Las demás disposiciones aplicables de la convocatoria y sus modificaciones previas se conservan.",
+  "alcance": "Comprende proyectos estratégicos de generación renovable y almacenamiento no asociado en los supuestos de elegibilidad establecidos, bajo esquemas de asociación con CFE. La etapa 2 es registro de interés y solicitud de estudios a través de VUPE, no otorgamiento de permiso.",
+  "vigencia": "confirmada · 2026-09-02 · Mismo día de publicación.",
+  "actores": [
+    "Secretaría de Energía · Emite la convocatoria.",
+    "Personas interesadas · Si presentan proyectos comprendidos.",
+    "Centro Nacional de Control de Energía · Participa en estudios de interconexión o conexión.",
+    "Comisión Federal de Electricidad · En esquemas de asociación previstos.",
+    "Comisión Nacional de Energía · Evalúa y resuelve las solicitudes de permiso conforme a la normativa."
+  ],
+  "analisis": [
+    {
+      "titulo": "Modificación normativa",
+      "texto": "La convocatoria original estableció la etapa 2 entre el 25 de mayo y el 25 de agosto de 2026. [F2 Numeral 17.1, etapa 2]\n\nLa primera modificación desplazó el registro al 2 de junio–2 de septiembre de 2026. [F3 Resolutivo primero]\n\nLa segunda modificación conservó las fechas de registro y precisó etapas, criterios y procedimiento; estableció su carácter secuencial salvo excepciones. [F4 Numerales 6.2 y 17.1]\n\nEl cambio entra en vigor el día de publicación, 2 de septiembre de 2026. [F1 Transitorio único]",
+      "fuentes": [
+        "F2",
+        "F3",
+        "F4",
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Gestión del proyecto",
+      "texto": "La tercera modificación conserva el cierre de generación el 2 de septiembre de 2026. [F1 Etapa 2; F4 Etapa 2]\n\nSolo el plazo de almacenamiento se amplía hasta el 30 de octubre de 2026. [F1 Etapa 2; F4 Etapa 2]\n\nLa etapa 2 exige registro de manifestación de interés y solicitud de estudios aplicables mediante VUPE. [F4 Numeral 17.1, etapa 2]\n\nLa ampliación no concede permisos ni formaliza asociaciones; permanecen los requisitos y decisiones posteriores que correspondan. [F1 Resolutivo primero; F4 Numerales 6.2, 8.1, 17.1]",
+      "fuentes": [
+        "F1",
+        "F4"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas interesadas",
+      "accion": "Registrar interés y presentar solicitud de estudios en el calendario aplicable mediante VUPE.",
+      "tipo": "Obligación",
+      "condicion": "Si participa en la convocatoria.",
+      "momento": "Generación: hasta 2 de septiembre; almacenamiento: hasta 30 de octubre de 2026.",
+      "evidencia": "Acuses correspondientes.",
+      "fuentes": [
+        "F1",
+        "F4"
+      ]
+    },
+    {
+      "interesado": "Personas interesadas",
+      "accion": "Separar el registro de la autorización y verificar las condiciones de etapas posteriores.",
+      "tipo": "Verificación",
+      "condicion": "Si continúa el procedimiento.",
+      "momento": "Tras registro y durante evaluación.",
+      "evidencia": "Actos de evaluación, permiso e instrumentos aplicables.",
+      "fuentes": [
+        "F4",
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Tercera modificación a la convocatoria de proyectos estratégicos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5797703",
+      "localizador": "Encabezado, fundamento y firma; Resolutivo primero, etapa 2; Resolutivo primero; Considerandos; Resolutivo primero y transitorio único; Transitorio Único; Considerando primero; Etapa 2; Transitorio único"
+    },
+    {
+      "id": "F2",
+      "titulo": "Convocatoria original de proyectos estratégicos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5787666",
+      "localizador": "Numeral 17.1; Numerales 1.2 y 1.2.1; Numeral 17.1, etapa 2"
+    },
+    {
+      "id": "F3",
+      "titulo": "Primera modificación a la convocatoria",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788508",
+      "localizador": "Resolutivos primero y segundo; Resolutivo primero"
+    },
+    {
+      "id": "F4",
+      "titulo": "Segunda modificación a la convocatoria",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5793261",
+      "localizador": "Numeral 17.1, etapa 2; Numeral 17.1; Numerales 1, 17.1; Numerales 6.2, 8.1 y 17.1; Resolutivo primero; numeral 17.1; Numerales 6.2 y 17.1; Etapa 2; Numerales 6.2, 8.1, 17.1"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-09-02. El expediente no incorpora información posterior a ese día.",
+    "Se reconstruye la cadena normativa y el calendario aplicable a la etapa 2 hasta el 2 de septiembre de 2026; no se presenta una transcripción consolidada ni se incorporan hechos posteriores.",
+    "El plazo de almacenamiento es previsto al corte histórico, no prueba de recepción o ejecución.",
+    "No se incluyen detalles técnicos de infraestructura ni se presume autorización de proyectos.",
+    "Al corte histórico, la generación conserva su cierre previsto para el propio día de publicación; el almacenamiento dispone de una ventana posterior. La continuación depende del cumplimiento de etapas y actos de las autoridades competentes; la extensión no equivale a permiso, contrato ni adjudicación."
+  ],
+  "pdf_oficial": null
+}
