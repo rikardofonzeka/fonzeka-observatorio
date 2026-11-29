@@ -1,0 +1,70 @@
+{
+  "codigo_dof": "5787304",
+  "fecha_dof": "2026-05-13",
+  "institucion": "SENER",
+  "titulo": "Delegación de facultades en áreas de impacto social y consulta previa",
+  "tema": "Impacto social, consulta previa y ocupación superficial",
+  "resumen": "SENER delegó facultades del artículo 64 de su Reglamento Interior en coordinaciones y subdirecciones de la Dirección General de Impacto Social, Consulta Previa y Ocupación Superficial. La delegación no impide el ejercicio directo por la autoridad superior.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5787304&fecha=13/05/2026",
+  "tipo": "Acuerdo delegatorio",
+  "contexto": "El acuerdo se apoya en la facultad de delegación de la titular de SENER y en la estructura formalizada por los manuales general y específico publicados en abril y mayo de 2026.",
+  "cambio": "Autoriza a áreas de consulta previa, impacto social y justicia energética, y apoyo normativo y ocupación superficial a ejercer y documentar grupos específicos de atribuciones reglamentarias.",
+  "alcance": "Es una redistribución interna del ejercicio de facultades; los actos concretos deben identificar persona competente, atribución delegada, fundamento y expediente. No altera por sí solo derechos o resoluciones particulares.",
+  "vigencia": "confirmada · 2026-05-14 · Día siguiente a la publicación en el Diario Oficial",
+  "actores": [
+    "Secretaría de Energía · Autoridad delegante que conserva ejercicio directo.",
+    "Áreas delegadas de la Dirección General · Sólo para las fracciones asignadas en cada resolutivo.",
+    "Promoventes, comunidades y terceros · Sujetos de actos particulares emitidos con fundamento en la delegación."
+  ],
+  "analisis": [
+    {
+      "titulo": "Delegación de facultades",
+      "texto": "Se delegan facultades diferenciadas en tres grupos de áreas adscritas a la Dirección General. [F1 Resolutivos primero a tercero]\n\nLas áreas delegadas pueden realizar actos y suscribir documentos necesarios dentro de las fracciones asignadas. [F1 Resolutivos primero a tercero]\n\nLa delegación es sin perjuicio del ejercicio directo por la autoridad superior. [F1 Resolutivos primero a tercero]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Vigencia",
+      "texto": "El acuerdo entra en vigor el 14 de mayo de 2026. [F1 Transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Áreas delegadas de la Dirección General",
+      "accion": "Verificar en cada acto que la fracción reglamentaria esté comprendida en el resolutivo correspondiente y documentar la cadena de competencia.",
+      "tipo": "Verificación",
+      "condicion": "Antes de ejercer o firmar una facultad delegada.",
+      "momento": "Desde el 14 de mayo de 2026.",
+      "evidencia": "Acuerdo, artículo 64, nombramiento, firma y expediente.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial del acuerdo delegatorio",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5787304",
+      "localizador": "Encabezado, fundamento y firma de la Secretaria de Energía; Resolutivos primero a tercero; Considerandos sobre LOAPF, Reglamento Interior y manuales; Resolutivos primero, segundo y tercero; Considerandos y resolutivos; Resolutivos primero a tercero y transitorio único; Transitorio único; Considerandos finales"
+    },
+    {
+      "id": "F2",
+      "titulo": "Documento oficial descargable del acuerdo",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5787304",
+      "localizador": "Documento oficial de respaldo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-13. El expediente no incorpora información posterior a ese día.",
+    "No se usaron hechos posteriores al 13 de mayo de 2026.",
+    "No se atribuyen facultades distintas de las fracciones expresamente citadas.",
+    "El texto HTML y el DOC oficiales fueron leídos íntegramente; no se evaluaron expedientes particulares.",
+    "Desde su vigencia, las áreas delegadas pueden realizar actos y suscribir documentos dentro del catálogo asignado, sin desplazar el ejercicio directo de la titular ni ampliar el artículo 64."
+  ],
+  "pdf_oficial": null
+}
