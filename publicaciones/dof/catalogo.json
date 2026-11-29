@@ -81,6 +81,15 @@
       "codigo_dof": "5798117",
       "fecha_dof": "2026-09-08",
       "institucion": "SENER"
+    },
+    {
+      "fecha_dof": "2026-09-07",
+      "url_oficial": "https://sidof.segob.gob.mx/notas/5798065",
+      "titulo": "Plan rector de desarrollo del sector hidrocarburos a quince años",
+      "tema": "Planeación del sector hidrocarburos",
+      "resumen": "SENER emite el PLADESHi, instrumento rector de planeación a quince años que integra diagnóstico sectorial, escenarios 2025-2039 y programas de desarrollo y modernización. La planeación es vinculante en el marco normativo referido; las previsiones del plan no constituyen por sí mismas permisos individuales.",
+      "institucion": "SENER",
+      "codigo_dof": "5798065"
     }
   ]
 }
