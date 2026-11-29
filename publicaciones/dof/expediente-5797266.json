@@ -1,0 +1,83 @@
+{
+  "codigo_dof": "5797266",
+  "fecha_dof": "2026-08-27",
+  "institucion": "SENER",
+  "titulo": "Organización y mandato institucional del Instituto Mexicano del Petróleo",
+  "tema": "Gobernanza institucional del IMP",
+  "resumen": "El Estatuto define al IMP como organismo público descentralizado y centro público de investigación, y establece un objeto que integra investigación, desarrollo tecnológico, formación, servicios y comercialización con un mandato sobre hidrocarburos y transición energética sostenible.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5797266",
+  "tipo": "Estatuto Orgánico",
+  "contexto": "El instrumento organiza al IMP dentro del sector coordinado por la Secretaría de Energía y sustituye el Estatuto aprobado en 2024. El texto íntegro contiene 28 artículos, distribuye facultades generales y específicas y establece órganos de gobierno, vigilancia, suplencias e interpretación.",
+  "cambio": "El objeto institucional abarca la cadena de hidrocarburos y la transición energética, y el gobierno corresponde al Consejo de Administración y a la Dirección General dentro de sus competencias.",
+  "alcance": "Rige la organización interna del IMP; no acredita por sí solo obligaciones operativas para empresas externas.",
+  "vigencia": "prevista · 2026-08-28 · Día siguiente a la publicación; era posterior al corte.",
+  "actores": [
+    "Instituto Mexicano del Petróleo · Entidad regida por el Estatuto.",
+    "Consejo de Administración del IMP · Órgano de gobierno.",
+    "Dirección General del IMP · Responsable de dirección y administración.",
+    "Unidades administrativas del IMP · Sujetas al articulado pendiente de verificación integral."
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza institucional",
+      "texto": "El IMP es organismo público descentralizado, centro público de investigación y entidad sectorizada a SENER. [F1 Artículo 1]\n\nEl Consejo de Administración y la Dirección General dirigen y administran al Instituto. [F1 Artículo 6]\n\nEl Estatuto entra en vigor al día siguiente de su publicación y abroga el Estatuto aprobado en 2024. [F1 Transitorios Primero y Segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Mandato estratégico",
+      "texto": "Su objeto combina investigación, desarrollo, formación, servicios y comercialización con hidrocarburos y transición energética. [F1 Artículo 2]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Atribuciones por unidad",
+      "texto": "El Estatuto establece una estructura de diez componentes encabezada por la Dirección General y distribuye facultades generales y específicas entre sus unidades administrativas. [F1 Artículos 7 y 15 a 24]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Instituto Mexicano del Petróleo",
+      "accion": "Alinear instrumentos internos y procesos al nuevo Estatuto.",
+      "tipo": "Verificación",
+      "condicion": "Tras la entrada en vigor.",
+      "momento": "Desde el 28 de agosto de 2026.",
+      "evidencia": "Normateca, manuales y actos internos.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Consejo de Administración del IMP",
+      "accion": "Aprobar y mantener alineados el Manual de Organización General, la normativa interna y el Programa de Cumplimiento Legal.",
+      "tipo": "Verificación",
+      "condicion": "Dentro de las atribuciones indelegables del Consejo.",
+      "momento": "Durante la implementación y actualización del marco interno.",
+      "evidencia": "Acuerdos del Consejo, manual y programa vigentes.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Estatuto Orgánico del Instituto Mexicano del Petróleo",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5797266",
+      "localizador": "Encabezado y denominación; Artículos 1 y 2; Artículos 1 a 28; Transitorios Primero y Segundo; Artículos 2 y 6; Artículos 1, 2 y 6; Artículos 7 a 28; Transitorios; Transitorio Primero; Transitorio Segundo; Artículo 1; Artículo 2; Artículo 6; Transitorios Primero y Segundo; Artículos 7 y 15 a 24"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-08-27. El expediente no incorpora información posterior a ese día.",
+    "La revisión documental no acredita la implementación efectiva de la nueva estructura.",
+    "No se atribuyen obligaciones externas a terceros sin disposición expresa.",
+    "La entrada en vigor del 28 de agosto de 2026 era futura respecto del corte histórico del 27 de agosto.",
+    "El IMP debe alinear su estructura, manuales, delegaciones, controles y procesos al nuevo Estatuto. La revisión integral confirma la distribución de atribuciones entre el Consejo, la Dirección General y las unidades administrativas, sin acreditar por sí misma la implementación efectiva de esos cambios."
+  ],
+  "pdf_oficial": null
+}
