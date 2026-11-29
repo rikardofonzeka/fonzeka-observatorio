@@ -1,0 +1,83 @@
+{
+  "codigo_dof": "5798361",
+  "fecha_dof": "2026-09-10",
+  "institucion": "SENER",
+  "titulo": "Recalendarización de permisos e interconexión de generación",
+  "tema": "Permisos de generación e interconexión prioritarios",
+  "resumen": "SENER modifica las etapas 8 a 17 del calendario de la Segunda Convocatoria y ajusta la entrega de información, aprobación y notificación de permisos.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5798361",
+  "tipo": "Acuerdo modificatorio de convocatoria",
+  "contexto": "La convocatoria comprende proyectos nuevos de generación de 0.7 MW o más; el ajuste responde al volumen de registros y al tiempo requerido para el análisis.",
+  "cambio": "Se recorren fechas hasta el 13 de noviembre de 2026; CNE revisa entre el 4 y 5 de noviembre y notifica permisos aprobados el 9 de noviembre.",
+  "alcance": "Aplica a solicitudes comprendidas en la Segunda Convocatoria.",
+  "vigencia": "confirmada · 2026-09-10 · Mismo día de publicación.",
+  "actores": [
+    "Secretaría de Energía · Coordina y entrega información.",
+    "Personas solicitantes · Si participan en la convocatoria.",
+    "Comisión Nacional de Energía · Revisa, aprueba y notifica.",
+    "Centro Nacional de Control de Energía · Participa en estudios e información."
+  ],
+  "analisis": [
+    {
+      "titulo": "Calendario regulatorio",
+      "texto": "Se modifican fechas de las etapas 8 a 17. [F1 Resolutivo Único]\n\nSENER y CENACE deben entregar información a CNE a más tardar el 28 de octubre de 2026. [F1 Numeral 8.2]\n\nCNE debe resolver entre el 4 y 5 de noviembre y notificar permisos aprobados el 9 de noviembre. [F1 Numerales 9.1 y 9.2]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Gestión de solicitudes",
+      "texto": "Se modifican fechas de las etapas 8 a 17. [F1 Resolutivo Único]\n\nCNE debe resolver entre el 4 y 5 de noviembre y notificar permisos aprobados el 9 de noviembre. [F1 Numerales 9.1 y 9.2]\n\nEl calendario no implica aprobación automática. [F1 Etapas 14 y 16]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Interconexión",
+      "texto": "SENER y CENACE deben entregar información a CNE a más tardar el 28 de octubre de 2026. [F1 Numeral 8.2]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Verificar etapa y conservar notificaciones.",
+      "tipo": "Verificación",
+      "condicion": "Si participa.",
+      "momento": "Durante el calendario.",
+      "evidencia": "Acuses y título notificado.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Entregar información a CNE.",
+      "tipo": "Obligación",
+      "condicion": "Dentro del proceso.",
+      "momento": "A más tardar el 28 de octubre.",
+      "evidencia": "Oficio de entrega.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Cuarta modificación a la Segunda Convocatoria",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5798361",
+      "localizador": "Encabezado, fundamento y firma; Resolutivo Único; Considerandos 4 a 6; Calendario y numerales 9.1 y 9.2; Considerando 4; Transitorio Único; Considerando 4 y Resolutivo Único; Numeral 8.2; Numerales 9.1 y 9.2; Etapas 14 y 16"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-09-10. El expediente no incorpora información posterior a ese día.",
+    "No se revisó el texto consolidado de la convocatoria.",
+    "El calendario no acredita aprobación.",
+    "No se incluyen detalles técnicos sensibles.",
+    "El acuerdo modifica el calendario, no garantiza aprobación; debe conservarse el expediente y la notificación oficial."
+  ],
+  "pdf_oficial": null
+}
