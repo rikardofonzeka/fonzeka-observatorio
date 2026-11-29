@@ -1,0 +1,93 @@
+{
+  "codigo_dof": "5796405",
+  "fecha_dof": "2026-08-17",
+  "institucion": "SENER",
+  "titulo": "Requisito de Certificados de Energías Limpias para 2025 y 2026",
+  "tema": "Certificados de Energías Limpias",
+  "resumen": "La Secretaría de Energía mantiene en 13.9% el requisito de adquisición de Certificados de Energías Limpias para cada uno de los periodos de obligación 2025 y 2026.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5796405",
+  "tipo": "Acuerdo",
+  "contexto": "El Acuerdo se apoya en la Ley del Sector Eléctrico y la Ley de Planeación y Transición Energética, y vincula el requisito al consumo de Centros de Carga y a la política de transición energética.",
+  "cambio": "Se fija 13.9% tanto para 2025 como para 2026 y se prevé que los requisitos de 2027, 2028 y 2029 se determinen en un instrumento posterior.",
+  "alcance": "El porcentaje se dirige a sujetos obligados a adquirir CEL en función de la energía consumida en sus Centros de Carga. El Acuerdo no determina precios ni volúmenes individuales.",
+  "vigencia": "confirmada · 2026-08-17 · Publicación en el Diario Oficial de la Federación.",
+  "actores": [
+    "Secretaría de Energía · Emite el Acuerdo y deberá determinar los requisitos de 2027 a 2029.",
+    "Sujetos obligados a adquirir Certificados de Energías Limpias · En la proporción aplicable al consumo de sus Centros de Carga para 2025 y 2026.",
+    "Comisión Nacional de Energía · Emite CEL y brinda apoyo técnico conforme al marco citado."
+  ],
+  "analisis": [
+    {
+      "titulo": "Requisito regulatorio",
+      "texto": "El requisito de adquisición de CEL es 13.9% para 2025 y 13.9% para 2026. [F1 Artículo Único y tabla]\n\nEl Acuerdo entra en vigor el día de su publicación. [F1 Transitorio Primero]\n\nLos requisitos de 2027, 2028 y 2029 deberán determinarse y publicarse en otro instrumento. [F1 Transitorio Segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Cumplimiento comercial",
+      "texto": "El requisito de adquisición de CEL es 13.9% para 2025 y 13.9% para 2026. [F1 Artículo Único y tabla]\n\nEl Acuerdo no establece precios ni costos unitarios de CEL. [F1 Artículo Único]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Planeación energética",
+      "texto": "Los requisitos de 2027, 2028 y 2029 deberán determinarse y publicarse en otro instrumento. [F1 Transitorio Segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Sujetos obligados a adquirir Certificados de Energías Limpias",
+      "accion": "Determinar la base de consumo aplicable y documentar el cumplimiento del 13.9%.",
+      "tipo": "Obligación",
+      "condicion": "Si tiene calidad de sujeto obligado en 2025 o 2026.",
+      "momento": "En cada periodo conforme al régimen aplicable.",
+      "evidencia": "Consumo, CEL adquiridos y constancias.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Determinar y publicar los requisitos de 2027 a 2029.",
+      "tipo": "Obligación",
+      "condicion": "Con base en la metodología que emita la Secretaría.",
+      "momento": "Mediante instrumento posterior.",
+      "evidencia": "Publicación en el DOF.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Sujetos obligados a adquirir Certificados de Energías Limpias",
+      "accion": "Separar el porcentaje normativo de cualquier estimación de costo.",
+      "tipo": "Verificación",
+      "condicion": "Al preparar análisis comercial.",
+      "momento": "Antes de decisiones económicas.",
+      "evidencia": "Supuestos y precios documentados.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo de requisitos de CEL para 2025 y 2026",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5796405",
+      "localizador": "Encabezado, fundamento y firma; Artículo Único y tabla; Considerandos y fundamento; Artículo Único; Transitorio Segundo; Considerandos; Artículo Único; Transitorio Primero; Fundamento y considerandos; Transitorio Segundo; Artículo Único"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-08-17. El expediente no incorpora información posterior a ese día.",
+    "No fija precios de CEL ni costos individuales.",
+    "No se calculan volúmenes sin datos de consumo.",
+    "Los requisitos de 2027 a 2029 no se suponen al corte.",
+    "Cada sujeto obligado debe identificar su base de consumo y documentar la adquisición correspondiente al 13.9% en ambos periodos. No se infiere un costo específico ni requisitos de años posteriores."
+  ],
+  "pdf_oficial": null
+}
