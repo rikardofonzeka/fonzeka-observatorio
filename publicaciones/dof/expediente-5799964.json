@@ -1,0 +1,125 @@
+{
+  "codigo_dof": "5799964",
+  "fecha_dof": "2026-09-30",
+  "institucion": "CNE",
+  "titulo": "Excepción temporal a la metodología de transmisión para permisos legados en migración",
+  "tema": "Excepción temporal de cargos de transmisión durante la migración de permisos legados",
+  "resumen": "La CNE modifica los Transitorios Tercero y Cuarto de la metodología de transmisión publicada el 18 de junio de 2026. Establece una excepción condicionada para determinadas personas permisionarias que participen en la migración voluntaria, con ventana máxima del 19 de octubre de 2026 al 6 de octubre de 2028, y precisa causas de terminación y el régimen de cobro posterior.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5799964",
+  "tipo": "Acuerdo modificatorio",
+  "contexto": "La metodología de junio de 2026 actualizó el cargo aplicable a contratos de interconexión y convenios de transmisión celebrados bajo la ley anterior. El acto del 30 de septiembre ajusta únicamente la excepción asociada al procedimiento de migración voluntaria y expedita; no sustituye la fórmula general del cargo.",
+  "cambio": "La excepción aplica a quienes tengan contrato y convenio vigentes e inicien la migración mediante manifestación de interés y solicitud. Surte efectos al día siguiente de cumplir ambas condiciones, nunca antes del 19 de octubre de 2026 ni retroactivamente. Puede terminar por no concluir la migración, entrada al Mercado Eléctrico Mayorista, vencimiento contractual o renuncia voluntaria.",
+  "alcance": "Comprende solo a personas permisionarias con centrales de generación, contrato de interconexión y convenio de transmisión vigentes celebrados al amparo de la Ley del Servicio Público de Energía Eléctrica, que además inicien el procedimiento de migración en los términos de los lineamientos de SENER.",
+  "vigencia": "confirmada · 2026-09-30 · Día de publicación en el Diario Oficial de la Federación.",
+  "actores": [
+    "Comisión Nacional de Energía · Regula la metodología, recibe renuncias y notifica actos que terminan la excepción.",
+    "Personas permisionarias con contratos y convenios legados · Si mantienen vigentes ambos instrumentos e inician la migración voluntaria y expedita.",
+    "Suministradora · Aplica el régimen de cobro que corresponda según la excepción y sus efectos.",
+    "Secretaría de Energía · Emite los lineamientos que rigen el procedimiento de migración.",
+    "Centro Nacional de Control de Energía · Interviene en el estatus de activos y operación en el Mercado Eléctrico Mayorista conforme al procedimiento aplicable."
+  ],
+  "analisis": [
+    {
+      "titulo": "Aplicabilidad transitoria",
+      "texto": "El acto entra en vigor el 30 de septiembre de 2026. [F1 Transitorio Único]\n\nLa excepción exige contrato de interconexión y convenio de transmisión vigentes, más el inicio formal del procedimiento mediante manifestación de interés y solicitud. [F1 Transitorio Tercero, fracciones I y II]\n\nLa excepción surte efectos al día siguiente de cumplirse ambas condiciones, sin inicio anterior al 19 de octubre de 2026 ni retroactividad. [F1 Transitorio Tercero, tercer párrafo]\n\nLa excepción concluye a más tardar el 6 de octubre de 2028 o antes si se actualiza una causa del Transitorio Cuarto. [F1 Transitorio Tercero, último párrafo; Transitorio Cuarto]\n\nLas causas de terminación incluyen no concluir la migración, habilitación e inicio en el mercado, vencimiento de instrumentos o renuncia voluntaria. [F1 Transitorio Cuarto, fracciones I-IV]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Régimen de cargos",
+      "texto": "Durante la excepción se mantiene el pago conforme a los contratos y a la metodología anterior. [F1 Transitorio Tercero, cuarto párrafo]\n\nTras notificación de la CNE, el régimen de pago cambia en el siguiente periodo de facturación. [F1 Transitorio Cuarto, último párrafo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Migración y evidencia",
+      "texto": "La excepción exige contrato de interconexión y convenio de transmisión vigentes, más el inicio formal del procedimiento mediante manifestación de interés y solicitud. [F1 Transitorio Tercero, fracciones I y II]\n\nLa excepción surte efectos al día siguiente de cumplirse ambas condiciones, sin inicio anterior al 19 de octubre de 2026 ni retroactividad. [F1 Transitorio Tercero, tercer párrafo]\n\nLas causas de terminación incluyen no concluir la migración, habilitación e inicio en el mercado, vencimiento de instrumentos o renuncia voluntaria. [F1 Transitorio Cuarto, fracciones I-IV]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Transición al mercado",
+      "texto": "Las causas de terminación incluyen no concluir la migración, habilitación e inicio en el mercado, vencimiento de instrumentos o renuncia voluntaria. [F1 Transitorio Cuarto, fracciones I-IV]\n\nTras notificación de la CNE, el régimen de pago cambia en el siguiente periodo de facturación. [F1 Transitorio Cuarto, último párrafo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas permisionarias con contratos y convenios legados",
+      "accion": "Verificar vigencia y alcance del contrato de interconexión y convenio de transmisión.",
+      "tipo": "Verificación",
+      "condicion": "Antes de invocar la excepción.",
+      "momento": "Al iniciar o revisar la migración.",
+      "evidencia": "Contratos y constancias vigentes.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas permisionarias con contratos y convenios legados",
+      "accion": "Conservar acuses de manifestación de interés y solicitud de migración.",
+      "tipo": "Obligación",
+      "condicion": "Para acreditar el inicio formal del procedimiento.",
+      "momento": "Al presentar cada trámite.",
+      "evidencia": "Acuses de la ventanilla aplicable.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas permisionarias con contratos y convenios legados",
+      "accion": "Aplicar el régimen de pago vigente durante la excepción y atender el cambio posterior a la notificación.",
+      "tipo": "Obligación",
+      "condicion": "Mientras se mantengan las condiciones y al actualizarse una causa de terminación.",
+      "momento": "En cada periodo de facturación.",
+      "evidencia": "Facturas, notificaciones y soporte contractual.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Notificar el acto que determine la actualización de una causa de terminación.",
+      "tipo": "Obligación",
+      "condicion": "Cuando se actualice alguno de los supuestos del Transitorio Cuarto.",
+      "momento": "Antes del cambio de régimen de pago.",
+      "evidencia": "Notificación oficial.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Suministradora",
+      "accion": "Comprobar el régimen aplicable antes de facturar.",
+      "tipo": "Verificación",
+      "condicion": "Para cada persona permisionaria potencialmente exceptuada.",
+      "momento": "En cada ciclo de facturación.",
+      "evidencia": "Contratos, acuses de migración y notificaciones de la CNE.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Modificación a la metodología de transmisión para permisos legados",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5799964",
+      "localizador": "Encabezado, fundamento, Acuerdo CT/8.SE/4-2026 y firma; Artículo Único; Transitorios Tercero y Cuarto modificados; Considerandos 7-20 y Artículo Único; Transitorios Tercero y Cuarto modificados; Transitorio Tercero modificado, fracciones I y II; Transitorio Único; Artículo Único; Considerandos 13-17; Transitorio Tercero, fracciones I y II; Transitorio Tercero, tercer párrafo; Transitorio Tercero, cuarto párrafo; Transitorio Tercero, último párrafo; Transitorio Cuarto; Transitorio Cuarto, fracciones I-IV; Transitorio Cuarto, último párrafo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-09-30. El expediente no incorpora información posterior a ese día.",
+    "Las fechas 19 de octubre de 2026 y 6 de octubre de 2028 son límites normativos futuros al corte, no hechos de ejecución confirmados.",
+    "La excepción no se presume: depende de contratos vigentes, manifestación de interés, solicitud de migración y ausencia de causas de terminación.",
+    "No se calculan cargos ni periodos de facturación de casos individuales.",
+    "No se exponen detalles operativos de sistemas, activos o infraestructura.",
+    "Durante la excepción, el cargo continúa conforme a los instrumentos vigentes y la metodología anterior. Cuando se actualice una causa de terminación y la CNE notifique el acto correspondiente, el pago bajo la nueva metodología o las tarifas del mercado comienza en el siguiente periodo de facturación. La aplicabilidad exige comprobar contratos, hitos de migración y notificaciones; no se presume por la sola intención de migrar."
+  ],
+  "pdf_oficial": null
+}
