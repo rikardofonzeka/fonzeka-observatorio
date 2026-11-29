@@ -1,0 +1,152 @@
+{
+  "codigo_dof": "5801164",
+  "fecha_dof": "2026-10-14",
+  "institucion": "CNE",
+  "titulo": "Criterios de vigencia para permisos de hidrocarburos del régimen anterior",
+  "tema": "Vigencia de permisos de hidrocarburos en transición regulatoria",
+  "resumen": "La CNE estableció criterios técnicos, económicos y regulatorios para fijar caso por caso la vigencia de títulos derivados de solicitudes presentadas bajo la Ley de Hidrocarburos y su reglamento abrogados que seguían sin resolución al entrar en vigor la Ley del Sector Hidrocarburos. Fija máximos diferenciados; no concede automáticamente el máximo ni altera títulos ya otorgados.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5801164",
+  "tipo": "Disposiciones Administrativas de Carácter General",
+  "contexto": "La nueva Ley del Sector Hidrocarburos abrogó la ley de 2014, pero ordenó tramitar solicitudes previas conforme al régimen vigente al presentarlas. El reglamento anterior permitía hasta treinta años y remitía a disposiciones generales. La CNE emitió estas reglas para expedientes transferidos de la extinta CRE y para cumplir sentencias firmes.",
+  "cambio": "La CNE debe evaluar seis factores: inversión y vida útil; complejidad de infraestructura; cumplimiento regulatorio del solicitante y, cuando proceda, de su grupo; mercado y región; retorno estimado; y riesgo. Cada resolución debe explicar los elementos valorados y justificar la vigencia.",
+  "alcance": "Solo comprende solicitudes ingresadas bajo el régimen abrogado y no resueltas antes de la nueva ley. Excluye solicitudes de la nueva ley y no regula prórrogas ordinarias. Los títulos previos conservan vigencia y condiciones; los nuevos títulos derivados de solicitudes antiguas quedan sujetos a supervisión y verificación del marco vigente.",
+  "vigencia": "prevista · 2026-10-15 · Día hábil siguiente a la publicación. La fecha 2026-10-15 es una precisión informativa derivada del Transitorio Primero; al corte 2026-10-14 aún no había ocurrido y no constituye un bloqueo editorial.",
+  "actores": [
+    "Comisión Nacional de Energía · Evalúa la solicitud, determina la vigencia y motiva la resolución.",
+    "Solicitantes del régimen abrogado con trámite pendiente · Solo si la solicitud anterior no estaba resuelta al entrar en vigor la nueva ley.",
+    "Personas permisionarias con título derivado de esas solicitudes · Sujetas a obligaciones, supervisión y verificación desde el otorgamiento.",
+    "Titulares de permisos previamente otorgados · Conservan vigencia y condiciones; no hay modificación automática.",
+    "Solicitantes bajo la Ley del Sector Hidrocarburos · Expresamente excluidos."
+  ],
+  "analisis": [
+    {
+      "titulo": "Transición regulatoria",
+      "texto": "Solo aplica a solicitudes del régimen abrogado pendientes al entrar en vigor la nueva ley. [F1 Artículos 1-2]\n\nEl permiso inicia el día hábil siguiente a aquel en que surta efectos la notificación. [F1 Artículo 7]\n\nLos títulos previos mantienen su vigencia y condiciones. [F1 Transitorios Tercero y Sexto]\n\nLas Disposiciones no regulan prórrogas ordinarias. [F1 Artículo 1, segundo párrafo; Transitorio Cuarto]\n\nLos títulos derivados de solicitudes antiguas quedan sujetos a supervisión y verificación del marco nuevo. [F1 Transitorio Quinto]\n\nEl Transitorio Primero preveía la entrada en vigor para el 15 de octubre de 2026; esta fecha posterior al corte se registra solo como precisión informativa. [F1 Transitorio Primero]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Implicaciones económicas",
+      "texto": "La CNE debe valorar seis criterios y motivar la vigencia en cada resolución. [F1 Artículo 3]\n\nLas vigencias máximas se diferencian por producto y actividad entre dos, quince, veinte y treinta años. [F1 Artículos 4-6]\n\nEl máximo por actividad no garantiza ese plazo; depende de evaluación y motivación individualizadas. [F1 Artículos 3-6]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Gestión de permisos",
+      "texto": "Solo aplica a solicitudes del régimen abrogado pendientes al entrar en vigor la nueva ley. [F1 Artículos 1-2]\n\nLa CNE debe valorar seis criterios y motivar la vigencia en cada resolución. [F1 Artículo 3]\n\nEl permiso inicia el día hábil siguiente a aquel en que surta efectos la notificación. [F1 Artículo 7]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Infraestructura",
+      "texto": "La CNE debe valorar seis criterios y motivar la vigencia en cada resolución. [F1 Artículo 3]\n\nLas vigencias máximas se diferencian por producto y actividad entre dos, quince, veinte y treinta años. [F1 Artículos 4-6]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes del régimen abrogado con trámite pendiente",
+      "accion": "Comprobar fecha de ingreso, fundamento y estado pendiente de la solicitud.",
+      "tipo": "Verificación",
+      "condicion": "Antes de invocar estas Disposiciones.",
+      "momento": "Al revisar el expediente.",
+      "evidencia": "Acuse y constancia de estado.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes del régimen abrogado con trámite pendiente",
+      "accion": "Integrar evidencia de los seis criterios de evaluación.",
+      "tipo": "Recomendación",
+      "condicion": "Cuando correspondan a la solicitud.",
+      "momento": "Antes de la resolución.",
+      "evidencia": "Documentación técnica, económica y regulatoria.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Motivar los criterios y la vigencia en la resolución.",
+      "tipo": "Obligación",
+      "condicion": "Al resolver una solicitud comprendida.",
+      "momento": "En la resolución.",
+      "evidencia": "Resolución fundada y motivada.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas permisionarias con título derivado de esas solicitudes",
+      "accion": "Verificar cuándo surtió efectos la notificación antes de computar vigencia.",
+      "tipo": "Verificación",
+      "condicion": "Si se otorga el permiso.",
+      "momento": "Al recibir la notificación.",
+      "evidencia": "Constancia de notificación y título.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Titulares de permisos previamente otorgados",
+      "accion": "No asumir modificación automática de un título previo.",
+      "tipo": "Verificación",
+      "condicion": "Si el permiso fue otorgado antes de las Disposiciones.",
+      "momento": "En la revisión de vigencia.",
+      "evidencia": "Título y modificaciones notificadas.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas permisionarias con título derivado de esas solicitudes",
+      "accion": "Cumplir supervisión y verificación aplicables.",
+      "tipo": "Obligación",
+      "condicion": "Si se otorga título derivado de solicitud anterior.",
+      "momento": "Desde el otorgamiento.",
+      "evidencia": "Título y constancias regulatorias.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Disposiciones para determinar vigencias de permisos del reglamento abrogado",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5801164",
+      "localizador": "Encabezado, fundamento, Acuerdo CT/18.SO/40-2026 y firma; Artículos 1-7 y Transitorios Tercero, Quinto y Sexto; Considerandos séptimo a vigésimo; Artículo 3; Artículos 1-2 y Transitorios Tercero a Sexto; Artículos 3-7; Transitorio Primero; Artículos 1-3; Artículo 2; Transitorio Segundo; Artículos 1-2; Artículos 4-6; Artículo 7; Transitorios Tercero y Sexto; Artículo 1, segundo párrafo; Transitorio Cuarto; Transitorio Quinto; Artículos 3-6"
+    },
+    {
+      "id": "F2",
+      "titulo": "Reglamento de las actividades a que se refiere el Título Tercero de la Ley de Hidrocarburos",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_T3_LHidro.pdf",
+      "localizador": "Artículo 11"
+    },
+    {
+      "id": "F3",
+      "titulo": "Ley del Sector Hidrocarburos",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSH.pdf",
+      "localizador": "Transitorios Segundo, Quinto, Noveno y Décimo Tercero; Transitorios Noveno y Décimo Tercero; Transitorio Noveno"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-10-14. El expediente no incorpora información posterior a ese día.",
+    "La fecha 2026-10-15 se conserva como vigencia prevista derivada del Transitorio Primero; es posterior al corte y no se presenta como hecho histórico confirmado, pero esta precisión informativa no constituye un impedimento documental.",
+    "Los plazos son máximos, no derechos automáticos ni garantías de recuperación.",
+    "No se evaluó ningún expediente individual.",
+    "No se calculan vencimientos sin constancia de notificación y calendario aplicable.",
+    "No se usaron fuentes ni hechos emitidos después del 14 de octubre de 2026.",
+    "El análisis omite detalles operativos sensibles.",
+    "F2 y F3 fueron descargadas íntegramente de la Cámara de Diputados; se revisaron sus 27 y 61 páginas y se registraron las huellas SHA-256 calculadas sobre los archivos obtenidos.",
+    "El acuerdo fue cotejado con las páginas 38 a 42 de la edición digitalizada matutina del DOF; la página 43 inicia otro instrumento y no se observaron discrepancias materiales.",
+    "Los máximos son de dos años para comercialización; quince o veinte años para actividades señaladas; y treinta años para determinadas actividades de infraestructura. No son derechos automáticos. El inicio del permiso se cuenta desde el día hábil siguiente a aquel en que surta efectos la notificación de la resolución, no desde la publicación de estas Disposiciones."
+  ],
+  "pdf_oficial": null
+}
