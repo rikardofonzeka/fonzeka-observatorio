@@ -1,0 +1,125 @@
+{
+  "codigo_dof": "5799963",
+  "fecha_dof": "2026-09-30",
+  "institucion": "SENER",
+  "titulo": "Registro UPAC y sistemas de gestión energética para usuarios de alto consumo",
+  "tema": "Usuarios de patrón de alto consumo y gestión de la energía",
+  "resumen": "La CONUEE define como UPAC a las personas físicas o morales con instalaciones en México cuyo consumo del año calendario anterior supere 45 GWh de electricidad o 70,000 barriles equivalentes de petróleo de combustibles, excluidos los usados para transporte. Establece inscripción y reporte anual en el Registro UPAC, implementación de sistemas de gestión de la energía y facultades de supervisión.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5799963",
+  "tipo": "Disposiciones Administrativas de Carácter General",
+  "contexto": "Las Disposiciones desarrollan la Ley de Planeación y Transición Energética y su Reglamento. Sustituyen el régimen general de 2018 identificado en el propio Transitorio Segundo y articulan obligaciones de información, registro y gestión energética para instalaciones de alto consumo.",
+  "cambio": "Se fijan umbrales UPAC, inscripción electrónica, mantenimiento anual del registro entre el 1 de marzo y el 31 de mayo, información por instalación y requisitos mínimos de un Sistema de Gestión de la Energía basado en ISO 50001 vigente o norma mexicana equivalente. El sistema debe cubrir al menos 80 % del consumo de la instalación y las altas nuevas tienen un año calendario para acreditar certificación.",
+  "alcance": "Aplica a UPAC con instalaciones en territorio nacional, a terceros informantes que posean datos para su identificación y a la CONUEE como administradora y verificadora. La calidad UPAC depende de superar cualquiera de los umbrales durante el año calendario inmediato anterior.",
+  "vigencia": "prevista · 2026-10-01 · Día siguiente a la publicación; al corte 2026-09-30 todavía no había transcurrido.",
+  "actores": [
+    "Comisión Nacional para el Uso Eficiente de la Energía · Administra el registro, revisa inscripciones y puede supervisar y verificar.",
+    "Personas usuarias de patrón de alto consumo · Cuando una instalación supera uno de los umbrales del año calendario inmediato anterior.",
+    "Terceros informantes · Cuando poseen información o registros útiles para identificar UPAC.",
+    "Organismos de certificación acreditados · Cuando emiten certificados del sistema de gestión energética."
+  ],
+  "analisis": [
+    {
+      "titulo": "Obligaciones y transición",
+      "texto": "La calidad UPAC surge al superar 45 GWh de electricidad o 70,000 bep de combustibles en el año anterior; se excluyen combustibles de transporte. [F1 Artículos 2, fracción V, y 4]\n\nLa inscripción es obligatoria de inmediato al advertir el umbral o dentro de quince días hábiles tras la notificación de identificación por la CONUEE. [F1 Artículo 7, fracción I]\n\nUPAC y terceros informantes deben actualizar anualmente la información entre el 1 de marzo y el 31 de mayo. [F1 Artículos 9, 10 y 12]\n\nLa CONUEE prevé iniciar verificación en junio de 2027 y las UPAC ya identificadas deben contar con certificación a más tardar en enero de 2028. [F1 Transitorios Cuarto y Quinto]\n\nLas disposiciones de 2018 quedan abrogadas al entrar en vigor el nuevo régimen. [F1 Transitorios Primero y Segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Registro y evidencia",
+      "texto": "La inscripción es obligatoria de inmediato al advertir el umbral o dentro de quince días hábiles tras la notificación de identificación por la CONUEE. [F1 Artículo 7, fracción I]\n\nUPAC y terceros informantes deben actualizar anualmente la información entre el 1 de marzo y el 31 de mayo. [F1 Artículos 9, 10 y 12]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Gestión energética",
+      "texto": "Cada instalación inscrita debe implementar y mantener un sistema de gestión de la energía con cobertura mínima de 80 % del consumo y demás elementos documentales. [F1 Artículo 13]\n\nLas altas nuevas tienen un año calendario desde el alta para acreditar certificación. [F1 Artículo 13, último párrafo]\n\nLa CONUEE prevé iniciar verificación en junio de 2027 y las UPAC ya identificadas deben contar con certificación a más tardar en enero de 2028. [F1 Transitorios Cuarto y Quinto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Resultados económicos",
+      "texto": "UPAC y terceros informantes deben actualizar anualmente la información entre el 1 de marzo y el 31 de mayo. [F1 Artículos 9, 10 y 12]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas usuarias de patrón de alto consumo",
+      "accion": "Comparar consumos del año inmediato anterior por instalación con ambos umbrales.",
+      "tipo": "Verificación",
+      "condicion": "Para determinar aplicabilidad.",
+      "momento": "Al cierre y revisión anual de consumos.",
+      "evidencia": "Registros de electricidad y combustibles por instalación.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas usuarias de patrón de alto consumo",
+      "accion": "Integrar y conservar documentos de inscripción y el acuse del Registro UPAC.",
+      "tipo": "Obligación",
+      "condicion": "Si se supera un umbral o existe notificación de la CONUEE.",
+      "momento": "De inmediato o dentro del plazo notificado.",
+      "evidencia": "Acuse, documentos corporativos y datos de instalación.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas usuarias de patrón de alto consumo",
+      "accion": "Reportar información anual desglosada por instalación.",
+      "tipo": "Obligación",
+      "condicion": "Mientras mantenga calidad UPAC.",
+      "momento": "Del 1 de marzo al 31 de mayo.",
+      "evidencia": "Acuse de reporte anual y soportes mensuales.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Terceros informantes",
+      "accion": "Entregar o actualizar los datos requeridos para identificar UPAC.",
+      "tipo": "Obligación",
+      "condicion": "Cuando tenga la calidad de tercero informante.",
+      "momento": "Del 1 de marzo al 31 de mayo de cada año.",
+      "evidencia": "Constancia de transmisión de información.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas usuarias de patrón de alto consumo",
+      "accion": "Documentar implementación, alcance y certificación del sistema de gestión energética.",
+      "tipo": "Obligación",
+      "condicion": "Para instalaciones inscritas.",
+      "momento": "Conforme al plazo aplicable a alta nueva o UPAC ya identificada.",
+      "evidencia": "Revisión energética, indicadores, programa, documentación y certificado.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Disposiciones para el Registro UPAC y Sistemas de Gestión de la Energía",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5799963",
+      "localizador": "Encabezado, fundamento, Artículo Único y firma; Artículos 1-14; Considerandos y Transitorio Segundo; Artículos 4, 7, 9-13; Artículos 1-6 y 12-14; Artículos 4, 7-14 y Transitorios Cuarto y Quinto; Transitorio Primero; Considerandos; artículos 1-14; Transitorio Segundo; Artículos 2, fracción V, y 4; Artículo 7, fracción I; Artículos 9, 10 y 12; Artículo 13; Artículo 13, último párrafo; Transitorios Cuarto y Quinto; Transitorios Primero y Segundo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-09-30. El expediente no incorpora información posterior a ese día.",
+    "La entrada en vigor del 1 de octubre de 2026 es una fecha prevista derivada del Transitorio Primero y posterior al corte.",
+    "Los hitos de junio de 2027 y enero de 2028 se registran como obligaciones futuras previstas, no como cumplimiento verificado.",
+    "No se calculan días hábiles de casos individuales sin notificación y calendario aplicable.",
+    "No se evaluó la situación de consumo o cumplimiento de ninguna instalación.",
+    "Se omiten detalles operativos del sistema informático y de instalaciones.",
+    "Las entidades potencialmente comprendidas deben comparar consumos anuales por instalación con los umbrales, conservar evidencia del registro y del reporte anual, y documentar el sistema de gestión energética. Las fechas de 2027 y 2028 son hitos futuros previstos por el texto al corte, no hechos de implementación ya ocurridos."
+  ],
+  "pdf_oficial": null
+}
