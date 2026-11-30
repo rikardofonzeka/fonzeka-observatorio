@@ -1,0 +1,74 @@
+{
+  "codigo_dof": "5788509",
+  "fecha_dof": "2026-05-26",
+  "institucion": "SENER",
+  "titulo": "Modificación del calendario de la Segunda Convocatoria de generación eléctrica",
+  "tema": "Calendario administrativo de permisos de generación eléctrica",
+  "resumen": "La SENER modificó las etapas 2 a 17 del calendario de la Segunda Convocatoria publicada el 11 de mayo de 2026 y ajustó los numerales 8.2, 9.1 y 9.2.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788509&fecha=26/05/2026",
+  "tipo": "Acuerdo modificatorio de convocatoria",
+  "contexto": "El acuerdo señala que la reprogramación busca favorecer la participación de personas interesadas en la convocatoria del 11 de mayo.",
+  "cambio": "La nueva programación comprende registro, atención de requerimientos, solicitud de permisos, evaluación, resultados, notificaciones y cierre de trámites anteriores cuando corresponda.",
+  "alcance": "El acuerdo modifica fechas y referencias temporales. No acredita permisos otorgados ni sustituye por sí solo requisitos sustantivos de la convocatoria.",
+  "vigencia": "confirmada · 2026-05-26 · Mismo día de publicación conforme al transitorio único.",
+  "actores": [
+    "Personas solicitantes · Cuando participen en la convocatoria.",
+    "Comisión Nacional de Energía · En etapas de recepción, revisión y resolución.",
+    "Secretaría de Energía y CENACE · En las actuaciones administrativas de su competencia."
+  ],
+  "analisis": [
+    {
+      "titulo": "Calendario modificado",
+      "texto": "El registro se programa del 13 al 29 de mayo; la solicitud de permiso ante CNE del 16 de junio al 15 de julio de 2026. [F1 Primero, numeral 7, etapas 2 y 6]\n\nLas etapas intermedias incluyen prevenciones, pagos cuando correspondan y aceptación de condiciones conforme a la convocatoria; no completar las exigencias puede impedir que la solicitud continúe. [F1 Primero, numeral 7, etapas 3 a 12]\n\nEl calendario prevé resolución del Comité Técnico el 20 y 21 de agosto, resultados el 24, notificación el 25 y desistimientos previos, cuando correspondan, del 26 al 31 de agosto de 2026. [F1 Primero, numeral 7, etapas 14 a 17; numerales 9.1 y 9.2]\n\nSe ajusta también la entrega de información de SENER y CENACE a CNE al 13 de agosto y se armonizan referencias de calendario. [F1 Primero, numeral 8.2; segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Entrada en vigor",
+      "texto": "El acuerdo entra en vigor el día de publicación. [F1 Transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Presentar registro y solicitud de permiso mediante los canales oficiales previstos.",
+      "tipo": "Obligación",
+      "condicion": "Si participa en la convocatoria.",
+      "momento": "Registro hasta 29 de mayo; solicitud de permiso del 16 de junio al 15 de julio de 2026.",
+      "evidencia": "Constancias de recepción.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Dar seguimiento a notificaciones y requisitos que correspondan a cada etapa.",
+      "tipo": "Recomendación",
+      "condicion": "En el procedimiento iniciado.",
+      "momento": "Conforme al calendario modificado de las etapas 3 a 17.",
+      "evidencia": "Expediente y comunicaciones oficiales.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial íntegro del acuerdo modificatorio",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788509",
+      "localizador": "Encabezado y firma; Primero; Considerandos; Primero, tabla numeral 7; Primero y segundo; Transitorio único; Considerandos y primero; Primero, numeral 7, etapas 2 y 6; Primero, numeral 7, etapas 3 a 12; Primero, numeral 7, etapas 14 a 17; numerales 9.1 y 9.2; Primero, numeral 8.2; segundo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-26. El expediente no incorpora información posterior a ese día.",
+    "Análisis circunscrito a las disposiciones expresamente modificadas; no compara el calendario anterior ni constituye texto consolidado.",
+    "No incorpora modificaciones posteriores al 26 de mayo de 2026, ni acredita resultados o actos particulares.",
+    "Las personas interesadas y autoridades deben observar el calendario modificado y los requisitos que correspondan a cada etapa. La programación no garantiza un resultado favorable."
+  ],
+  "pdf_oficial": null
+}

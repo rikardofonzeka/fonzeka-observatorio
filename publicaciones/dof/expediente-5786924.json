@@ -1,0 +1,64 @@
+{
+  "codigo_dof": "5786924",
+  "fecha_dof": "2026-05-08",
+  "institucion": "SENER",
+  "titulo": "Organización de la Dirección General de Impacto Social y Consulta Previa",
+  "tema": "Impacto social, consulta previa y ocupación superficial en proyectos energéticos",
+  "resumen": "El manual específico describe marco jurídico, atribuciones, estructura, objetivos, funciones y organigrama de la Dirección General responsable de impacto social, consulta previa y ocupación superficial en el sector energético.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5786924&fecha=08/05/2026",
+  "tipo": "Manual de organización específico",
+  "contexto": "La estructura desarrolla atribuciones del Reglamento Interior de SENER y organiza tareas relativas a evaluación social, justicia energética, ocupación superficial y consulta previa, libre e informada.",
+  "cambio": "Formaliza la distribución funcional entre la Dirección General, coordinaciones, direcciones, subdirecciones, enlaces y jefaturas departamentales.",
+  "alcance": "Tiene efecto organizacional interno. Orienta responsabilidades institucionales, pero no sustituye los procedimientos, autorizaciones o derechos previstos en leyes y reglamentos ni acredita decisiones de casos particulares.",
+  "vigencia": "no_aplica · Para la identificación de un plazo o fecha específica en este instrumento organizacional no aplica: acta de expedición de 23 de abril de 2026, publicación de 8 de mayo de 2026, sin cláusula expresa de entrada en vigor ni transitorios. No equivale a afirmar ausencia de efectos jurídicos.",
+  "actores": [
+    "Dirección General de Impacto Social, Consulta Previa y Ocupación Superficial · Unidad administrativa descrita por el manual.",
+    "Áreas adscritas y personas servidoras públicas · Conforme a su nivel y funciones.",
+    "Promoventes, comunidades y terceros · Sujetos vinculados a procedimientos sustantivos, no organizados por el manual."
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza interna",
+      "texto": "El manual define la estructura y funciones de la Dirección General y sus áreas adscritas. [F1 Apartados 4, 5 y 6]\n\nLas funciones cubren impacto social, consulta previa, justicia energética y ocupación superficial. [F1 Apartados 3 y 5]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Efectos frente a terceros",
+      "texto": "El manual no equivale a una resolución particular frente a promoventes o comunidades. [F1 Objetivo, atribuciones y funciones]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Dirección General de Impacto Social, Consulta Previa y Ocupación Superficial",
+      "accion": "Verificar la competencia concreta y el fundamento sustantivo antes de emitir o atribuir efectos externos a una actuación.",
+      "tipo": "Verificación",
+      "condicion": "Para cada procedimiento o decisión particular.",
+      "momento": "Antes de la firma o notificación del acto.",
+      "evidencia": "Ley, reglamento, delegación vigente y expediente particular.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial HTML en SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5786924",
+      "localizador": "Acta de autorización, cédula de validación y encabezado institucional; Índice; apartados 1 a 7; Apartados 2, 3 y 5; Apartados 4, 5 y 6; Objetivo, atribuciones y objetivos y funciones; Apartados 1, 3 y 5; Acta de autorización, índice y apartados 1 a 7; Marco jurídico, atribuciones y estructura orgánica; Apartados 3 y 5; Acta de autorización, índice y cierre del apartado 7; Objetivo, atribuciones y funciones"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-08. El expediente no incorpora información posterior a ese día.",
+    "No se usaron hechos posteriores al 8 de mayo de 2026.",
+    "Se comprobó la estructura, el texto oficial y el organigrama; el marco jurídico se considera como referencia del manual, no como revisión autónoma de cada ordenamiento listado.",
+    "No se infiere fecha de vigencia distinta ni se atribuyen nuevas obligaciones externas a partir de este manual.",
+    "El manual permite identificar áreas responsables y rutas internas de coordinación. Para atribuir efectos externos debe verificarse la disposición sustantiva y el acto administrativo aplicable."
+  ],
+  "pdf_oficial": null
+}

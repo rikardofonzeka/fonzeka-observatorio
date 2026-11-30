@@ -101,6 +101,15 @@
       "fecha_dof": "2026-09-02"
     },
     {
+      "codigo_dof": "5797477",
+      "tema": "Trámites y control documental de biocombustibles",
+      "titulo": "Formatos y bitácoras para permisos y autorizaciones de biocombustibles",
+      "resumen": "La Secretaría de Energía emite 22 formatos agrupados en siete anexos para solicitudes de permisos y autorizaciones, bitácoras, inicio de operaciones, modificaciones o suspensiones, cesiones y prórrogas en materia de biocombustibles.",
+      "institucion": "SENER",
+      "fecha_dof": "2026-08-31",
+      "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5797477"
+    },
+    {
       "titulo": "Organización y mandato institucional del Instituto Mexicano del Petróleo",
       "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5797266",
       "institucion": "SENER",
@@ -119,6 +128,24 @@
       "tema": "Certificados de Energías Limpias"
     },
     {
+      "codigo_dof": "5788509",
+      "tema": "Calendario administrativo de permisos de generación eléctrica",
+      "titulo": "Modificación del calendario de la Segunda Convocatoria de generación eléctrica",
+      "resumen": "La SENER modificó las etapas 2 a 17 del calendario de la Segunda Convocatoria publicada el 11 de mayo de 2026 y ajustó los numerales 8.2, 9.1 y 9.2.",
+      "institucion": "SENER",
+      "fecha_dof": "2026-05-26",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788509&fecha=26/05/2026"
+    },
+    {
+      "codigo_dof": "5788508",
+      "tema": "Proyectos estratégicos de generación y almacenamiento eléctrico",
+      "titulo": "Modificación del calendario de proyectos estratégicos de generación y almacenamiento",
+      "resumen": "La SENER modificó la etapa 2 de la convocatoria publicada el 15 de mayo, fijando el periodo de registro del 2 de junio al 2 de septiembre de 2026.",
+      "institucion": "SENER",
+      "fecha_dof": "2026-05-26",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788508&fecha=26/05/2026"
+    },
+    {
       "fecha_dof": "2026-05-13",
       "codigo_dof": "5787304",
       "tema": "Impacto social, consulta previa y ocupación superficial",
@@ -126,6 +153,24 @@
       "resumen": "SENER delegó facultades del artículo 64 de su Reglamento Interior en coordinaciones y subdirecciones de la Dirección General de Impacto Social, Consulta Previa y Ocupación Superficial. La delegación no impide el ejercicio directo por la autoridad superior.",
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5787304&fecha=13/05/2026",
       "institucion": "SENER"
+    },
+    {
+      "codigo_dof": "5787117",
+      "tema": "Permisos e interconexión alineados a planeación vinculante",
+      "titulo": "Segunda convocatoria prioritaria para permisos e interconexión eléctrica",
+      "resumen": "SENER emitió una segunda convocatoria para priorizar solicitudes de permisos de generación e interconexión de nuevos proyectos alineados a la planeación vinculante. La ruta integra manifestación de interés, evaluación, estudios, permiso, garantías, contrato y seguimiento.",
+      "institucion": "SENER",
+      "fecha_dof": "2026-05-11",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5787117&fecha=11/05/2026"
+    },
+    {
+      "codigo_dof": "5786924",
+      "tema": "Impacto social, consulta previa y ocupación superficial en proyectos energéticos",
+      "titulo": "Organización de la Dirección General de Impacto Social y Consulta Previa",
+      "resumen": "El manual específico describe marco jurídico, atribuciones, estructura, objetivos, funciones y organigrama de la Dirección General responsable de impacto social, consulta previa y ocupación superficial en el sector energético.",
+      "institucion": "SENER",
+      "fecha_dof": "2026-05-08",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5786924&fecha=08/05/2026"
     },
     {
       "institucion": "SENER",

@@ -1,0 +1,62 @@
+{
+  "codigo_dof": "5788508",
+  "fecha_dof": "2026-05-26",
+  "institucion": "SENER",
+  "titulo": "Modificación del calendario de proyectos estratégicos de generación y almacenamiento",
+  "tema": "Proyectos estratégicos de generación y almacenamiento eléctrico",
+  "resumen": "La SENER modificó la etapa 2 de la convocatoria publicada el 15 de mayo, fijando el periodo de registro del 2 de junio al 2 de septiembre de 2026.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788508&fecha=26/05/2026",
+  "tipo": "Acuerdo modificatorio de convocatoria",
+  "contexto": "La modificación responde al interés de participantes y busca ampliar la participación en el mecanismo prioritario descrito en la convocatoria.",
+  "cambio": "Se reemplaza el calendario de la etapa 2 del numeral 17.1 y se armonizan las referencias temporales del instrumento con la nueva fecha.",
+  "alcance": "El acuerdo afecta el periodo indicado y las referencias a dicho periodo. No concede permisos ni acredita resultados individuales.",
+  "vigencia": "confirmada · 2026-05-26 · Publicación misma conforme al transitorio único.",
+  "actores": [
+    "Personas solicitantes · Interesadas en participar en la convocatoria.",
+    "Secretaría de Energía · Emisora del acuerdo."
+  ],
+  "analisis": [
+    {
+      "titulo": "Calendario modificado",
+      "texto": "La etapa 2 establece registro del 2 de junio al 2 de septiembre de 2026 mediante VUPE, con la solicitud de estudios que corresponda. [F1 Primero, tabla etapa 2]\n\nLas referencias y plazos relativos a la etapa modificada deben interpretarse conforme al nuevo calendario. [F1 Segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Entrada en vigor",
+      "texto": "El acuerdo surte efectos el mismo día de su publicación. [F1 Transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Registrar manifestación de interés y la solicitud correspondiente mediante VUPE.",
+      "tipo": "Obligación",
+      "condicion": "Si participa en esta convocatoria.",
+      "momento": "2 de junio a 2 de septiembre de 2026, según el calendario de este acuerdo.",
+      "evidencia": "Constancia de registro en la ventanilla.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial íntegro del acuerdo modificatorio",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788508",
+      "localizador": "Encabezado y firma; Considerandos y primero; Considerandos; Primero y segundo; Primero, etapa 2 y segundo; Transitorio único; Primero, tabla etapa 2; Segundo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-26. El expediente no incorpora información posterior a ese día.",
+    "Análisis histórico limitado al acuerdo modificatorio y a los cambios expresamente contenidos en él; no reconstruye el calendario completo ni compara las fechas previas.",
+    "No incorpora modificaciones posteriores al 26 de mayo de 2026. No acredita asignaciones o permisos individuales.",
+    "Los interesados deben usar el calendario modificado y presentar su registro por la ventanilla prevista, verificando las demás exigencias de la convocatoria aplicables a su caso."
+  ],
+  "pdf_oficial": null
+}

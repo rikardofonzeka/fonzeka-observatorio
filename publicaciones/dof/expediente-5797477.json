@@ -1,0 +1,85 @@
+{
+  "codigo_dof": "5797477",
+  "fecha_dof": "2026-08-31",
+  "institucion": "SENER",
+  "titulo": "Formatos y bitácoras para permisos y autorizaciones de biocombustibles",
+  "tema": "Trámites y control documental de biocombustibles",
+  "resumen": "La Secretaría de Energía emite 22 formatos agrupados en siete anexos para solicitudes de permisos y autorizaciones, bitácoras, inicio de operaciones, modificaciones o suspensiones, cesiones y prórrogas en materia de biocombustibles.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5797477",
+  "tipo": "Acuerdo",
+  "contexto": "El Acuerdo instrumenta la Ley de Biocombustibles de 2025 y su Reglamento para estandarizar la gestión documental de producción, importación, exportación, almacenamiento, transporte, comercialización, distribución y expendio.",
+  "cambio": "Adopta ocho solicitudes de permiso, una autorización de producción o aprovechamiento, nueve bitácoras y cuatro formatos posteriores; además deja sin efectos el Acuerdo de formatos de 2009 para etanol anhidro y biodiesel.",
+  "alcance": "Comprende a solicitantes y titulares según la actividad y etapa administrativa. Los siete anexos contienen ocho formatos de permiso, uno de autorización, nueve bitácoras y cuatro formatos para inicio, modificación o suspensión, cesión y prórroga, con información y soportes diferenciados.",
+  "vigencia": "prevista · 2026-09-01 · Día siguiente a la publicación; era posterior al corte.",
+  "actores": [
+    "Secretaría de Energía · Emite y aplica los formatos.",
+    "Solicitantes de permisos de biocombustibles · Según la actividad regulada.",
+    "Solicitantes de autorización para producción o aprovechamiento · Cuando corresponda el régimen de autorización.",
+    "Titulares de permisos o autorizaciones · Para bitácoras y actos posteriores."
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco regulatorio",
+      "texto": "El Acuerdo entra en vigor al día siguiente de su publicación. [F2 Transitorio Primero]\n\nSe deja sin efectos el Acuerdo de formatos para etanol anhidro y biodiesel de 2009. [F2 Transitorio Segundo]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Trámites y control documental",
+      "texto": "El Acuerdo emite 22 formatos agrupados en siete anexos. [F2 Artículo Único y tabla 1 a 22]\n\nLos formatos cubren permisos, una autorización, bitácoras y avisos o solicitudes posteriores. [F2 Artículo Único y tabla]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Anexos y requisitos particulares",
+      "texto": "Los siete anexos contienen los formatos diferenciados, sus campos, documentos adjuntos, pagos y manifestaciones aplicables. [F2 Anexos 1 a 7]\n\nLos formatos distinguen requisitos por actividad y etapa, por lo que debe usarse el formato correspondiente al permiso, autorización, bitácora o acto posterior. [F2 Artículo Único; encabezados y secciones de Anexos 1 a 7]",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes de permisos de biocombustibles",
+      "accion": "Identificar y requisitar íntegramente el formato aplicable antes de presentar la solicitud.",
+      "tipo": "Verificación",
+      "condicion": "Para la actividad regulada correspondiente.",
+      "momento": "Previo al trámite.",
+      "evidencia": "Formato del anexo correspondiente, documentos adjuntos y acuse.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Titulares de permisos o autorizaciones",
+      "accion": "Mantener la bitácora aplicable y presentar el aviso o solicitud posterior correspondiente.",
+      "tipo": "Verificación",
+      "condicion": "Según actividad y evento regulado.",
+      "momento": "Conforme al plazo aplicable.",
+      "evidencia": "Formato íntegro, soportes y acuse.",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F2",
+      "titulo": "Nota oficial completa en formato DOC del Acuerdo y sus siete anexos",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5797477",
+      "localizador": "Encabezado, fundamento y firma; Artículo Único, tabla y Anexos 1 a 7; Considerandos y fundamento; Artículo Único y tabla 1 a 22; Transitorio Segundo; Artículo Único; Anexos 1 a 7; Anexos 1 a 7, secciones y manifestaciones de cada formato; Transitorio Primero; Fundamento y considerandos; Transitorio Segundo; Artículo Único y tabla 1 a 22; Artículo Único y tabla; Anexos 1 a 7; Artículo Único; encabezados y secciones de Anexos 1 a 7"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-08-31. El expediente no incorpora información posterior a ese día.",
+    "La fuente HTML primaria registrada por el servidor devuelve contenido vacío y no permite confirmar una huella válida.",
+    "La nota oficial DOC sí fue recuperada íntegramente y su SHA-256 quedó registrada como evidencia alternativa.",
+    "No se autoriza ni publica esta revisión.",
+    "La edición matutina fue confirmada en la ficha oficial del DOF el 29 de noviembre de 2026.",
+    "La representación HTML no estuvo disponible; se conserva únicamente el DOC oficial íntegro previamente comprobado y citado en los hallazgos, sujeto a recálculo de huella e inspección independiente del servidor. No implica equivalencia byte a byte ni autorización.",
+    "Los interesados deben seleccionar el formato correspondiente a su actividad y evento, integrar los datos y documentos exigidos por ese anexo y conservar el acuse. La revisión integral confirma que los formatos distinguen identidad, representación, proyecto, información técnica y comercial, pagos, manifestaciones y obligaciones documentales según el trámite."
+  ],
+  "pdf_oficial": null
+}
