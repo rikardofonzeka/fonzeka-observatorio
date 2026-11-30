@@ -1,0 +1,75 @@
+{
+  "codigo_dof": "5786923",
+  "fecha_dof": "2026-05-08",
+  "institucion": "SENER",
+  "titulo": "Ventanilla Única para trámites prioritarios de autoconsumo eléctrico",
+  "tema": "Ventanilla Única de Autoconsumo para centrales de 0.7 a 20 MW",
+  "resumen": "SENER instituyó una Ventanilla Única para atender de forma prioritaria y simultánea trámites de autoconsumo aislado o interconectado de centrales entre 0.7 y 20 MW. Coordina actuaciones de SENER, CNE, CENACE y CFE, sin sustituir las autorizaciones individuales.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5786923&fecha=08/05/2026",
+  "tipo": "Acuerdo que expide lineamientos",
+  "contexto": "El instrumento se sustenta en simplificación administrativa, planeación vinculante y regulación de autoconsumo, interconexión, impacto social y, cuando corresponda, cogeneración o almacenamiento.",
+  "cambio": "Establece una vía unificada opcional frente a la vía ordinaria, con secuencia coordinada, plazos y formatos; el incumplimiento o resolución negativa impide continuar por esta ruta, sin cancelar la posibilidad de la vía ordinaria.",
+  "alcance": "Aplica a solicitudes de autoconsumo de 0.7 a 20 MW que se sujeten a los lineamientos. Incluye permiso, impacto social, estudios, contratos, registro de activos y declaración de operación.",
+  "vigencia": "confirmada · 2026-05-11 · Día hábil siguiente a la publicación",
+  "actores": [
+    "Personas solicitantes de autoconsumo · Proyectos de 0.7 a 20 MW que opten por la VUA.",
+    "SENER y CNE · Impacto social, permiso, interpretación y coordinación.",
+    "CENACE y CFE · Estudios, interconexión, activos y contratos."
+  ],
+  "analisis": [
+    {
+      "titulo": "Aplicabilidad y vigencia",
+      "texto": "La VUA cubre centrales de autoconsumo aislado o interconectado entre 0.7 y 20 MW. [F1 Numerales 1.1 y 2.1]\n\nLos lineamientos entran en vigor el 11 de mayo de 2026. [F1 Transitorio primero]\n\nLos proyectos con trámites previos pueden sujetarse a reglas de desistimiento o revalidación conforme a los transitorios. [F1 Transitorios segundo y tercero]\n\nEl autoconsumo aislado comprendido está exento de MISSE; el interconectado debe presentarla antes de solicitar el permiso conforme a la regulación aplicable. [F1 Numerales 10.1 a 10.3]\n\nCFE debe registrar los trámites señalados en el portal ciudadano dentro de treinta días hábiles desde la entrada en vigor. [F1 Transitorio Quinto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Procedimiento coordinado",
+      "texto": "El incumplimiento de plazos o una resolución negativa impide continuar por la vía unificada, pero permite acudir a la vía ordinaria. [F1 Numeral 2.4]\n\nLos proyectos con trámites previos pueden sujetarse a reglas de desistimiento o revalidación conforme a los transitorios. [F1 Transitorios segundo y tercero]\n\nLa ruta integra un expediente interinstitucional y obliga al interesado a dar seguimiento activo a las notificaciones electrónicas. [F1 Numerales 6.1 a 6.3 y 7.1]\n\nLos plazos máximos de resolución se cuentan desde los hitos procedimentales expresos; destacan 20 días hábiles para MISSE y 30 para permiso, sin equivaler a una garantía de autorización. [F1 Numerales 7.2.1 y 7.2.4]\n\nLos anexos distinguen el formato de solicitud y las cartas de aceptación de estudios con o sin refuerzos; la garantía financiera corresponde al supuesto aplicable. [F1 Numerales 8.1, 9.2.2 y 9.2.5; anexos A, B y C]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas solicitantes de autoconsumo",
+      "accion": "Verificar elegibilidad, ruta, requisitos y plazos antes de optar por la VUA.",
+      "tipo": "Verificación",
+      "condicion": "Para proyectos de autoconsumo comprendidos.",
+      "momento": "Antes de la primera solicitud y en cada etapa.",
+      "evidencia": "Expediente VUA, acuses, estudios, permisos, contratos y resoluciones.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes de autoconsumo",
+      "accion": "Consultar el expediente electrónico y atender notificaciones dentro de los plazos aplicables.",
+      "tipo": "Obligación",
+      "condicion": "Al optar por la vía unificada.",
+      "momento": "Durante la tramitación.",
+      "evidencia": "Acuses electrónicos y respuestas documentadas.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial HTML en SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5786923",
+      "localizador": "Encabezado, artículo único y firma de la Secretaria de Energía; Numerales 1.1, 2.1 a 2.4 y capítulos II a VIII; Considerandos; numerales 2.3 y 3.1; Numerales 1.1, 2.4, capítulos II a VIII y anexos; Numerales 1.1 y 2.1 a 2.4; Numeral 2.4; capítulos II a VIII; transitorios; Transitorio primero; Considerandos; numerales 2.1 a 3.2; Numerales 1.1 y 2.1; Numeral 2.4; Transitorios segundo y tercero; Numerales 6.1 a 6.3 y 7.1; Numerales 10.1 a 10.3; Numerales 7.2.1 y 7.2.4; Numerales 8.1, 9.2.2 y 9.2.5; anexos A, B y C; Transitorio Quinto"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-08. El expediente no incorpora información posterior a ese día.",
+    "No se usaron hechos posteriores al 8 de mayo de 2026.",
+    "Se omiten parámetros y configuraciones que puedan facilitar afectaciones a infraestructura.",
+    "Se cotejó la publicación HTML oficial, incluidos ocho capítulos, cinco transitorios y anexos A, B y C. Se conserva el alcance regulatorio y no se reproduce información técnica operativa ni se presume cotejo binario con el DOC.",
+    "La ventanilla coordina trámites pero no garantiza autorización. La persona solicitante debe cumplir cada requisito y plazo y conservar evidencia de las decisiones de cada autoridad."
+  ],
+  "pdf_oficial": null
+}

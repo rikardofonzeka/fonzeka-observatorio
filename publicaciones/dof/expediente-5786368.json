@@ -1,0 +1,70 @@
+{
+  "codigo_dof": "5786368",
+  "fecha_dof": "2026-04-30",
+  "institucion": "CENACE",
+  "titulo": "CENACE informa la publicación de su Programa Institucional 2026-2030",
+  "tema": "Programa Institucional 2026-2030 del CENACE",
+  "resumen": "El CENACE informó la publicación de su Programa Institucional 2026-2030, emitido el 13 de abril de 2026, y proporcionó medios oficiales de consulta. El aviso no reproduce ni modifica el contenido del programa.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5786368&fecha=30/04/2026",
+  "tipo": "Aviso",
+  "contexto": "El aviso invoca la Ley de Planeación, el Plan Nacional de Desarrollo 2025-2030, el Programa Sectorial de Energía 2025-2030 y el acuerdo de su Consejo de Administración.",
+  "cambio": "Hace pública la ubicación del Programa Institucional 2026-2030 del CENACE mediante enlaces oficiales.",
+  "alcance": "El efecto directo es informativo e institucional. Las metas, indicadores y compromisos sustantivos deben verificarse en el programa completo, no inferirse del aviso.",
+  "vigencia": "confirmada · 2026-04-30 · Publicación en el Diario Oficial",
+  "actores": [
+    "CENACE · Emisor del aviso y del programa institucional.",
+    "Dependencias y público interesado · Consultan el programa por los medios oficiales indicados."
+  ],
+  "analisis": [
+    {
+      "titulo": "Planeación institucional",
+      "texto": "El aviso informa la publicación del Programa Institucional 2026-2030 del CENACE. [F1 Denominación y medios de consulta]\n\nPara evaluar las metas, indicadores y compromisos del programa conviene consultar el instrumento completo remitido por el aviso; el aviso no reproduce esos elementos. [F1 Medios de consulta]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Publicación y vigencia",
+      "texto": "El aviso entra en vigor el 30 de abril de 2026. [F1 Transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Dependencias y público interesado",
+      "accion": "Consultar el programa completo antes de usar sus metas, indicadores o compromisos en decisiones institucionales.",
+      "tipo": "Verificación",
+      "condicion": "Cuando el análisis exceda el contenido estrictamente informativo del aviso.",
+      "momento": "Antes de citar o evaluar el programa.",
+      "evidencia": "Programa oficial completo, anexos y versión fechada.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso oficial en SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5786368",
+      "localizador": "Encabezado, denominación, emisor y firma; Denominación, emisor, fecha de emisión y medios de consulta; Fundamento y párrafo introductorio; Medios de consulta; Denominación y medios de consulta; Medios de consulta y transitorio único; Transitorio único; Denominación, fecha de emisión y medios de consulta"
+    },
+    {
+      "id": "F2",
+      "titulo": "Documento oficial descargable del aviso",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5786368",
+      "localizador": "Documento oficial de respaldo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-30. El expediente no incorpora información posterior a ese día.",
+    "No se usaron hechos posteriores al 30 de abril de 2026.",
+    "El Programa Institucional enlazado no fue leído íntegramente en esta ejecución; no se atribuyen al aviso sus metas o indicadores.",
+    "El DOC del aviso fue recuperado y su huella real se consigna por separado.",
+    "Cobertura deliberadamente limitada al aviso publicado el 30 de abril; el Programa Institucional completo es un instrumento separado, accesible por el enlace indicado en el aviso (https://dof.gob.mx/2026/CENACE/ProgramaInstitucional.pdf). Su análisis detallado queda fuera de este expediente y no se afirma haberlo verificado.",
+    "El aviso acredita la publicación y entrada en vigor del propio aviso, pero no basta para afirmar el contenido o cumplimiento del programa institucional enlazado."
+  ],
+  "pdf_oficial": null
+}

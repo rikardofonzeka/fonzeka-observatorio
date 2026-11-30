@@ -1,0 +1,106 @@
+{
+  "codigo_dof": "5785045",
+  "fecha_dof": "2026-04-16",
+  "institucion": "CNE",
+  "titulo": "Reglas para integrar almacenamiento eléctrico al sistema nacional",
+  "tema": "Sistemas de almacenamiento de energía eléctrica en el SEN",
+  "resumen": "La CNE emitió disposiciones nacionales para integrar sistemas de almacenamiento eléctrico al SEN. Distingue sistemas asociados a centrales, centros de carga, autoconsumo, infraestructura pública, no asociados y agrupados; fija requisitos de permisos, estudios, operación y participación transitoria.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5785045&fecha=16/04/2026",
+  "tipo": "Acuerdo que expide disposiciones administrativas generales",
+  "contexto": "El acto desarrolla los artículos 83 a 85 de la Ley del Sector Eléctrico y 192 a 194 de su Reglamento sobre servicios, modalidades y reglas para almacenamiento.",
+  "cambio": "Sustituye el acuerdo A/113/2024 y establece categorías, responsabilidades, permisos y reglas provisionales para interconexión, conexión y ofertas mientras se actualizan instrumentos del mercado.",
+  "alcance": "Obliga, según modalidad, a CENACE, generadoras, suministradoras, almacenadoras, transportista, distribuidora y usuarias finales. La aplicabilidad depende de asociación, capacidad, permiso y participación.",
+  "vigencia": "confirmada · 2026-04-17 · Día hábil siguiente a la publicación en el Diario Oficial",
+  "actores": [
+    "Titulares, solicitantes y representantes de sistemas de almacenamiento · Según modalidad, capacidad y asociación.",
+    "Comisión Nacional de Energía · Regulación, permisos y supervisión.",
+    "CENACE · Estudios, coordinación operativa y mercado.",
+    "Transportista, distribuidora y suministradoras · Según conexión, infraestructura o servicio contratado."
+  ],
+  "analisis": [
+    {
+      "titulo": "Régimen y aplicabilidad",
+      "texto": "La regulación distingue varias modalidades de integración de almacenamiento con requisitos diferenciados. [F1 Contenido y capítulos II a IX]\n\nLa aplicabilidad de permiso depende, entre otros factores, de la asociación del sistema, su capacidad y participación en el mercado. [F1 Considerandos sobre artículos 193 y 194 del RLSE; capítulos II y VII]\n\nEl acuerdo A/113/2024 queda sin efectos y operan reglas transitorias hasta actualizar manuales y mercado. [F1 Transitorios segundo a noveno]\n\nLa regulación diferencia las figuras asociadas y no asociadas; el almacenamiento agrupado admite inversión compartida bajo condiciones regulatorias y acuerdos entre beneficiarios. [F1 Numerales 2.2, 3.2, 4.1, 5.4.1, 6.1 a 6.3, 7.4 a 7.5 y capítulo VIII]\n\nEl CENACE debe publicar la metodología de análisis de variabilidad, previa aprobación de la CNE, en un máximo de noventa días naturales desde la entrada en vigor. [F1 Transitorio séptimo]\n\nLa CNE debe publicar formatos autorizados para los permisos correspondientes en los treinta días naturales posteriores a la entrada en vigor. [F1 Transitorio octavo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Integración técnica segura",
+      "texto": "La aplicabilidad de permiso depende, entre otros factores, de la asociación del sistema, su capacidad y participación en el mercado. [F1 Considerandos sobre artículos 193 y 194 del RLSE; capítulos II y VII]\n\nLos sistemas deben sujetarse a instrucciones y estudios aplicables; la publicación no acredita viabilidad de un proyecto individual. [F1 Numerales 1.1 a 1.3, capítulo II y transitorios cuarto y quinto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Mercado y respaldo",
+      "texto": "El acuerdo A/113/2024 queda sin efectos y operan reglas transitorias hasta actualizar manuales y mercado. [F1 Transitorios segundo a noveno]\n\nLos sistemas deben sujetarse a instrucciones y estudios aplicables; la publicación no acredita viabilidad de un proyecto individual. [F1 Numerales 1.1 a 1.3, capítulo II y transitorios cuarto y quinto]\n\nEl respaldo para autoconsumo puede integrarse como activo propio o contratarse conforme al régimen correspondiente. No implica por sí solo autorización ni derecho de contraprestación. [F1 Numerales 5.5.2 a 5.5.3, capítulo IX]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Titulares, solicitantes y representantes de sistemas de almacenamiento",
+      "accion": "Clasificar la modalidad del sistema y verificar permiso, estudios, contrato y representación aplicables antes de iniciar trámites.",
+      "tipo": "Verificación",
+      "condicion": "Para un proyecto nuevo o modificación de uno existente.",
+      "momento": "Antes de la solicitud y de cualquier operación.",
+      "evidencia": "Memoria del proyecto, solicitud, estudios, permiso, contrato y resoluciones.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Titulares, solicitantes y representantes de sistemas de almacenamiento",
+      "accion": "Comprobar el régimen transitorio aplicable sin asumir que los manuales o modelos ya fueron actualizados.",
+      "tipo": "Verificación",
+      "condicion": "Mientras continúen los supuestos transitorios.",
+      "momento": "En la tramitación y participación aplicables.",
+      "evidencia": "Acuses, estudios, ofertas y comunicaciones oficiales.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CENACE",
+      "accion": "Publicar la metodología aprobada por la CNE.",
+      "tipo": "Obligación",
+      "condicion": "A partir de la entrada en vigor del acuerdo.",
+      "momento": "Dentro de noventa días naturales.",
+      "evidencia": "Publicación oficial de la metodología y autorización de la CNE.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Publicar los formatos de permisos correspondientes.",
+      "tipo": "Obligación",
+      "condicion": "A partir de la entrada en vigor.",
+      "momento": "Dentro de treinta días naturales.",
+      "evidencia": "Publicación en el DOF y página electrónica institucional.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial HTML en SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5785045",
+      "localizador": "Encabezado, artículo único y firma del Director General de la CNE; Contenido; numerales 1.1 a 1.4; capítulos II a IX; Considerandos y artículo único; Capítulos II a IX; transitorios segundo a noveno; Numeral 1.2; capítulos II a IX; Numerales 2.1 a 2.13, capítulos III a IX y transitorios; Transitorio Primero; Transitorio Segundo; Considerandos; artículo único; Contenido y capítulos II a IX; Considerandos sobre artículos 193 y 194 del RLSE; capítulos II y VII; Transitorios segundo a noveno; Numerales 1.1 a 1.3, capítulo II y transitorios cuarto y quinto; Numerales 2.2, 3.2, 4.1, 5.4.1, 6.1 a 6.3, 7.4 a 7.5 y capítulo VIII; Numerales 5.5.2 a 5.5.3, capítulo IX; Transitorio séptimo; Transitorio octavo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-16. El expediente no incorpora información posterior a ese día.",
+    "No se usaron fuentes ni hechos posteriores al 16 de abril de 2026.",
+    "Se excluyen detalles operativos que puedan facilitar afectación de infraestructura crítica.",
+    "La edición matutina fue confirmada en la ficha oficial del DOF el 29 de noviembre de 2026.",
+    "Se cotejó el texto oficial HTML, desde considerandos hasta firma, incluidos nueve capítulos, tablas normativas y nueve transitorios. No se presume haber comparado binariamente el DOC ni verificado instrumentos externos referidos.",
+    "Cada proyecto debe clasificar su modalidad y acreditar permisos, estudios y contratos. Los transitorios preservan procedimientos provisionales y no eliminan evaluación individual; no se presume autorización, viabilidad ni acceso al mercado."
+  ],
+  "pdf_oficial": null
+}

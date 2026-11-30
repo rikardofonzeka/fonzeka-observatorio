@@ -1,0 +1,85 @@
+{
+  "codigo_dof": "5785043",
+  "fecha_dof": "2026-04-16",
+  "institucion": "SENER",
+  "titulo": "Reglas para migrar voluntariamente permisos de producción independiente",
+  "tema": "Migración de permisos de producción independiente de energía eléctrica",
+  "resumen": "La Secretaría de Energía emitió lineamientos para que titulares de permisos vigentes de producción independiente migren voluntariamente a permisos de generación bajo la Ley del Sector Eléctrico. La solicitud debe presentarse antes del último año de vigencia del permiso legado y puede adoptar tres modalidades; la presentación no equivale a aprobación.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5785043&fecha=16/04/2026",
+  "tipo": "Acuerdo que expide lineamientos",
+  "contexto": "El acto desarrolla el transitorio sexto de la Ley del Sector Eléctrico y el transitorio décimo noveno de su Reglamento. Los permisos que no migren continúan bajo sus términos hasta concluir su vigencia.",
+  "cambio": "Crea un procedimiento específico de migración con modalidades contractual con CFE, producción de largo plazo o participación en el mercado; fija requisitos, etapas y condiciones para consolidar capacidad en un solo permiso, sin incremento de capacidad instalada.",
+  "alcance": "Aplica a titulares de permisos vigentes de producción independiente otorgados bajo la ley abrogada y a contratos vinculados. Intervienen SENER, CNE, CFE, CENACE y, cuando corresponda, transportistas de combustible.",
+  "vigencia": "confirmada · 2026-04-16 · Publicación en el Diario Oficial de la Federación",
+  "actores": [
+    "Titulares de permisos de producción independiente · Permiso vigente y solicitud presentada dentro de la ventana prevista.",
+    "Comisión Nacional de Energía · Admite, previene, evalúa y resuelve la solicitud.",
+    "Secretaría de Energía · Interpreta los lineamientos y coordina mesas en modalidades aplicables.",
+    "CFE y CENACE · Participan según modalidad, contratación, interconexión y habilitación."
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco regulatorio y aplicabilidad",
+      "texto": "La migración es voluntaria y sólo procede respecto de permisos vigentes dentro de la ventana prevista. [F2 Artículos 1, 4 y 5, fracción I]\n\nLa solicitud no produce por sí misma autorización; la CNE debe admitir, evaluar y resolver el permiso. [F2 Artículos 15 a 19]\n\nLos permisos y contratos legados conservan efectos hasta su terminación cuando no se complete la migración. [F2 Artículos 4, 8 y 13]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Ruta del procedimiento",
+      "texto": "La migración es voluntaria y sólo procede respecto de permisos vigentes dentro de la ventana prevista. [F2 Artículos 1, 4 y 5, fracción I]\n\nExisten tres modalidades de migración y la modalidad elegida no puede modificarse durante la vigencia del permiso resultante. [F2 Artículo 6]\n\nLa solicitud no produce por sí misma autorización; la CNE debe admitir, evaluar y resolver el permiso. [F2 Artículos 15 a 19]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Implicaciones contractuales y comerciales",
+      "texto": "Existen tres modalidades de migración y la modalidad elegida no puede modificarse durante la vigencia del permiso resultante. [F2 Artículo 6]\n\nLos permisos y contratos legados conservan efectos hasta su terminación cuando no se complete la migración. [F2 Artículos 4, 8 y 13]",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Titulares de permisos de producción independiente",
+      "accion": "Confirmar vigencia, ventana de presentación, modalidad y expediente documental antes de presentar la solicitud electrónica.",
+      "tipo": "Obligación",
+      "condicion": "Si decide solicitar la migración.",
+      "momento": "Antes del inicio del último año de vigencia del permiso legado y conforme al calendario aplicable.",
+      "evidencia": "Solicitud, anexos y acuse de la Oficialía de Partes Electrónica.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Titulares de permisos de producción independiente",
+      "accion": "Verificar los efectos que conserva la figura legada y coordinar los instrumentos posteriores sin asumir que la solicitud fue aprobada.",
+      "tipo": "Verificación",
+      "condicion": "Mientras el procedimiento esté en curso.",
+      "momento": "Durante todas las etapas y hasta la resolución y habilitación que correspondan.",
+      "evidencia": "Permiso vigente, contratos, calendario, resoluciones y notificaciones.",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F2",
+      "titulo": "Documento oficial descargable de la nota 5785043",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5785043",
+      "localizador": "Encabezado, sello y firma; Acuerdo y rúbrica de la Secretaria de Energía; Artículos 1, 4, 5, 6 y 15 a 19; Considerandos; artículos 1, 4 y 8; Artículos 5 a 10 y 12 a 19; Artículos 1, 3, 6, 10 y 13 a 15; Artículos 4, 8 y 13 a 20; Transitorio Primero; Considerandos y artículo único; Artículos 4 y 8; Artículos 1, 4 y 5, fracción I; Artículo 6; Artículos 15 a 19; Artículos 4, 8 y 13"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-16. El expediente no incorpora información posterior a ese día.",
+    "Se excluyó toda fuente o hecho posterior al 16 de abril de 2026.",
+    "No se calcularon vencimientos individuales porque dependen de la vigencia de cada permiso, contrato y del calendario notificado.",
+    "La versión DOC oficial se revisó íntegramente; la representación HTML primaria no fue objeto de comparación byte a byte.",
+    "La edición matutina fue confirmada en la ficha oficial del DOF el 29 de noviembre de 2026.",
+    "La representación HTML no estuvo disponible; se conserva únicamente el DOC oficial íntegro previamente comprobado y citado en los hallazgos, sujeto a recálculo de huella e inspección independiente del servidor. No implica equivalencia byte a byte ni autorización.",
+    "Los titulares elegibles deben definir modalidad, acreditar requisitos y atender los plazos de la ruta escogida. La continuidad del permiso legado se mantiene hasta su terminación, pero la migración exige resolución expresa de la CNE y actuaciones posteriores; no se presume autorización."
+  ],
+  "pdf_oficial": null
+}

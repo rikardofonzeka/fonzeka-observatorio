@@ -126,6 +126,51 @@
       "resumen": "SENER delegó facultades del artículo 64 de su Reglamento Interior en coordinaciones y subdirecciones de la Dirección General de Impacto Social, Consulta Previa y Ocupación Superficial. La delegación no impide el ejercicio directo por la autoridad superior.",
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5787304&fecha=13/05/2026",
       "institucion": "SENER"
+    },
+    {
+      "institucion": "SENER",
+      "fecha_dof": "2026-05-08",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5786923&fecha=08/05/2026",
+      "codigo_dof": "5786923",
+      "titulo": "Ventanilla Única para trámites prioritarios de autoconsumo eléctrico",
+      "resumen": "SENER instituyó una Ventanilla Única para atender de forma prioritaria y simultánea trámites de autoconsumo aislado o interconectado de centrales entre 0.7 y 20 MW. Coordina actuaciones de SENER, CNE, CENACE y CFE, sin sustituir las autorizaciones individuales.",
+      "tema": "Ventanilla Única de Autoconsumo para centrales de 0.7 a 20 MW"
+    },
+    {
+      "institucion": "CENACE",
+      "fecha_dof": "2026-04-30",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5786368&fecha=30/04/2026",
+      "codigo_dof": "5786368",
+      "titulo": "CENACE informa la publicación de su Programa Institucional 2026-2030",
+      "resumen": "El CENACE informó la publicación de su Programa Institucional 2026-2030, emitido el 13 de abril de 2026, y proporcionó medios oficiales de consulta. El aviso no reproduce ni modifica el contenido del programa.",
+      "tema": "Programa Institucional 2026-2030 del CENACE"
+    },
+    {
+      "institucion": "CNE",
+      "fecha_dof": "2026-04-16",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5785045&fecha=16/04/2026",
+      "codigo_dof": "5785045",
+      "titulo": "Reglas para integrar almacenamiento eléctrico al sistema nacional",
+      "resumen": "La CNE emitió disposiciones nacionales para integrar sistemas de almacenamiento eléctrico al SEN. Distingue sistemas asociados a centrales, centros de carga, autoconsumo, infraestructura pública, no asociados y agrupados; fija requisitos de permisos, estudios, operación y participación transitoria.",
+      "tema": "Sistemas de almacenamiento de energía eléctrica en el SEN"
+    },
+    {
+      "institucion": "CNE",
+      "fecha_dof": "2026-04-16",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5785044&fecha=16/04/2026",
+      "codigo_dof": "5785044",
+      "titulo": "Nuevas disposiciones para generación eléctrica en cogeneración",
+      "resumen": "La CNE emitió disposiciones para centrales de cogeneración bajo autoconsumo o generación para el mercado. El acto define modalidades, evidencia técnica, capacidad, energía obligada y despachable, interconexión, medición y reglas transitorias de participación.",
+      "tema": "Cogeneración eléctrica bajo autoconsumo y mercado eléctrico"
+    },
+    {
+      "institucion": "SENER",
+      "fecha_dof": "2026-04-16",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5785043&fecha=16/04/2026",
+      "codigo_dof": "5785043",
+      "titulo": "Reglas para migrar voluntariamente permisos de producción independiente",
+      "resumen": "La Secretaría de Energía emitió lineamientos para que titulares de permisos vigentes de producción independiente migren voluntariamente a permisos de generación bajo la Ley del Sector Eléctrico. La solicitud debe presentarse antes del último año de vigencia del permiso legado y puede adoptar tres modalidades; la presentación no equivale a aprobación.",
+      "tema": "Migración de permisos de producción independiente de energía eléctrica"
     }
   ]
 }

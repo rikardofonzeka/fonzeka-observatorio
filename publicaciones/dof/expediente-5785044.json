@@ -1,0 +1,94 @@
+{
+  "codigo_dof": "5785044",
+  "fecha_dof": "2026-04-16",
+  "institucion": "CNE",
+  "titulo": "Nuevas disposiciones para generación eléctrica en cogeneración",
+  "tema": "Cogeneración eléctrica bajo autoconsumo y mercado eléctrico",
+  "resumen": "La CNE emitió disposiciones para centrales de cogeneración bajo autoconsumo o generación para el mercado. El acto define modalidades, evidencia técnica, capacidad, energía obligada y despachable, interconexión, medición y reglas transitorias de participación.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5785044&fecha=16/04/2026",
+  "tipo": "Acuerdo que expide disposiciones administrativas generales",
+  "contexto": "Las disposiciones desarrollan la Ley del Sector Eléctrico y su Reglamento respecto de la cogeneración y buscan vincular la capacidad autorizada con la demanda térmica del proceso industrial.",
+  "cambio": "Establece una regulación específica para acreditar la configuración de cogeneración, distinguir energía obligada y despachable y sujetar la operación y el mercado a criterios documentales y transitorios.",
+  "alcance": "Es de observancia nacional para generación en mercado y, en lo aplicable, autoconsumo en modalidad de cogeneración; alcanza a solicitantes, permisionarias, participantes de mercado, CNE y CENACE.",
+  "vigencia": "confirmada · 2026-04-17 · Día siguiente a su publicación en el Diario Oficial",
+  "actores": [
+    "Solicitantes y titulares de permisos de cogeneración · Según autoconsumo o generación para el mercado.",
+    "Comisión Nacional de Energía · Otorga permisos, regula y supervisa.",
+    "CENACE y participantes del mercado · Interconexión, medición, ofertas y operación aplicables."
+  ],
+  "analisis": [
+    {
+      "titulo": "Aplicabilidad regulatoria",
+      "texto": "La regulación cubre autoconsumo y generación para el mercado en modalidad de cogeneración. [F1 Numerales 1.1 a 1.3 y 2.1]\n\nLa entrada en vigor ocurre el día siguiente de la publicación y existen reglas transitorias hasta la actualización de instrumentos técnicos y de mercado. [F1 Transitorios primero a octavo]\n\nLa desaparición del objeto del permiso puede actualizarse bajo la condición y procedimiento previstos para energía obligada, con oportunidad de justificación técnica. [F1 Numeral 3.7]\n\nLa norma exige reportar anualmente a la CNE el perfil de demanda térmica del ejercicio anterior antes de finalizar enero. [F1 Numeral 2.12]\n\nSe prevé continuidad de condiciones de despacho para permisos legados que migren y publicación de formatos dentro de treinta días naturales desde la entrada en vigor. [F1 Transitorios séptimo y octavo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Requisitos técnicos documentales",
+      "texto": "La solicitud debe acreditar configuración, demanda térmica, cargas y balances documentales conforme al supuesto aplicable. [F1 Numeral 2.4]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Operación y mercado",
+      "texto": "La entrada en vigor ocurre el día siguiente de la publicación y existen reglas transitorias hasta la actualización de instrumentos técnicos y de mercado. [F1 Transitorios primero a octavo]\n\nLa desaparición del objeto del permiso puede actualizarse bajo la condición y procedimiento previstos para energía obligada, con oportunidad de justificación técnica. [F1 Numeral 3.7]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes y titulares de permisos de cogeneración",
+      "accion": "Integrar la evidencia técnica y documental exigida para la figura y modalidad aplicables.",
+      "tipo": "Obligación",
+      "condicion": "Al solicitar o mantener un permiso de cogeneración.",
+      "momento": "En la solicitud y durante el cumplimiento del permiso.",
+      "evidencia": "Solicitud, configuración, balances, medición, estudios y resoluciones.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes y titulares de permisos de cogeneración",
+      "accion": "Revisar el régimen transitorio y documentar cualquier justificación técnica requerida sin asumir su procedencia.",
+      "tipo": "Verificación",
+      "condicion": "Mientras sigan pendientes ajustes de reglas o se actualice el supuesto del numeral 3.7.",
+      "momento": "Antes del evento o plazo regulatorio aplicable.",
+      "evidencia": "Ofertas, mediciones, justificación presentada y resolución de la CNE.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes y titulares de permisos de cogeneración",
+      "accion": "Presentar el informe anual de demanda térmica ante la CNE.",
+      "tipo": "Obligación",
+      "condicion": "Titular de permiso en modalidad de cogeneración.",
+      "momento": "A más tardar el 31 de enero de cada año.",
+      "evidencia": "Acuse de presentación del perfil anual del ejercicio anterior.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial HTML en SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5785044",
+      "localizador": "Encabezado, artículo único y firma del Director General de la CNE; Numerales 1.1 a 1.4, capítulos II y III, transitorios; Considerandos; numerales 1.1 a 1.4 y 2.1 a 2.5; Numerales 2.1 a 2.5 y 3.1 a 3.7; transitorios segundo a octavo; Numerales 1.3, 2.1, 2.4 y capítulo III; Numerales 2.1 a 2.5 y transitorios primero a octavo; Transitorio Primero; Considerandos y artículo único; Transitorios segundo a sexto; Numerales 1.1 a 1.3 y 2.1; Numeral 2.4; Transitorios primero a octavo; Numeral 3.7; Numeral 2.12; Transitorios séptimo y octavo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-16. El expediente no incorpora información posterior a ese día.",
+    "No se usaron fuentes ni hechos posteriores al 16 de abril de 2026.",
+    "Se omiten parámetros operativos sensibles y cualquier instrucción que facilite afectaciones a infraestructura.",
+    "La edición matutina fue confirmada en la ficha oficial del DOF el 29 de noviembre de 2026.",
+    "Se cotejó el texto oficial HTML completo (considerandos, capítulos I a III, ocho transitorios y firma). No se presume la lectura de otros instrumentos referidos ni la equivalencia binaria del DOC.",
+    "Las personas interesadas deben acreditar la configuración y demandas del sistema conforme al régimen aplicable. Las reglas transitorias mantienen instrumentos y formatos provisionales hasta que se emitan o adapten los definitivos; la publicación no sustituye permisos ni estudios individuales."
+  ],
+  "pdf_oficial": null
+}
