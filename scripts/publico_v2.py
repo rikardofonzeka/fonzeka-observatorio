@@ -28,10 +28,25 @@ def official(url):
         return u.scheme=='https' and not u.username and not u.password and not u.port and (host=='gob.mx' or host.endswith('.gob.mx') or host=='cfe.mx' or host.endswith('.cfe.mx'))
     except ValueError: return False
 
+
 def note(url, code):
-    if not official(url): return False
-    u=urlparse(url)
-    return (u.hostname=='sidof.segob.gob.mx' and u.path in (f'/notas/{code}',f'/notas/docFuente/{code}')) or (u.hostname=='dof.gob.mx' and u.path=='/nota_detalle.php' and parse_qs(u.query).get('codigo')==[code])
+    if not official(url):
+        return False
+
+    u = urlparse(url)
+
+    return (
+        u.hostname == 'sidof.segob.gob.mx'
+        and u.path in (
+            f'/notas/{code}',
+            f'/notas/docFuente/{code}',
+            f'/notas/getDoc/{code}'
+        )
+    ) or (
+        u.hostname == 'dof.gob.mx'
+        and u.path == '/nota_detalle.php'
+        and parse_qs(u.query).get('codigo') == [code]
+    )
 
 def card(data):
     fields(data,CARD)
