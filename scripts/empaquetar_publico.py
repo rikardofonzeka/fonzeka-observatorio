@@ -22,6 +22,7 @@ def empaquetar(root, output):
         'proyecto-oasis.pdf',
         'chicoasen-ii/chicoasen-ii-expediente.pdf',
         'publicaciones/panorama-social-alc-2026.html',
+        'publicaciones/fonzeka_MAC_referencias_documentales_2026.pdf',
         'monitor-dof/index.html',
         'proyectos-mixtos/index.html',
         'proyectos-mixtos/data/proyectos.json',
