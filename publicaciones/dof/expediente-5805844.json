@@ -1,0 +1,75 @@
+{
+  "codigo_dof": "5805844",
+  "fecha_dof": "2026-11-30",
+  "institucion": "SENER",
+  "titulo": "Protección radiológica: actualización normativa y periodo de transición",
+  "tema": "Protección radiológica y dosimetría",
+  "resumen": "La NOM establece criterios dosimétricos de protección radiológica y sustituirá la norma de 2013 al entrar en vigor. Su cumplimiento comprende evidencia documental de los cálculos aplicables.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5805844&fecha=30/11/2026",
+  "tipo": "Norma Oficial Mexicana",
+  "contexto": "El proyecto fue aprobado para consulta el 18 de septiembre de 2025, el aviso se publicó el 19 de marzo de 2026 y el comité resolvió las propuestas el 13 de agosto de 2026. La norma fue expedida el 12 de noviembre de 2026. CFE Laguna Verde participó en el comité y grupo de trabajo.",
+  "cambio": "Sustitución normativa diferida: la NOM de 2013 será abrogada al entrar en vigor la nueva. La norma definitiva establece criterios de cálculo y evaluación documental de conformidad; no se atribuyen cambios técnicos específicos respecto de 2013 sin cotejo completo.",
+  "alcance": "Aplica cuando se estimen las magnitudes dosimétricas previstas con fines de protección radiológica. El interés público protegido incluye la salud e integridad de trabajadores. No implica por sí misma cambios de capacidad eléctrica, tarifas o condiciones de despacho.",
+  "vigencia": "prevista · 2027-05-29 · 180 días naturales siguientes a la publicación, fecha calculada.",
+  "actores": [
+    "Sujetos comprendidos en la NOM · Conforme al campo de aplicación",
+    "CNSNS · En el ámbito de sus atribuciones"
+  ],
+  "analisis": [
+    {
+      "titulo": "Vigencia y transición",
+      "texto": "Entrada en vigor 180 días naturales después de la publicación. [F1 Página 22, transitorio primero; F2 Transitorio primero]\n\nAbrogación de la NOM 2013 al entrar en vigor la NOM 2026. [F1 Página 22, transitorio segundo]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Conformidad documental",
+      "texto": "Evaluación de conformidad documental y vigilancia por la autoridad nuclear. [F1 Página 22, numerales 5 y 6]\n\nEl texto definitivo incluye cuatro ecuaciones y tres tablas de referencia dosimétrica; su evaluación de conformidad contempla revisión documental. [F1 Páginas 19–22, numerales 3 a 5]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Sujetos comprendidos en la NOM",
+      "accion": "Revisar procedimientos y evidencia documental antes de la vigencia prevista.",
+      "tipo": "Recomendación",
+      "condicion": "Aplicabilidad confirmada",
+      "momento": "Durante la transición",
+      "evidencia": "Inventario de procedimientos y documentación revisada",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "NOM-001-NUCL-2026, edición matutina DOF",
+      "url": "https://sidof.segob.gob.mx/notas/getNewsletter/30-11-2026/Matutina/331225",
+      "localizador": "Páginas 17 y 22, encabezado y firma; Páginas 19–22, numerales 1, 3 a 6 y transitorios; Páginas 17–18, considerandos y prefacio; página 22, firma; Página 19, numerales 1 y 2; Página 22, numerales 5 y 6 y transitorios; Página 22, transitorio primero; Página 22, transitorio segundo; Página 22, numerales 5 y 6; Páginas 19–22, numerales 3 a 5"
+    },
+    {
+      "id": "F2",
+      "titulo": "Texto oficial HTML NOM-001-NUCL-2026, cotejado con edición impresa",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5805844",
+      "localizador": "Transitorio primero"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-11-30.",
+    "Se revisó visualmente la representación oficial PDF, páginas 17–22, incluyendo secciones 0–8, cuatro ecuaciones, tres tablas, dos transitorios y firma. El HTML oficial se cotejó con el PDF para los elementos gráficos que no aparecen como texto.",
+    "No se presenta comparación técnica pormenorizada con la NOM de 2013; su identidad y abrogación futura se sustentan en el transitorio segundo. No se reproducen parámetros técnicos ni se deducen impactos operativos específicos.",
+    "El PDF privado de apoyo tiene huella registrada por el servidor, pero no se descargó independientemente en esta ejecución; se utilizó la edición pública oficial. Las huellas de las fuentes públicas quedan a comprobación del servidor.",
+    "Durante la transición se recomienda revisar la documentación de conformidad y los procedimientos aplicables, bajo responsabilidad de personal competente. La exigibilidad de la nueva NOM se distingue de la publicación y no se anticipa."
+  ],
+  "pdf_oficial": {
+    "url": "https://sidof.segob.gob.mx/notas/getNewsletter/30-11-2026/Matutina/331225",
+    "tipo": "edicion",
+    "paginas": ""
+  }
+}
