@@ -1,0 +1,87 @@
+{
+  "codigo_dof": "5805862",
+  "fecha_dof": "2026-11-30",
+  "institucion": "CFE",
+  "titulo": "Tarifas finales del Suministro Básico aplicables desde noviembre de 2026",
+  "tema": "Tarifas finales del Suministro Básico",
+  "resumen": "La CNE notificó a la CFE las tarifas finales del Suministro Básico aplicables desde el 1 de noviembre de 2026 y hasta que sean modificadas o sustituidas. El Anexo II contiene los cargos por división y categoría; el factor de ajuste de los cargos de generación respecto de octubre fue 0.00%.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5805862&fecha=30/11/2026",
+  "tipo": "Acto administrativo individual tarifario con oficio y anexos",
+  "contexto": "El acto se apoya en el acuerdo anual CT/11.SE/8-2025 y en las tarifas reguladas de transmisión, distribución, operación de la suministradora, operación del CENACE y servicios conexos no incluidos en el MEM. Los cargos de generación se actualizan mensualmente con base en los costos reconocidos para 2026.",
+  "cambio": "Para noviembre se mantuvo en 0.00% el ajuste de los cargos de energía y capacidad frente al mes inmediato anterior; además, se acreditaron 1,104 millones de pesos del diferencial pendiente de costos de generación. Los cuadros tarifarios completos se publicaron por división y categoría.",
+  "alcance": "Obliga directamente a la CFE en su modalidad de Suministradora de Servicios Básicos y afecta a sus personas usuarias según división, categoría y unidad de cobro. Las tarifas son máximas; cualquier acuerdo convencional o descuento depende de criterios de la CNE validados por SENER y de su registro cuando corresponda.",
+  "vigencia": "confirmada · 2026-11-01 · Aplicación desde el 1 de noviembre de 2026 y hasta que las tarifas sean modificadas o sustituidas; la publicación en el DOF no condiciona el inicio de su aplicación.",
+  "actores": [
+    "Comisión Nacional de Energía · Determina, notifica y supervisa las tarifas finales.",
+    "Comisión Federal de Electricidad, Suministradora de Servicios Básicos · Aplica las tarifas y cumple las obligaciones de publicidad e informe.",
+    "Personas usuarias del Suministro Básico · Reciben la aplicación de cargos según división, categoría y consumo.",
+    "Secretaría de Energía · Emitió opinión favorable y valida criterios para acuerdos o descuentos."
+  ],
+  "analisis": [
+    {
+      "titulo": "Mecanismo tarifario y variables",
+      "texto": "La CNE notificó a la CFE las tarifas finales aplicables desde el 1 de noviembre de 2026 y hasta su modificación o sustitución. [F1 líneas 24-30]\n\nEl factor de ajuste de los cargos de generación para noviembre fue 0.00% respecto del mes inmediato anterior. [F1 líneas 65-67]\n\nLa determinación acredita 1,104 millones de pesos del diferencial pendiente de costos de generación y distribuye la recuperación de diferenciales por componentes conforme al acuerdo anual. [F1 líneas 61-65]\n\nLas tarifas son máximas; acuerdos o descuentos requieren los criterios regulatorios correspondientes y validación de SENER. [F1 líneas 33 y 54-55]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Obligaciones de publicación y aplicación",
+      "texto": "CFE debe aplicar los cuadros del Anexo II y reportar a la CNE el cumplimiento de la publicación en el DOF dentro de los cinco días hábiles siguientes. [F1 líneas 27-31 y Anexo II, líneas 69-2884]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Comisión Federal de Electricidad, Suministradora de Servicios Básicos",
+      "accion": "Aplicar los cargos del Anexo II según división, categoría y unidad de cobro.",
+      "tipo": "Obligación",
+      "condicion": "A personas usuarias del Suministro Básico comprendidas por el acto.",
+      "momento": "Desde el 1 de noviembre de 2026 y hasta modificación o sustitución.",
+      "evidencia": "Cuadros tarifarios aplicados y trazabilidad de facturación por categoría.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Federal de Electricidad, Suministradora de Servicios Básicos",
+      "accion": "Informar por escrito a la CNE el cumplimiento de la publicación en el DOF.",
+      "tipo": "Obligación",
+      "condicion": "Después de la publicación oficial del 30 de noviembre de 2026.",
+      "momento": "Dentro de los cinco días hábiles siguientes a la publicación.",
+      "evidencia": "Acuse del escrito presentado ante la CNE.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas usuarias del Suministro Básico",
+      "accion": "Verificar la división, categoría y unidades aplicadas antes de comparar cargos.",
+      "tipo": "Recomendación",
+      "condicion": "Cuando se analice un recibo o impacto económico individual.",
+      "momento": "En la revisión de facturación de noviembre de 2026.",
+      "evidencia": "Recibo, historial de consumo y cuadro aplicable del Anexo II.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "TARIFAS Finales del Suministro Básico aplicables a partir del 1 de noviembre de 2026",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5805862",
+      "localizador": "encabezado y líneas 4, 9-26; líneas 24-33, 59-70 y Anexo II, líneas 72-2884; líneas 48-63; líneas 59-70 y Anexo II, líneas 72-2884; líneas 26-35 y 54-55; líneas 26-31; líneas 26, 58-60; líneas 56 y 65-70; líneas 24-30; líneas 65-67; líneas 61-65; líneas 27-31 y Anexo II, líneas 69-2884; líneas 33 y 54-55"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-02.",
+    "El expediente no recalcula recibos individuales ni sustituye la selección de división y categoría tarifaria del Anexo II.",
+    "El factor de ajuste de 0.00% se refiere a los cargos de generación frente al mes inmediato anterior; no acredita por sí solo invariabilidad de todos los componentes de facturación.",
+    "No se evaluaron acuerdos convencionales o descuentos particulares, pues el acto no acredita su existencia para usuarios específicos.",
+    "El expediente acredita un acto tarifario completo y vigente desde el 1 de noviembre de 2026, con tablas regionales y por categoría. La ausencia de incremento porcentual en los cargos de generación no significa que todos los componentes o recibos individuales sean idénticos, pues la facturación depende de la categoría, división, consumo y demás cargos aplicables."
+  ],
+  "pdf_oficial": null
+}
