@@ -1,0 +1,143 @@
+{
+  "codigo_dof": "5806115",
+  "fecha_dof": "2026-12-01",
+  "institucion": "SENER",
+  "titulo": "La NOM-031-NUCL-2026 precisa la evidencia de capacitación en protección radiológica",
+  "tema": "Capacitación y cumplimiento en protección radiológica",
+  "resumen": "La NOM-031-NUCL-2026 establece requisitos obligatorios de capacitación inicial y periódica para encargados y auxiliares de seguridad radiológica y demás personal ocupacionalmente expuesto. Define duraciones mínimas, autorización de quienes capacitan, conservación de evidencia y evaluación de la conformidad. Entrará en vigor 180 días naturales después de su publicación.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5806115&fecha=01/12/2026",
+  "tipo": "Norma Oficial Mexicana",
+  "contexto": "La norma definitiva deriva del proyecto publicado el 2 de agosto de 2024 y de la consulta pública resuelta por el comité competente. Sustituirá a la NOM-031-NUCL-2011 cuando entre en vigor.",
+  "cambio": "Frente a la NOM de 2011, la NOM de 2026 conserva los mínimos iniciales de 40 horas para el POE y 80 para el ESR clase C, y reduce de 144 a 120 horas el curso avanzado para ESR y auxiliares A/B. Conserva el curso anual para el POE registrado y exige informar a la Comisión los temas, la duración y las constancias de aprobación. La sección 5 ya no formula por separado la actualización quinquenal de 40 horas para ESR y auxiliares que preveía el numeral 6.1.1 de 2011. La nueva NOM exige conservar la documentación de cumplimiento al menos cinco años.",
+  "alcance": "Aplica al Encargado de Seguridad Radiológica, su auxiliar y al Personal Ocupacionalmente Expuesto en instalaciones, actividades o prácticas reguladas por la CNSNS. Excluye al POE de centrales nucleoeléctricas y establecimientos de diagnóstico médico con rayos X, sujetos a normativa específica.",
+  "vigencia": "prevista · 2027-05-30 · Transcurso de 180 días naturales siguientes al día de publicación en el DOF; al entrar en vigor se abroga la NOM-031-NUCL-2011.",
+  "actores": [
+    "Comisión Nacional de Seguridad Nuclear y Salvaguardias · Autoriza, reconoce cursos, verifica cumplimiento y aplica el marco sancionador competente.",
+    "Titulares de autorizaciones, permisos o licencias y permisionarios · Deben asegurar capacitación, registros, constancias y evidencia de su personal comprendido.",
+    "Encargados y auxiliares de seguridad radiológica · Requieren capacitación por clase y participan en la capacitación específica y periódica.",
+    "Personal ocupacionalmente expuesto comprendido · Debe acreditar escolaridad mínima, capacitación inicial y capacitación anual.",
+    "Personas y entidades capacitadoras · Deben contar con autorización y cumplir manuales, evaluaciones y experiencia exigida."
+  ],
+  "analisis": [
+    {
+      "titulo": "Aplicabilidad y exclusiones",
+      "texto": "La NOM aplica a ESR, auxiliares y POE, pero excluye al personal de centrales nucleoeléctricas y de establecimientos de diagnóstico médico con rayos X. [F1 numerales 1.1 a 1.3, líneas 140-152; F2 numerales 1 y 2]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Capacitación inicial y periódica",
+      "texto": "La capacitación inicial mínima es de 40 horas para POE, 80 para ESR clase C y 120 para ESR clase A o B y auxiliares A o B. [F1 numerales 4.1.1, 4.2.1 y 4.3.1, líneas 182-193; F2 apéndices A.1, B.1 y C.1]\n\nTodo POE registrado debe aprobar capacitación anual elaborada e impartida por el ESR de la instalación y sus resultados deben notificarse en el informe anual pertinente. [F1 numeral 5.1, líneas 195-197; F2 numerales 6.2.1 y 6.2.2]\n\nQuienes impartan cursos requieren autorización de la CNSNS; la aprobación exige calificación mínima de 8 y la documentación asociada debe conservarse por al menos cinco años. [F1 numerales 3.2, 3.6, 3.7 y 6, líneas 168-223]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Evaluación, verificación y evidencia",
+      "texto": "Quienes impartan cursos requieren autorización de la CNSNS; la aprobación exige calificación mínima de 8 y la documentación asociada debe conservarse por al menos cinco años. [F1 numerales 3.2, 3.6, 3.7 y 6, líneas 168-223]\n\nLa CNSNS evalúa la conformidad y verifica el cumplimiento con revisión documental y, para la capacitación periódica, examen oral por muestreo. [F1 numerales 7 y 8, líneas 225-305]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Entrada en vigor y abrogación",
+      "texto": "La NOM entrará en vigor 180 días naturales después de su publicación y entonces abrogará la NOM-031-NUCL-2011. [F1 transitorios primero y segundo, líneas 322-325]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Continuidades y cambios frente a la NOM de 2011",
+      "texto": "El curso avanzado inicial para ESR y auxiliares A/B pasa de 144 a 120 horas. Permanecen las 40 horas del POE y las 80 del ESR clase C. [F1 numerales 4.1.1, 4.2.1 y 4.3.1; F2 apéndices A.1, B.1 y C.1]\n\nLa capacitación anual del POE ya existía. La nueva NOM precisa su evidencia en el informe anual y fija en cinco años la conservación mínima de la documentación de cumplimiento. [F1 numerales 3.7 y 5.1; F2 numerales 6.2.1, 6.2.2 y 9.2.3]\n\nLa sección 5 de la NOM de 2026 regula la capacitación anual del POE sin reproducir por separado el curso quinquenal de 40 horas para ESR y auxiliares del numeral 6.1.1 de 2011. [F1 sección 5, numeral 5.1; F2 numeral 6.1.1 y apéndice D.1]\n\nLa NOM de 2011 ya contemplaba revisar los materiales, observar el desarrollo del curso y verificar visual y documentalmente la evaluación. La NOM de 2026 desglosa criterios de comprobación por disposición y prevé, para la capacitación periódica, preguntas orales a una muestra aleatoria del POE, además de la revisión documental. [F2 numerales 9.2.1, 9.2.2 y 9.2.3; F1 numeral 7.1, tablas de evaluación de la conformidad, y sección 8]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Titulares de autorizaciones, permisos o licencias y permisionarios",
+      "accion": "Levantar una matriz de personal, clase, constancias, escolaridad, capacitación específica y fechas de actualización anual.",
+      "tipo": "Recomendación",
+      "condicion": "Para el personal comprendido por la NOM y antes de su entrada en vigor.",
+      "momento": "Durante el periodo de transición.",
+      "evidencia": "Matriz documental y expedientes individuales disponibles para verificación.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Titulares de autorizaciones, permisos o licencias y permisionarios",
+      "accion": "Conservar por al menos cinco años la documentación asociada al cumplimiento en formato físico o digital.",
+      "tipo": "Obligación",
+      "condicion": "Respecto de la documentación generada bajo la NOM.",
+      "momento": "Durante todo el periodo de conservación exigido.",
+      "evidencia": "Repositorio controlado con constancias, registros y trazabilidad.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Encargados y auxiliares de seguridad radiológica",
+      "accion": "Elaborar e impartir la capacitación anual basada en necesidades y reportar temas, duración y constancias en el informe anual.",
+      "tipo": "Obligación",
+      "condicion": "Para todo POE registrado de la instalación comprendida.",
+      "momento": "Con periodicidad anual una vez vigente la NOM.",
+      "evidencia": "Programa, evaluación, listas o constancias e informe anual presentado.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Personas y entidades capacitadoras",
+      "accion": "Comprobar autorización, manual de entrenamiento, experiencia de instructores y método de evaluación antes de impartir cursos.",
+      "tipo": "Obligación",
+      "condicion": "Cuando se impartan cursos de protección radiológica sujetos a la NOM.",
+      "momento": "Antes y durante cada curso.",
+      "evidencia": "Autorización vigente, manual aprobado y expedientes de instructores y evaluaciones.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Seguridad Nuclear y Salvaguardias",
+      "accion": "Verificar la preparación del marco de autorización, reconocimiento y evaluación de la conformidad para la entrada en vigor.",
+      "tipo": "Verificación",
+      "condicion": "Conforme a sus atribuciones como autoridad normalizadora.",
+      "momento": "Antes y después de la entrada en vigor.",
+      "evidencia": "Actos de autorización, reconocimiento, diligencias y resultados documentados.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "NORMA Oficial Mexicana NOM-031-NUCL-2026, Requisitos para la capacitación del personal ocupacionalmente expuesto a radiaciones ionizantes",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5806115",
+      "localizador": "líneas 0-14 y firma en línea 326; líneas 140-180, 182-225, 302-325; líneas 7-14 y 322-326; numerales 3.3, 3.6, 3.7, 4.1.1, 4.2.1, 4.3.1 y 5.1; líneas 140-152; transitorios primero y segundo, líneas 322-325; líneas 9-13; transitorio segundo, línea 325; numerales 1.1 a 1.3, líneas 140-152; numerales 4.1.1, 4.2.1 y 4.3.1, líneas 182-193; numeral 5.1, líneas 195-197; numerales 3.2, 3.6, 3.7 y 6, líneas 168-223; numerales 7 y 8, líneas 225-305; numerales 4.1.1, 4.2.1 y 4.3.1; numerales 3.7 y 5.1; sección 5, numeral 5.1; numeral 7.1, tablas de evaluación de la conformidad, y sección 8"
+    },
+    {
+      "id": "F2",
+      "titulo": "NOM-031-NUCL-2011, Requisitos para el entrenamiento del personal ocupacionalmente expuesto a radiaciones ionizantes",
+      "url": "https://dof.gob.mx/normasOficiales/4537/sener2/sener2.htm",
+      "localizador": "identificación de la norma y numerales 1 y 2; numerales 4.2, 6.1.1, 6.2.1, 6.2.2 y 9.2; apéndices A.1, B.1 y C.1; numerales 4.2, 5.1.1.1, 5.2.1.1, 5.3.1.1, 6.1.1, 6.2.1, 6.2.2 y 9.2; apéndices A.1, B.1 y C.1; numerales 1 y 2; apéndices A.1, B.1 y C.1; numerales 6.2.1 y 6.2.2; numerales 6.2.1, 6.2.2 y 9.2.3; numeral 6.1.1 y apéndice D.1; numerales 9.2.1, 9.2.2 y 9.2.3"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-02.",
+    "La fecha de entrada en vigor se calculó a partir del transitorio; cualquier criterio oficial posterior sobre el cómputo deberá prevalecer.",
+    "El expediente resume obligaciones de cumplimiento y no reproduce contenidos operativos sensibles de prácticas o instalaciones.",
+    "No se evaluó la situación particular de un permisionario ni la suficiencia de constancias o cursos específicos.",
+    "El cotejo se limita a estas dos NOM y no determina si otras disposiciones o condiciones particulares exigen actualizaciones adicionales. La consulta posterior del texto de 2011 no amplía el corte documental del 2 de diciembre de 2026.",
+    "La NOM de 2026 hace más explícita la evidencia de cumplimiento: exige la constancia inicial para solicitar el registro del POE, incorpora al informe anual la evidencia de aprobación de los cursos y fija un plazo mínimo de conservación documental de cinco años. La NOM de 2011 ya contemplaba reconocimiento previo de cursos, evaluación documental y capacitación anual del POE. Antes de la entrada en vigor, conviene actualizar matrices de capacitación y expedientes individuales conforme al nuevo texto y revisar por separado las condiciones aplicables a cada permiso o licencia."
+  ],
+  "pdf_oficial": null
+}
