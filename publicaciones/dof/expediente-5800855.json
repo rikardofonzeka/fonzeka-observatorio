@@ -1,0 +1,118 @@
+{
+  "codigo_dof": "5800855",
+  "fecha_dof": "2026-10-09",
+  "institucion": "CFE",
+  "titulo": "CFE especializa la gestión de generación, redes y política comercial",
+  "tema": "Gobernanza corporativa y mercado eléctrico",
+  "resumen": "Reorganización de responsabilidades de generación, redes y política comercial.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5800855&fecha=09/10/2026",
+  "tipo": "Modificación de estatuto orgánico",
+  "contexto": "Aprobación por Consejo el 28 de septiembre de 2026.",
+  "cambio": "Redistribución de atribuciones y coordinación entre operación y representación comercial.",
+  "alcance": "Organización interna y continuidad jurídica, sin modificación automática de contratos externos.",
+  "vigencia": "prevista · 2026-10-10 · Día siguiente a publicación",
+  "actores": [
+    "CFE y Dirección General · Según competencias",
+    "Generación y Productores Externos · Según competencias",
+    "Redes Eléctricas · Según competencias",
+    "Política Comercial · Según competencias"
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza y transición",
+      "texto": "Consejo aprobó modificaciones el 28 de septiembre mediante CA-CFE-083/2026. [F1 Preámbulo]\n\nSe especializan tres direcciones y se deroga capítulo IX. [F1 arts.4,15,15 Bis,15 Ter,16]\n\nSe ajustan delegación, representación jurídica y suplencias. [F1 arts.23–25,81,87,100]\n\nEntrada en vigor al día siguiente de publicación y 90 días naturales para armonización interna. [F1 transitorios primero y segundo]\n\nSe preservan derechos laborales y continuidad de asuntos y actos compatibles; se prevé actualización de manuales. [F1 transitorios tercero a undécimo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Mercado y coordinación",
+      "texto": "Generación administra relación técnica y contractual y proporciona información a Política Comercial. [F1 art.26 I]\n\nRedes dirige transmisión y distribución, valida y gestiona proyectos de inversión. [F1 art.26 Bis I–VIII]\n\nPolítica Comercial dirige estrategia MEM y autoriza coberturas conforme a límites aprobados. [F1 art.26 Ter I,VIII,XXIII]\n\nCoordinación de Contratos de Producción Externa administra contratos independientes y ejecuta representación de centrales comprendidas conforme a directrices comerciales. [F1 art.43 Quater I–VII]\n\nSe prevé seguimiento de liquidaciones, tarifas, CEL y desempeño de filiales sin sustituir otras competencias. [F1 arts.28 XV Bis y Ter,52 III–IX Ter]\n\nServicios Especializados depende de Dirección General y conectividad de Política Comercial. [F1 arts.14 VI,15 Ter,38 Bis,53 Bis]\n\nLa especialización exige coordinación; no acredita ahorros ni cambios automáticos de contratos externos. [F1 arts.26,26 Bis,26 Ter,43 Quater; transitorios]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "CFE y Dirección General",
+      "accion": "Armonizar disposiciones internas",
+      "tipo": "Obligación",
+      "condicion": "Entrada en vigor",
+      "momento": "90 días naturales desde entrada en vigor",
+      "evidencia": "Normativa armonizada",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Generación y Productores Externos",
+      "accion": "Proporcionar información técnica y ejecutar representación de centrales comprendidas conforme a directrices comerciales",
+      "tipo": "Obligación",
+      "condicion": "Según atribuciones",
+      "momento": "Desde entrada en vigor",
+      "evidencia": "Registros de coordinación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Redes Eléctricas",
+      "accion": "Dirigir procesos y validar proyectos de inversión",
+      "tipo": "Obligación",
+      "condicion": "Ámbito de competencia",
+      "momento": "Desde entrada en vigor",
+      "evidencia": "Programas e indicadores",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Política Comercial",
+      "accion": "Dirigir estrategia comercial y autorizar coberturas dentro de límites aprobados",
+      "tipo": "Obligación",
+      "condicion": "Según atribuciones",
+      "momento": "Desde entrada en vigor",
+      "evidencia": "Autorizaciones",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE y Dirección General",
+      "accion": "Preservar continuidad de trámites y derechos laborales",
+      "tipo": "Obligación",
+      "condicion": "Transición",
+      "momento": "Desde entrada en vigor",
+      "evidencia": "Registros de transición",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE y Dirección General",
+      "accion": "Documentar matriz de responsabilidades",
+      "tipo": "Recomendación",
+      "condicion": "Implementación",
+      "momento": "Durante armonización",
+      "evidencia": "Matriz",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Modificaciones al Estatuto Orgánico de la Empresa Pública del Estado, Comisión Federal de Electricidad.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5800855",
+      "localizador": "Preámbulo y firma; arts.4,15–15 Ter,26–26 Ter; Preámbulo; arts.26–26 Ter,43 Quater,52; arts.4,15–16; transitorios; arts.26–26 Ter; transitorio segundo; Transitorio primero; Artículo único; arts.4,15,15 Bis,15 Ter,16; art.26 I; art.26 Bis I–VIII; art.26 Ter I,VIII,XXIII; art.43 Quater I–VII; arts.28 XV Bis y Ter,52 III–IX Ter; arts.14 VI,15 Ter,38 Bis,53 Bis; arts.23–25,81,87,100; transitorios primero y segundo; transitorios tercero a undécimo; arts.26,26 Bis,26 Ter,43 Quater; transitorios"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-10-09. El expediente no incorpora información posterior a ese día.",
+    "HTML recuperado mediante enlace de ficha oficial; lectura del preámbulo al cierre, 585 líneas. No se reproducen detalles sensibles. No se afirma ejecución posterior ni comparación exhaustiva con estatuto previo.",
+    "La eficacia depende de coordinación y armonización interna; no se acreditan resultados al corte."
+  ],
+  "pdf_oficial": null
+}
