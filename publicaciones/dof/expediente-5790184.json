@@ -1,0 +1,57 @@
+{
+  "codigo_dof": "5790184",
+  "fecha_dof": "2026-06-10",
+  "institucion": "SENER",
+  "titulo": "ININ difunde la actualización de su programa institucional 2026–2030",
+  "tema": "Planeación institucional",
+  "resumen": "El ININ informa que está disponible la actualización de su programa institucional 2026–2030, aprobada por el Consejo Directivo.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5790184&fecha=10/06/2026",
+  "tipo": "Aviso",
+  "contexto": "El aviso invoca instrumentos de planeación, presupuesto y gobernanza paraestatal, el PND y el programa sectorial energético.",
+  "cambio": "Difunde dos rutas oficiales de consulta del programa actualizado; no reproduce sus modificaciones sustantivas.",
+  "alcance": "Acto informativo dirigido a interesados en la planeación institucional.",
+  "vigencia": "no_aplica · Aviso informativo sin plazo específico ni cláusula de vigencia; no determina vigencia del programa.",
+  "actores": [
+    "ININ y Dirección General · Emisión y difusión",
+    "Consejo Directivo · Aprobación de actualización",
+    "Interesados · Consulta"
+  ],
+  "analisis": [
+    {
+      "titulo": "Identidad y difusión programática",
+      "texto": "El Consejo Directivo aprobó la actualización el 22 de mayo de 2026 mediante acuerdo CDININ/1.REX/2-2026, según el aviso. [F1 Preámbulo]\n\nEl aviso identifica dos medios de consulta oficiales del programa actualizado. [F1 Medios de consulta]\n\nLa fecha de emisión y firma es 22 de mayo de 2026, distinta de la publicación DOF del 10 de junio. [F1 Fecha de emisión y firma]\n\nEl aviso no reproduce metas ni asigna recursos; no acredita implementación. [F1 Texto íntegro]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Interesados",
+      "accion": "Comparar las versiones oficiales del programa si se requiere determinar cambios sustantivos",
+      "tipo": "Recomendación",
+      "condicion": "Evaluación de estrategia institucional",
+      "momento": "Antes de concluir sobre cambios",
+      "evidencia": "Versiones y localizadores",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso mediante el cual se informa la publicación de la actualización del Programa Institucional 2026-2030 del Instituto Nacional de Investigaciones Nucleares.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5790184",
+      "localizador": "Encabezado, preámbulo y firma; Preámbulo y denominación; Preámbulo; Medios de consulta; Texto del aviso; Denominación y medios de consulta; Texto íntegro; Fecha de emisión y firma"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-10. El expediente no incorpora información posterior a ese día.",
+    "HTML íntegro de 21 líneas cotejado con ficha oficial (fecha y edición). No contiene anexos incorporados ni transitorio.",
+    "Los programas externo actualizado y anterior no se cotejaron; el análisis se limita al aviso y no establece cambios de metas, presupuesto o estrategias. Los enlaces externos se identifican como medios de consulta, no como fuentes de hallazgos.",
+    "Se excluyen hechos posteriores al corte.",
+    "La difusión no acredita ejecución de objetivos ni permite identificar diferencias sustantivas respecto de la versión anterior sin comparar ambos programas."
+  ],
+  "pdf_oficial": null
+}
