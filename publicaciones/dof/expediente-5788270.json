@@ -1,0 +1,94 @@
+{
+  "codigo_dof": "5788270",
+  "fecha_dof": "2026-05-22",
+  "institucion": "CNE",
+  "titulo": "La CNE instrumenta tres formularios para permisos con almacenamiento eléctrico",
+  "tema": "Integración de almacenamiento eléctrico",
+  "resumen": "La CNE expide tres formularios específicos para solicitudes de generación y almacenamiento que instrumentan modalidades existentes, sin crear nuevos permisos.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788270&fecha=22/05/2026",
+  "tipo": "Acuerdo",
+  "contexto": "El acuerdo identifica como antecedentes los instrumentos de permisos de 2025 y las DACG de integración de SAEE publicadas el 16 de abril de 2026.",
+  "cambio": "Se incorporan campos y evidencia documental para respaldo propio y almacenamiento bajo contrato con CENACE.",
+  "alcance": "Solicitantes de generación con respaldo y almacenamiento contratado, según modalidad; no acredita otorgamiento de permisos.",
+  "vigencia": "confirmada · 2026-05-22 · Publicación DOF",
+  "actores": [
+    "Solicitantes · Según modalidad y actividad solicitada",
+    "CNE · Autoridad emisora y receptora",
+    "CENACE · Documentación y contratación aplicables",
+    "SENER · Autorización social y otros actos aplicables"
+  ],
+  "analisis": [
+    {
+      "titulo": "Aplicabilidad jurídica",
+      "texto": "Se aprueban tres formularios para generación con respaldo, autoconsumo interconectado de 0.7 a 20 MW y almacenamiento contratado con CENACE, sin nuevas figuras de permiso. [F1 Único, I–III]\n\nEl acuerdo instrumenta el transitorio octavo de las DACG de integración de SAEE, según el propio acuerdo. [F1 Considerandos, publicación del 16 de abril de 2026]\n\nEl acuerdo entra en vigor el día de su publicación. [F1 Transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Documentación por modalidad",
+      "texto": "El solicitante declara bajo protesta de decir verdad; el formato 10 requiere documentación complementaria aplicable no cargada previamente. [F1 Instrucciones 2–3]\n\nEl formulario general integra evidencia del proyecto, respaldo, programa de obras, capacidad técnica y financiera, requisitos por modalidad y declaraciones. [F1 Formato 09, F–O]\n\nLa vía simplificada solicita documentación de respaldo, grupo de autoconsumo, cronograma y financiamiento. [F1 Formato 10, II C–G y IV]\n\nLa solicitud de almacenamiento contratado exige evidencia del proyecto, pronunciamientos de CENACE, programa de obras, capacidad financiera y declaraciones. [F1 Formato 11, F–L]\n\nLos requisitos adicionales dependen de la figura solicitada, incluyendo autoconsumo, mercado mayorista y exportación; no son acumulativos indistintamente. [F1 Formato 09, L–N]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Condiciones de ejecución",
+      "texto": "El programa de obras incorpora compromiso de no suspenderlas más de tres meses y condiciona inicio de infraestructura a autorización social definitiva, conforme a la nota del formulario. [F1 Formatos 09 y 11, G]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes",
+      "accion": "Seleccionar formulario conforme a figura solicitada y reunir evidencia documental aplicable",
+      "tipo": "Recomendación",
+      "condicion": "Si solicita permiso",
+      "momento": "Antes de presentar solicitud",
+      "evidencia": "Formulario y anexos",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes",
+      "accion": "Presentar declaraciones y documentación complementaria aplicable",
+      "tipo": "Obligación",
+      "condicion": "Al tramitar permiso; instrucción 3 solo formato 10",
+      "momento": "Presentación",
+      "evidencia": "Solicitud y anexos",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes",
+      "accion": "Atender compromiso de continuidad de obras y condición de autorización social",
+      "tipo": "Obligación",
+      "condicion": "Formularios 09 y 11 según aplicación",
+      "momento": "Antes de iniciar obras y durante ejecución",
+      "evidencia": "Autorización y seguimiento de cronograma",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo CNE de formatos de integración SAEE",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788270",
+      "localizador": "Encabezado, preámbulo y firma del Director General, 12 de mayo de 2026; Único, I–III y párrafo final; Considerandos; Considerandos y formatos 09–11; Único e instrucciones; Único y formatos 09–11; Transitorio único; Único, I–III; Considerandos, publicación del 16 de abril de 2026; Instrucciones 2–3; Formato 09, F–O; Formato 10, II C–G y IV; Formato 11, F–L; Formatos 09 y 11, G; Formato 09, L–N"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-22. El expediente no incorpora información posterior a ese día.",
+    "HTML oficial de 610 líneas cotejado por segmentos continuos 0–195, 188–289, 269–442, 341–467, 449–577, 503–594 y 569–609; incluye tres formatos, instrucciones, transitorio y firma. Imágenes corresponden a controles de selección identificados por sus etiquetas textuales; no se reproduce diseño visual.",
+    "No se cotejaron los instrumentos antecedentes ni las plantillas XLSX externas; el análisis se limita a los requisitos expresos del acuerdo y no afirma cambios comparativos exhaustivos ni contenido de plantillas externas.",
+    "No se determina cumplimiento del plazo transitorio de las DACG de abril ni viabilidad técnica de proyectos. Se omiten detalles de diseño y operación de infraestructura.",
+    "La selección del formulario depende de la actividad solicitada; preparar documentación no equivale a obtener autorización."
+  ],
+  "pdf_oficial": null
+}
