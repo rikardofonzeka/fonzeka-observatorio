@@ -1,0 +1,74 @@
+{
+  "codigo_dof": "5788841",
+  "fecha_dof": "2026-05-28",
+  "institucion": "SENER",
+  "titulo": "Consulta pública sobre protección radiológica ocupacional y ambiental",
+  "tema": "Normalización nuclear y protección radiológica",
+  "resumen": "La CNSNS publica el extracto del PROY-NOM-041-NUCL-2025 y abre consulta pública de 60 días naturales; no expide una norma definitiva.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788841&fecha=28/05/2026",
+  "tipo": "Aviso de consulta pública",
+  "contexto": "El comité aprobó el proyecto el 18 de septiembre de 2025; el aviso invoca legislación de infraestructura de la calidad y seguridad radiológica.",
+  "cambio": "Se abre la posibilidad de presentar observaciones sobre una propuesta de protección radiológica ocupacional y ambiental que prevé evaluación documental de conformidad.",
+  "alcance": "Interesados en la consulta y sujetos potencialmente comprendidos en el proyecto; la aplicabilidad técnica específica requiere consultar el proyecto íntegro.",
+  "vigencia": "prevista · 2026-05-29 · Día siguiente a la publicación del aviso; no vigencia de una NOM definitiva.",
+  "actores": [
+    "CNSNS y Comité Consultivo Nacional de Normalización de Seguridad Nuclear y Salvaguardias · Emisión del aviso y recepción de observaciones",
+    "Personas interesadas y sujetos potencialmente afectados · Participación voluntaria; requisitos de presentación si deciden comentar"
+  ],
+  "analisis": [
+    {
+      "titulo": "Consulta pública y efectos jurídicos",
+      "texto": "El comité aprobó el proyecto el 18 de septiembre de 2025 para someterlo a consulta pública. [F1 Considerando tercero]\n\nEl aviso prevé 60 días naturales de consulta a partir de su entrada en vigor, el día siguiente a publicación. [F1 Considerando tercero y transitorio único]\n\nLas personas que decidan presentar comentarios deben remitirlos al comité mediante los formatos y medios previstos. [F1 Artículo segundo]\n\nLa publicación del extracto no constituye expedición de una NOM definitiva ni acredita cambios en autorizaciones individuales. [F1 Artículo primero y transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Objetivo de protección radiológica",
+      "texto": "La propuesta aborda protección radiológica ocupacional y ambiental en la operación normal de instalaciones nucleares y radiactivas; contempla aplicabilidad, exclusiones, registros y evaluación documental de conformidad. [F1 Artículo primero, síntesis]\n\nEl proyecto persigue protección de salud, ambiente e integridad laboral; invoca recomendaciones internacionales y declara que no es equivalente a una norma internacional. [F1 Artículo primero, objetivo y concordancia; considerandos primero y segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas interesadas y sujetos potencialmente afectados",
+      "accion": "Consultar el proyecto íntegro y valorar observaciones",
+      "tipo": "Recomendación",
+      "condicion": "Si existe interés en la propuesta",
+      "momento": "Durante el periodo de consulta",
+      "evidencia": "Proyecto consultado y comentarios preparados",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas interesadas y sujetos potencialmente afectados",
+      "accion": "Presentar comentarios al comité por los medios y formatos previstos",
+      "tipo": "Obligación",
+      "condicion": "Si decide participar",
+      "momento": "60 días naturales desde entrada en vigor del aviso",
+      "evidencia": "Acuse de presentación",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso de consulta pública PROY-NOM-041-NUCL-2025",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788841",
+      "localizador": "Encabezado, preámbulo y firma del Director General y Presidente del Comité, 22 de abril de 2026; Considerando tercero y artículo primero; Preámbulo y considerandos; Artículos primero y segundo; Artículo primero, síntesis; Artículos primero y segundo; transitorio único; Transitorio único; Considerando tercero; Considerando tercero y transitorio único; Artículo segundo; Artículo primero, objetivo y concordancia; considerandos primero y segundo; Artículo primero y transitorio único"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-28. El expediente no incorpora información posterior a ese día.",
+    "Ficha oficial y HTML completo cotejados el 14 de diciembre de 2026; 46 líneas desde encabezado hasta firma, incluidos tres considerandos, tabla del extracto, dos artículos y transitorio.",
+    "No se cotejaron los PDF externos del proyecto íntegro y formato de comentarios. Se analiza exclusivamente el aviso y no se reproducen ni evalúan límites técnicos, apéndices, especificaciones ni contenido de formatos externos.",
+    "No se calcula fecha final de consulta sin verificar régimen de cómputo. No se incorporan hechos posteriores al corte.",
+    "La decisión inmediata es revisar el proyecto y valorar comentarios. El aviso no acredita requisitos técnicos definitivos ni su implementación."
+  ],
+  "pdf_oficial": null
+}
