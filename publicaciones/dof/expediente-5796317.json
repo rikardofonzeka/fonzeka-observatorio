@@ -1,0 +1,129 @@
+{
+  "codigo_dof": "5796317",
+  "fecha_dof": "2026-08-14",
+  "institucion": "CENAGAS",
+  "titulo": "CENAGAS renueva la representación de usuarios del SISTRANGAS para prevenir conflictos de interés",
+  "tema": "Gobernanza y conflictos de interés",
+  "resumen": "Renovación de dos representaciones en comité consultivo del gestor independiente.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5796317&fecha=14/08/2026",
+  "tipo": "Convocatoria",
+  "contexto": "La convocatoria invoca legislación de hidrocarburos, acuerdo CA-007/2018 y código de ética aprobado mediante RES/751/2020; se atribuyen estas referencias al acto.",
+  "cambio": "Procedimiento de selección por experiencia directiva acreditada con puntuación proporcional.",
+  "alcance": "Participación voluntaria condicionada a requisitos; cargo honorífico y compromiso de abstención.",
+  "vigencia": "no_aplica · Convocatoria con calendario explícito de participación y resultados, sin cláusula específica de entrada en vigor; no implica ausencia de efectos jurídicos.",
+  "actores": [
+    "CENAGAS y UGTP · Organización y selección",
+    "Personas Usuarias del SISTRANGAS · Postulación voluntaria",
+    "Personas Usuarias Finales del SISTRANGAS · Postulación voluntaria"
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza y alcance",
+      "texto": "El acto invoca el artículo 100 LSH, 167 de su Reglamento y acuerdo CA-007/2018; renueva dos representaciones en el comité de prevención de conflictos. [F1 Preámbulo y A.I]\n\nEl comité comprende representantes del gestor, sistemas integrados y dos categorías de usuarios, además de invitados permanentes. [F1 A.I]\n\nLos representantes seleccionados deben firmar compromiso de abstención en decisiones con potencial conflicto de interés. [F1 C.II]\n\nEncargo honorífico de un año prorrogable una sola vez por igual periodo, sin relación laboral. [F1 A.I y D.I–II]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Procedimiento y calendario",
+      "texto": "Los postulantes deben entregar manifestación de interés y documentación de identidad, contrato, experiencia y aceptación del procedimiento hasta el 18 de septiembre de 2026. [F1 A.II–III, incisos a–g]\n\nDeben desecharse las postulaciones incompletas, falsas o extemporáneas. [F1 A.IV]\n\nCENAGAS debe verificar requisitos y evaluar expedientes, asignando 20 puntos a la mayor experiencia directiva acreditada y puntuación proporcional a los demás; seleccionará la puntuación mayor por categoría. [F1 B.I, numerales 1 y 2 y párrafos de metodología]\n\nDebe declararse desierta si no hay postulaciones o no hay suficientes perfiles idóneos. [F1 B.II, numerales 1 y 2]\n\nCENAGAS debe difundir resultados en el boletín del gestor a más tardar el 2 de octubre de 2026. [F1 C.I]\n\nLa convocatoria no explicita criterio de desempate ni vía de impugnación; no se deduce ausencia de vías legales externas. [F1 B–D]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas Usuarias del SISTRANGAS",
+      "accion": "Presentar manifestación y documentación completa",
+      "tipo": "Obligación",
+      "condicion": "Solo si decide postularse",
+      "momento": "Hasta 18 de septiembre de 2026",
+      "evidencia": "Acuse y documentos A.III",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas Usuarias Finales del SISTRANGAS",
+      "accion": "Presentar manifestación y documentación completa",
+      "tipo": "Obligación",
+      "condicion": "Solo si decide postularse",
+      "momento": "Hasta 18 de septiembre de 2026",
+      "evidencia": "Acuse y documentos A.III",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CENAGAS y UGTP",
+      "accion": "Verificar documentación, aplicar metodología de puntos por categoría y declarar desierta si se cumplen los supuestos expresos",
+      "tipo": "Obligación",
+      "condicion": "Procedimiento de selección",
+      "momento": "Antes de difusión de resultados",
+      "evidencia": "Evaluación y decisión documentadas",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CENAGAS y UGTP",
+      "accion": "Difundir resultados en boletín del gestor",
+      "tipo": "Obligación",
+      "condicion": "Conforme al procedimiento",
+      "momento": "Hasta 2 de octubre de 2026",
+      "evidencia": "Publicación en boletín",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas Usuarias del SISTRANGAS",
+      "accion": "Suscribir carta compromiso de abstención",
+      "tipo": "Obligación",
+      "condicion": "Si resulta seleccionado",
+      "momento": "Al incorporarse conforme a convocatoria",
+      "evidencia": "Carta compromiso",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas Usuarias Finales del SISTRANGAS",
+      "accion": "Suscribir carta compromiso de abstención",
+      "tipo": "Obligación",
+      "condicion": "Si resulta seleccionado",
+      "momento": "Al incorporarse conforme a convocatoria",
+      "evidencia": "Carta compromiso",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CENAGAS y UGTP",
+      "accion": "Documentar tratamiento de eventuales empates y trazabilidad sin alterar criterios publicados",
+      "tipo": "Recomendación",
+      "condicion": "Si surge empate",
+      "momento": "Durante selección",
+      "evidencia": "Registro motivado",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Convocatoria para el mecanismo de designación para la renovación de los representantes de las personas Usuarias y Usuarias Finales del Sistema de Transporte y Almacenamiento Nacional Integrado de Gas Natural (SISTRANGAS).",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5796317",
+      "localizador": "Encabezado y firma del 5 de agosto de 2026; Preámbulo y A.I; A.II–IV y B.I; A.II–IV, C.II y D; B–D; A.II, C.I y D; A.I; A.II–III, incisos a–g; A.IV; B.I, numerales 1 y 2 y párrafos de metodología; B.II, numerales 1 y 2; C.I; C.II; A.I y D.I–II"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-08-14. El expediente no incorpora información posterior a ese día.",
+    "HTML oficial íntegro de 77 líneas: encabezado, fundamento, apartados A–D, firma y cierre; sin anexos o tablas materiales visibles. Las normas antecedentes se citan únicamente como fundamentos invocados; no se realiza comparación normativa externa.",
+    "No se incorporan hechos posteriores al corte ni se afirma inexistencia de vías de impugnación externas.",
+    "El mecanismo promueve representación de usuarios; selección efectiva y resultados no acreditados al corte."
+  ],
+  "pdf_oficial": null
+}
