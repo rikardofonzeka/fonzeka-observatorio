@@ -1,0 +1,75 @@
+{
+  "codigo_dof": "5788839",
+  "fecha_dof": "2026-05-28",
+  "institucion": "SENER",
+  "titulo": "Consulta pública sobre la clasificación de desechos radiactivos",
+  "tema": "Normalización nuclear y protección radiológica",
+  "resumen": "La CNSNS publica el extracto del proyecto PROY-NOM-004-NUCL-2025 para consulta pública de 60 días naturales. Se trata de un aviso y no de la expedición de una norma definitiva.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788839&fecha=28/05/2026",
+  "tipo": "Aviso de consulta pública",
+  "contexto": "El comité aprobó el proyecto el 18 de septiembre de 2025. La autoridad invoca el marco de infraestructura de la calidad y seguridad nuclear y referencias internacionales de protección radiológica.",
+  "cambio": "Se habilita la participación pública sobre una propuesta de clasificación en cinco categorías con evaluación documental de conformidad.",
+  "alcance": "Interesados en formular comentarios al comité; el objetivo declarado del proyecto comprende salud e integridad de los trabajadores. No se establecen en este aviso nuevas obligaciones técnicas definitivas.",
+  "vigencia": "prevista · 2026-05-29 · Día siguiente a publicación del aviso; no equivale a vigencia de la futura NOM.",
+  "actores": [
+    "CNSNS y Comité Consultivo Nacional de Normalización de Seguridad Nuclear y Salvaguardias · Autoridad emisora y receptor de comentarios",
+    "Personas interesadas y sujetos potencialmente afectados por el proyecto · Participación voluntaria en consulta; requisitos de presentación si deciden comentar"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance regulatorio y consulta pública",
+      "texto": "El comité aprobó el proyecto en su primera reunión ordinaria del 18 de septiembre de 2025; el aviso abre la etapa de consulta, no expide una NOM definitiva. [F1 Considerando tercero; artículo primero]\n\nLa consulta tiene una duración de 60 días naturales desde la entrada en vigor del aviso, prevista para el 29 de mayo de 2026. [F1 Considerando tercero; transitorio único]\n\nQuienes decidan presentar observaciones deben dirigirlas al comité mediante los formatos y canales indicados en el aviso. [F1 Artículo segundo]\n\nLa publicación del aviso no permite concluir que los requisitos técnicos propuestos hayan entrado en vigor como norma definitiva. [F1 Artículo primero; transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Objeto de protección y propuesta de clasificación",
+      "texto": "El proyecto propone cinco categorías de desechos radiactivos y evaluación documental de conformidad; el aviso publica únicamente una síntesis de la propuesta. [F1 Artículo primero, síntesis]\n\nEl proyecto busca proteger la salud y la integridad de trabajadores; declara no equivalencia con una norma internacional, aunque invoca recomendaciones internacionales como base. [F1 Considerandos primero y segundo; artículo primero, objetivo y concordancia]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas interesadas y sujetos potencialmente afectados por el proyecto",
+      "accion": "Consultar el proyecto íntegro y evaluar si conviene presentar observaciones",
+      "tipo": "Recomendación",
+      "condicion": "Si tiene interés en la propuesta",
+      "momento": "Durante los 60 días naturales desde vigencia del aviso",
+      "evidencia": "Proyecto consultado y observaciones preparadas",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas interesadas y sujetos potencialmente afectados por el proyecto",
+      "accion": "Presentar comentarios al comité en los formatos y medios señalados",
+      "tipo": "Obligación",
+      "condicion": "Únicamente si decide participar",
+      "momento": "Dentro del plazo de consulta",
+      "evidencia": "Acuse de presentación",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso de consulta pública PROY-NOM-004-NUCL-2025",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788839",
+      "localizador": "Encabezado, preámbulo y firma del Director General y Presidente del Comité, 22 de abril de 2026; Considerando tercero; artículos primero y segundo; Preámbulo y considerandos; Artículo primero, síntesis; artículo segundo; Artículo primero, objetivo; artículo segundo; Considerando tercero; artículos primero y segundo; transitorio único; Transitorio único; Considerando tercero; artículo primero; Artículo primero, síntesis; Considerando tercero; transitorio único; Artículo segundo; Considerandos primero y segundo; artículo primero, objetivo y concordancia; Artículo primero; transitorio único"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-28. El expediente no incorpora información posterior a ese día.",
+    "Cobertura completa del aviso HTML, incluidos encabezado, tres considerandos, tabla del extracto, dos artículos, referencias a documentos externos, transitorio y firma. Ficha oficial confirma edición matutina y fecha.",
+    "El proyecto íntegro y los formatos externos enlazados no fueron cotejados; el análisis se circunscribe al aviso, no a los criterios técnicos del proyecto, al contenido de los formatos ni a una comparación con la NOM anterior. No se afirma que se hayan recuperado esos documentos.",
+    "No se calcula fecha final de consulta sin cotejar régimen de cómputo; se conserva plazo expreso de 60 días naturales desde vigencia.",
+    "Se excluyen actos y resultados posteriores al corte.",
+    "La decisión inmediata para los interesados es revisar el proyecto y valorar comentarios dentro del plazo. El aviso no acredita la aprobación final de la norma ni su implementación."
+  ],
+  "pdf_oficial": null
+}
