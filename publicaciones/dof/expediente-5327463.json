@@ -1,0 +1,117 @@
+{
+  "codigo_dof": "5327463",
+  "fecha_dof": "2013-12-20",
+  "institucion": "SECRETARIA DE GOBERNACION",
+  "titulo": "La reforma constitucional energética de 2013 establece un nuevo régimen de participación y rectoría estatal",
+  "tema": "Rectoría energética, contratación, regulación y transformación institucional",
+  "resumen": "El decreto reforma los artículos 25, 27 y 28 y establece 21 transitorios para reorganizar el régimen energético. Mantiene funciones estratégicas estatales y prevé participación contractual y legislación secundaria.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5327463&fecha=20/12/2013",
+  "tipo": "Decreto de reforma constitucional",
+  "contexto": "La declaratoria invoca el artículo 135 constitucional y la aprobación legislativa federal y estatal. El decreto fue expedido el 20 de diciembre de 2013; sus mandatos se analizan al corte de publicación.",
+  "cambio": "El marco distingue actividades reservadas, modalidades contractuales y transformación institucional, con legislación posterior necesaria para su implementación.",
+  "alcance": "Comprende electricidad, hidrocarburos, gobernanza de empresas estatales, regulación, ingresos públicos, derechos laborales y obligaciones ambientales futuras.",
+  "vigencia": "prevista · 2013-12-21 · Día siguiente a publicación; fecha posterior al corte.",
+  "actores": [
+    "Congreso de la Unión · Conforme a los supuestos y atribuciones del decreto",
+    "Ejecutivo Federal · Conforme a los supuestos y atribuciones del decreto",
+    "PEMEX y CFE · Conforme a los supuestos y atribuciones del decreto",
+    "Particulares · Conforme a los supuestos y atribuciones del decreto",
+    "SENER, CNH, CRE y SHCP · Conforme a los supuestos y atribuciones del decreto",
+    "Trabajadores · Conforme a los supuestos y atribuciones del decreto",
+    "Fondo Mexicano del Petróleo y Banco de México · Conforme a los supuestos y atribuciones del decreto",
+    "Titulares de terrenos y concesiones mineras · Conforme a los supuestos y atribuciones del decreto"
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco constitucional y transición",
+      "texto": "La Nación conserva la planeación y control eléctrico y el servicio público de transmisión y distribución; el régimen de extracción de hidrocarburos mantiene la propiedad nacional del subsuelo. [F1 Arts. 25, 27 y 28]\n\nSe prevén asignaciones y contratos de hidrocarburos y contratación de particulares en infraestructura eléctrica conforme a legislación de desarrollo, sin concesiones en las actividades reservadas. [F1 Art. 27; transitorios cuarto y undécimo]\n\nSe preservan derechos laborales conforme a ley; PEMEX y CFE deberán transformarse en empresas productivas del Estado en un máximo de dos años desde publicación. Su autonomía exige órganos de gobierno y controles en funcionamiento. [F1 Transitorios segundo, tercero y vigésimo]\n\nEl Congreso debe adecuar el marco jurídico dentro de 120 días naturales desde entrada en vigor, incluidas contratación, regulación y mecanismos de integridad. [F1 Transitorios cuarto, décimo, duodécimo, decimotercero y vigésimo primero]\n\nEl reporte contable de asignaciones y contratos exige reconocimiento de propiedad nacional del subsuelo. PEMEX debe solicitar asignaciones dentro de 90 días naturales desde vigencia y SENER resolver dentro de 180 días naturales desde solicitud. [F1 Transitorios quinto y sexto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Instituciones, regulación y transparencia",
+      "texto": "Se prevé legislación sobre contenido nacional, contraprestación territorial, coexistencia y transparencia contractual con auditorías y divulgación de pagos. [F1 Transitorios séptimo a noveno]\n\nSe ordena desarrollar competencias sectoriales, autonomía técnica y de gestión de CNH y CRE, reglas de nombramiento, financiamiento y fiscalización. [F1 Transitorios décimo a decimotercero]\n\nEl Ejecutivo deberá expedir decretos de creación de CENAGAS y CENACE dentro de doce meses desde vigencia de sus respectivas leyes reglamentarias. [F1 Transitorio decimosexto]\n\nSe ordena desarrollar mecanismos legales de prevención, investigación y sanción de conductas contrarias a ley en el sector. [F1 Transitorio vigésimo primero]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Ingresos y ahorro petrolero",
+      "texto": "El Fondo Mexicano del Petróleo se prevé constituir en 2014 e iniciar operaciones en 2015; administrará ingresos no tributarios de asignaciones y contratos con prelación y reglas de ahorro y control legislativo. [F1 Art. 28; transitorios decimocuarto y decimoquinto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Transición y ambiente",
+      "texto": "Se prevén adecuaciones ambientales y estrategia de transición dentro de 365 días naturales desde vigencia, legislación geotérmica y creación de agencia ambiental del sector hidrocarburos conforme al plazo del cuarto transitorio. [F1 Transitorios decimoséptimo a decimonoveno]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Congreso de la Unión",
+      "accion": "Adecuar el marco jurídico",
+      "tipo": "Obligación",
+      "condicion": "Entrada en vigor del decreto",
+      "momento": "120 días naturales siguientes a vigencia, salvo plazos especiales",
+      "evidencia": "Legislación publicada",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "PEMEX y CFE",
+      "accion": "Preparar transición institucional y solicitud PEMEX",
+      "tipo": "Verificación",
+      "condicion": "Transitorios tercero, sexto y vigésimo",
+      "momento": "Dos años desde publicación para transformación; 90 días naturales desde vigencia para solicitud PEMEX",
+      "evidencia": "Instrumentos legales, solicitud y resolución",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Ejecutivo Federal",
+      "accion": "Expedir decretos de creación de centros de control",
+      "tipo": "Obligación",
+      "condicion": "Vigencia de respectiva ley reglamentaria",
+      "momento": "Máximo doce meses desde ese evento",
+      "evidencia": "Decretos publicados",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Particulares",
+      "accion": "Identificar régimen contractual y legislación secundaria antes de adoptar decisiones",
+      "tipo": "Recomendación",
+      "condicion": "Participación en actividades comprendidas",
+      "momento": "Durante desarrollo legislativo",
+      "evidencia": "Marco legal aplicable y contratos",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Decreto constitucional en materia de energía, documento primario SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5327463",
+      "localizador": "Preámbulo, declaratoria constitucional y firmas finales; Artículo único y transitorios primero a vigésimo primero; Preámbulo, firmas y transitorio primero; Arts. 25, 27, 28; transitorios tercero, cuarto, décimo y decimosexto; Artículo único; transitorios segundo a vigésimo primero; Transitorios primero, tercero, cuarto, decimosexto y vigésimo; Transitorio primero; Arts. 25, 27 y 28; Art. 27; transitorios cuarto y undécimo; Transitorios segundo, tercero y vigésimo; Transitorios cuarto, décimo, duodécimo, decimotercero y vigésimo primero; Transitorios quinto y sexto; Transitorios séptimo a noveno; Transitorios décimo a decimotercero; Art. 28; transitorios decimocuarto y decimoquinto; Transitorio decimosexto; Transitorios decimoséptimo a decimonoveno; Transitorio vigésimo primero"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2013-12-20. El expediente no incorpora información posterior a ese día.",
+    "Análisis del decreto publicado, no comparativo literal con la Constitución anterior; no se afirma derogación de párrafos omitidos.",
+    "Se excluye legislación secundaria, hechos y resultados posteriores al 20 de diciembre de 2013.",
+    "Plazos expresados según sus detonantes normativos; no se presume ejecución.",
+    "Cobertura del HTML oficial desde preámbulo hasta firmas, incluidos 21 transitorios; sin anexos independientes identificados.",
+    "Al corte el decreto establece un mandato de transición, no acredita ejecución de proyectos, contratos ni creación efectiva de instituciones posteriores."
+  ],
+  "pdf_oficial": null
+}
