@@ -1,0 +1,74 @@
+{
+  "codigo_dof": "5788840",
+  "fecha_dof": "2026-05-28",
+  "institucion": "SENER",
+  "titulo": "Consulta pública sobre criterios de dispensa de materiales radiactivos",
+  "tema": "Normalización nuclear y protección radiológica",
+  "resumen": "La CNSNS difunde el extracto del proyecto PROY-NOM-035-NUCL-2026 y abre consulta pública por 60 días naturales. No expide una NOM definitiva.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788840&fecha=28/05/2026",
+  "tipo": "Aviso de consulta pública",
+  "contexto": "El comité aprobó el proyecto el 26 de marzo de 2026; la autoridad invoca legislación de infraestructura de la calidad y seguridad nuclear.",
+  "cambio": "La publicación habilita la recepción de observaciones sobre una propuesta de dispensa de materiales; el extracto identifica modalidades y evaluación documental.",
+  "alcance": "Interesados en la consulta y sujetos potencialmente comprendidos en el proyecto. El extracto excluye efluentes y liberación de inmuebles.",
+  "vigencia": "prevista · 2026-05-29 · Día siguiente a publicación del aviso; no es vigencia de la futura NOM.",
+  "actores": [
+    "CNSNS y Comité Consultivo Nacional de Normalización de Seguridad Nuclear y Salvaguardias · Emisión y recepción de comentarios",
+    "Personas interesadas y sujetos potencialmente comprendidos · Participación voluntaria; requisitos de presentación si deciden comentar"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance jurídico y consulta",
+      "texto": "El comité aprobó el proyecto el 26 de marzo de 2026; el aviso inicia la consulta pública. [F1 Considerando tercero]\n\nSe prevé consulta durante 60 días naturales desde la entrada en vigor del aviso, el día siguiente a su publicación. [F1 Considerando tercero y transitorio único]\n\nLos interesados que presenten comentarios deben dirigirlos al comité en los formatos y medios indicados. [F1 Artículo segundo]\n\nEl aviso no acredita expedición de norma definitiva ni modifica por sí solo autorizaciones individuales. [F1 Artículo primero y transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Objeto y alcance de la propuesta",
+      "texto": "La propuesta aborda la dispensa de materiales radiactivos o contaminados, incluidos los de origen natural, y excluye efluentes y liberación de inmuebles. [F1 Artículo primero, síntesis]\n\nEl extracto distingue dos modalidades de dispensa y prevé evaluación documental de conformidad; no constituye una autorización individual. [F1 Artículo primero, síntesis]\n\nEl proyecto persigue la protección de la salud y de los trabajadores; declara no equivalencia con una norma internacional, aunque toma como referencia recomendaciones internacionales. [F1 Artículo primero, objetivo y concordancia; considerandos primero y segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas interesadas y sujetos potencialmente comprendidos",
+      "accion": "Consultar el proyecto íntegro y valorar observaciones",
+      "tipo": "Recomendación",
+      "condicion": "Si existe interés en el proyecto",
+      "momento": "Durante consulta",
+      "evidencia": "Proyecto consultado y comentarios preparados",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas interesadas y sujetos potencialmente comprendidos",
+      "accion": "Remitir comentarios al comité en formatos y medios previstos",
+      "tipo": "Obligación",
+      "condicion": "Si decide participar",
+      "momento": "60 días naturales desde entrada en vigor del aviso",
+      "evidencia": "Acuse de recepción",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso de consulta pública PROY-NOM-035-NUCL-2026",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788840",
+      "localizador": "Encabezado, preámbulo y firma del 22 de abril de 2026; Considerando tercero; artículos primero y segundo; Preámbulo y considerandos; Artículo primero, síntesis; artículo segundo; Artículo primero, síntesis; Artículos primero y segundo; transitorio único; Transitorio único; Considerando tercero; Considerando tercero y transitorio único; Artículo segundo; Artículo primero, objetivo y concordancia; considerandos primero y segundo; Artículo primero y transitorio único"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-28. El expediente no incorpora información posterior a ese día.",
+    "Se cotejó ficha oficial (fecha y edición) y HTML primario completo de 50 líneas, desde encabezado hasta firma, incluidos extracto, dos artículos, transitorio y enlaces externos.",
+    "No se cotejaron los PDF externos del proyecto íntegro ni del formato de comentarios. El análisis se limita al aviso y su extracto; no afirma requisitos técnicos del proyecto íntegro, contenido de formatos ni cambios comparativos.",
+    "No se calculó vencimiento final sin verificar régimen de cómputo; se conserva el plazo expreso. No se incorporan hechos posteriores al corte.",
+    "La acción inmediata es consultar el proyecto y valorar observaciones. No se acredita vigencia de requisitos técnicos definitivos ni autorizaciones de dispensa."
+  ],
+  "pdf_oficial": null
+}
