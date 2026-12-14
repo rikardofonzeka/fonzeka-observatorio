@@ -1,0 +1,93 @@
+{
+  "codigo_dof": "5807408",
+  "fecha_dof": "2026-12-11",
+  "institucion": "SENER",
+  "titulo": "INEEL establece los días inhábiles de diciembre de 2026 y del ejercicio 2027",
+  "tema": "Calendario administrativo del INEEL para diciembre de 2026 y el ejercicio 2027",
+  "resumen": "El INEEL declaró inhábiles del 21 al 31 de diciembre de 2026 y, para 2027, además de los días previstos por la legislación aplicable, el 25 y 26 de marzo, el 2 de noviembre y del 21 al 31 de diciembre. Durante esos días no se computarán plazos y términos de procedimientos administrativos ante el Instituto.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5807408",
+  "tipo": "Acuerdo",
+  "contexto": "El Acuerdo se emite para dar certeza jurídica a quienes realizan trámites o tienen procedimientos administrativos ante el INEEL, con fundamento, entre otras disposiciones, en la Ley Federal de Procedimiento Administrativo y en el Estatuto Orgánico aplicable al Instituto.",
+  "cambio": "Se publica el calendario adicional de días inhábiles del INEEL y se precisa que los documentos presentados física o digitalmente entre el 21 y el 31 de diciembre de 2026 se tendrán por recibidos el 4 de enero de 2027.",
+  "alcance": "Aplica a diligencias, actuaciones, trámites, procedimientos administrativos y demás actividades realizadas por el INEEL en ejercicio de sus atribuciones. La posibilidad de convocar personal durante los periodos de diciembre se limita a necesidades del servicio relacionadas con el cierre presupuestal y la continuidad de facultades del Instituto.",
+  "vigencia": "confirmada · 2026-12-14 · Día hábil siguiente a la publicación del 11 de diciembre de 2026; el fin de semana inmediato no integra días hábiles ordinarios.",
+  "actores": [
+    "Instituto Nacional de Electricidad y Energías Limpias · Autoridad que sustancia los trámites y procedimientos comprendidos y aplica el calendario.",
+    "Personas que realizan trámites o tienen procedimientos administrativos ante el INEEL · Quedan sujetas a las reglas de cómputo y recepción cuando sus actuaciones coincidan con los días inhábiles.",
+    "Personal del INEEL convocado por necesidades del servicio · Solo cuando el Instituto lo determine para cierre presupuestal u operación y continuidad de facultades durante los periodos de diciembre."
+  ],
+  "analisis": [
+    {
+      "titulo": "Vigencia y calendario administrativo",
+      "texto": "El INEEL declaró inhábiles los días del 21 al 31 de diciembre de 2026. [F1 p. 26, artículo 1, fracción I]\n\nPara 2027 se añaden como inhábiles el 25 y 26 de marzo, el 2 de noviembre y del 21 al 31 de diciembre, además de sábados, domingos y los días legales señalados. [F1 p. 26, artículo 1, fracción II, incisos a) a c)]\n\nEl Acuerdo entra en vigor el día hábil siguiente a su publicación en el DOF. [F1 p. 26, transitorio primero]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Cómputo de plazos y recepción documental",
+      "texto": "En los días declarados inhábiles no se computarán los plazos y términos procesales de los procedimientos administrativos substanciados ante el INEEL. [F1 p. 26, artículo 2, primer párrafo]\n\nLos documentos presentados física o digitalmente del 21 al 31 de diciembre de 2026 se tendrán por recibidos el 4 de enero de 2027. [F1 p. 26, artículo 2, segundo párrafo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Continuidad institucional",
+      "texto": "El INEEL puede convocar al personal necesario durante los periodos de diciembre para atender el cierre presupuestal y asegurar la operación y continuidad de sus facultades. [F1 p. 26, transitorio segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Instituto Nacional de Electricidad y Energías Limpias",
+      "accion": "Aplicar la exclusión de los días inhábiles al cómputo de plazos y reconocer el 4 de enero de 2027 como fecha de recepción de los documentos comprendidos.",
+      "tipo": "Obligación",
+      "condicion": "Cuando el trámite, procedimiento o presentación quede comprendido en los periodos expresamente establecidos.",
+      "momento": "Desde la entrada en vigor y durante los periodos aplicables.",
+      "evidencia": "Registro de cómputo procesal y acuse de recepción conforme al artículo 2.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas que realizan trámites o tienen procedimientos administrativos ante el INEEL",
+      "accion": "Verificar el calendario aplicable antes de calcular o atender un plazo y conservar el acuse de cualquier presentación realizada durante el cierre.",
+      "tipo": "Recomendación",
+      "condicion": "Cuando un plazo o presentación coincida con los días declarados inhábiles.",
+      "momento": "Antes de presentar documentos o determinar vencimientos.",
+      "evidencia": "Calendario del Acuerdo, expediente del trámite y acuse correspondiente.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Instituto Nacional de Electricidad y Energías Limpias",
+      "accion": "Documentar, cuando proceda, la convocatoria del personal indispensable para cierre presupuestal o continuidad institucional sin alterar el régimen procesal de días inhábiles.",
+      "tipo": "Verificación",
+      "condicion": "Solo si se ejerce la facultad prevista en el transitorio segundo.",
+      "momento": "Durante los periodos de diciembre de 2026 y 2027.",
+      "evidencia": "Determinación interna y registro de necesidades del servicio.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "DOF, edición matutina del 11 de diciembre de 2026, nota 5807408 y edición electrónica, página 26",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807408",
+      "localizador": "p. 26, encabezado institucional, fundamento, firma y rúbrica del Director General del INEEL; p. 26, artículos 1 y 2; p. 26, fundamento y considerandos; p. 26, artículo 1, fracciones I y II, y artículo 2, segundo párrafo; p. 26, artículo 1 y transitorio segundo; p. 26, artículo 2 y transitorio primero; p. 26, transitorio primero y artículo 1, fracción II; p. 26, artículo 1, fracción I; p. 26, artículo 1, fracción II, incisos a) a c); p. 26, artículo 2, primer párrafo; p. 26, artículo 2, segundo párrafo; p. 26, transitorio primero; p. 26, transitorio segundo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-11.",
+    "El Acuerdo no enumera trámites específicos ni sustituye las reglas sustantivas de cada procedimiento.",
+    "La recepción diferida al 4 de enero de 2027 está prevista expresamente para documentos presentados del 21 al 31 de diciembre de 2026; no se extendió por inferencia a otros periodos.",
+    "La posibilidad de convocar personal no convierte por sí misma los días declarados inhábiles en hábiles para el cómputo procesal.",
+    "Las personas con trámites o procedimientos ante el INEEL deben considerar la suspensión del cómputo de plazos en los días declarados inhábiles y la regla especial de recepción al 4 de enero de 2027 para documentos presentados durante el cierre de diciembre de 2026. El Acuerdo entra en vigor el día hábil siguiente a su publicación."
+  ],
+  "pdf_oficial": null
+}
