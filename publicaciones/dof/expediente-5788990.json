@@ -1,0 +1,94 @@
+{
+  "codigo_dof": "5788990",
+  "fecha_dof": "2026-05-29",
+  "institucion": "CNE",
+  "titulo": "La CNE formaliza su estructura administrativa y distribución de funciones regulatorias",
+  "tema": "Gobernanza regulatoria energética",
+  "resumen": "Se formaliza la organización de la CNE y la división de responsabilidades administrativas y regulatorias.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5788990&fecha=29/05/2026",
+  "tipo": "Acuerdo que expide manual de organización",
+  "contexto": "El manual identifica el marco de creación de la Comisión y su vinculación con la política energética de SENER.",
+  "cambio": "Se documenta la asignación de funciones entre Dirección General, áreas de apoyo, unidades sustantivas y verificación.",
+  "alcance": "Personal de la CNE y, de manera informativa, sujetos regulados y otras autoridades. La distribución funcional no sustituye las leyes, reglamentos ni actos particulares.",
+  "vigencia": "prevista · 2026-05-30 · Día siguiente a la publicación, posterior al corte.",
+  "actores": [
+    "CNE y unidades administrativas · Funciones del manual",
+    "SENER · Coordinación sectorial y opiniones previstas",
+    "Comité Técnico · Deliberación y aprobación en su competencia",
+    "Sujetos regulados y solicitantes · Según el asunto y la regulación aplicable"
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza y estructura",
+      "texto": "El manual sitúa la creación de la CNE en la legislación del 18 de marzo de 2025 y su carácter de órgano desconcentrado sectorizado a SENER. [F1 Apartado 5; considerandos]\n\nLa estructura comprende siete áreas enumeradas bajo Dirección General, con especialización funcional y sectorial. [F1 Apartados 7–8]\n\nLa Dirección General coordina expedientes para aprobación del Comité Técnico; determinadas publicaciones y metodologías tarifarias requieren opinión favorable previa de SENER. [F1 9.I, IV–VI, XV, XVIII]\n\nLa Secretaría Técnica integra asuntos del Comité, organiza sesiones sin voto en deliberaciones, registros, notificaciones y publicaciones. [F1 9.II, III–X]\n\nEstrategia y Vinculación coordina planeación, programas regulatorios, evaluación e indicadores institucionales. [F1 9.III, II–VI]\n\nAdministración y Finanzas concentra presupuesto, ingresos, personal, contratación, tecnología y control interno. [F1 9.IV, XIII–XVI, XXVIII; IV.a–d]\n\nAsuntos Jurídicos coordina asesoría, revisión normativa y defensa contenciosa. [F1 9.V, I–VIII; V.a]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Competencias sustantivas",
+      "texto": "Electricidad distribuye análisis regulatorio, económico, mercados, permisos y evaluación técnica entre cinco direcciones generales. [F1 9.VI, I–VIII; VI.a–e]\n\nHidrocarburos integra regulación, permisos y tarifas mediante seis direcciones generales especializadas. [F1 9.VII, I–VII, XIV–XV; VII.a–f]\n\nVerificación coordina vigilancia, evaluación de conformidad y procedimientos sancionadores conforme a las atribuciones aplicables. [F1 9.VIII, II–VIII; VIII.a–b]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Alcance y vigencia",
+      "texto": "El instrumento organizativo no otorga permisos individuales ni establece por sí mismo nuevos importes tarifarios; su vigencia se prevé al día siguiente de publicación. [F1 Acuerdo primero; transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "CNE y unidades administrativas",
+      "accion": "Alinear organización y responsabilidades con el manual y el marco superior",
+      "tipo": "Recomendación",
+      "condicion": "En el ámbito de cada unidad",
+      "momento": "Desde vigencia prevista",
+      "evidencia": "Manuales específicos y actos administrativos congruentes",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Sujetos regulados y solicitantes",
+      "accion": "Identificar área responsable y autoridad decisoria para cada trámite",
+      "tipo": "Recomendación",
+      "condicion": "Cuando promueva un asunto ante CNE",
+      "momento": "Antes de tramitar",
+      "evidencia": "Fundamento competencial y documentación de trámite",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CNE y unidades administrativas",
+      "accion": "Comprobar opinión previa favorable de SENER cuando resulte exigible",
+      "tipo": "Verificación",
+      "condicion": "Actos descritos en 9.I XV y XVIII",
+      "momento": "Antes del acto correspondiente",
+      "evidencia": "Opinión documentada",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo y Manual de Organización General de la CNE",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788990",
+      "localizador": "Preámbulo y firma del Director General, 27 de abril de 2026; Acuerdo primero; apartados 7–9; Considerandos; apartados 1–6; Apartados 7–9; Acuerdo primero; apartado 9; Apartado 9.I–VIII; Transitorio único; Apartado 5; considerandos; Apartados 7–8; 9.I, IV–VI, XV, XVIII; 9.II, III–X; 9.III, II–VI; 9.IV, XIII–XVI, XXVIII; IV.a–d; 9.V, I–VIII; V.a; 9.VI, I–VIII; VI.a–e; 9.VII, I–VII, XIV–XV; VII.a–f; 9.VIII, II–VIII; VIII.a–b; Acuerdo primero; transitorio único"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-29. El expediente no incorpora información posterior a ese día.",
+    "HTML oficial cotejado mediante segmentos superpuestos de las líneas 0–1397, incluyendo preámbulo, índice, apartados 1–9, todas las áreas enumeradas, transitorio y firma. Organigrama del apartado 8 cotejado visualmente en imagen oficial enlazada desde el HTML: https://sidofqa.segob.gob.mx/imagenes_diarios/2026/05/29/MAT/sener_1_Cimg_0.png; coincide en las denominaciones con apartado 7. La estructura se sustenta en el texto, no en una imagen aislada.",
+    "Se analiza la distribución funcional publicada, no una comparación exhaustiva con la CRE o reglamentos anteriores. Los instrumentos del marco jurídico se identifican como antecedentes citados por el manual, no como fuentes autónomamente verificadas.",
+    "No se afirma disponibilidad de personal, presupuesto ejecutado, desempeño ni implementación posterior. No se detallan sistemas internos ni procedimientos operativos de infraestructura crítica.",
+    "Para canalizar asuntos regulatorios resulta pertinente identificar el área competente y contrastar las facultades decisorias con el instrumento jurídico aplicable."
+  ],
+  "pdf_oficial": null
+}
