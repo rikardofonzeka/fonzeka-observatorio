@@ -1,0 +1,109 @@
+{
+  "codigo_dof": "5789883",
+  "fecha_dof": "2026-06-08",
+  "institucion": "SENER",
+  "titulo": "SENER reprograma las etapas de la segunda convocatoria de generación eléctrica",
+  "tema": "Permisos de generación e interconexión",
+  "resumen": "Actualiza quince etapas del calendario y tres párrafos específicos de la segunda convocatoria, con resolución prevista en septiembre.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5789883&fecha=08/06/2026",
+  "tipo": "Acuerdo modificatorio",
+  "contexto": "La SENER identifica como antecedentes la convocatoria del 11 de mayo y modificación del 26 de mayo, vinculadas con necesidades remanentes de expansión.",
+  "cambio": "Reprograma revisión documental, estudios, aceptación de obras, evaluación y notificación de permisos.",
+  "alcance": "Solicitantes comprendidos en la segunda convocatoria y autoridades encargadas de su trámite. La convocatoria se dirige a proyectos nuevos desde 0.7 MW que pretenden interconexión.",
+  "vigencia": "confirmada · 2026-06-08 · Publicación DOF",
+  "actores": [
+    "SENER · Emisión y entrega de información",
+    "CENACE · Estudios y notificaciones",
+    "CNE y Comité Técnico · Evaluación y resolución",
+    "Personas solicitantes · Según etapa y supuestos de participación"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance normativo",
+      "texto": "El acto modifica parcialmente la convocatoria del 11 de mayo y reconoce su modificación del 26 de mayo; conserva las disposiciones no modificadas. [F1 Considerandos 1–4; primero y segundo]\n\nLas referencias y plazos deben interpretarse conforme a esta modificación; entra en vigor el 8 de junio de 2026. [F1 Segundo y transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Calendario y cumplimiento",
+      "texto": "CENACE previene solicitudes incompletas; subsanación del 11 al 19 de junio sin prórroga. La falta de respuesta impide el estudio bajo la convocatoria. [F1 Etapa 3]\n\nCENACE comunica importe o revalidación sin pago adicional el 22–23 de junio; cuando procede, el solicitante acredita pago del 24 de junio al 3 de julio, condición para obtener permiso. [F1 Etapas 4–5]\n\nSolicitud ante CNE del 6 de julio al 6 de agosto; revisión y prevención única del 7 al 13 de agosto; respuesta del 14 al 21 de agosto. Respuesta insuficiente o ausente ocasiona desechamiento notificado. [F1 Etapas 6–8]\n\nCENACE comunica costos a solicitantes que superaron revisión documental el 24 de agosto; aceptación de obras del 25 de agosto al 2 de septiembre. [F1 Etapas 9–10]\n\nReevaluación única cuando se configure el supuesto citado, del 3 al 9 de septiembre, con notificación en cinco días hábiles desde el supuesto; aceptación irrevocable de obras redefinidas del 10 al 11 de septiembre y dentro de dos días hábiles de notificación. [F1 Etapas 11–12]\n\nSENER y CENACE entregan información a CNE a más tardar el 11 de septiembre; evaluación ante Grupo de Análisis Técnico del 14 al 18 de septiembre. [F1 Numeral 8.2; etapa 13]\n\nResolución del Comité Técnico del 21 al 22 de septiembre; resultados el 23 y notificación de títulos aprobados el 24 de septiembre. [F1 Etapas 14–16; numerales 9.1 y 9.2]\n\nQuienes obtengan permiso y tengan solicitudes anteriores comprendidas presentan desistimiento del 25 al 30 de septiembre. [F1 Etapa 17]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Subsanar prevención y acreditar pago cuando proceda",
+      "tipo": "Obligación",
+      "condicion": "Prevención CENACE o pago exigible",
+      "momento": "Etapas 3 y 5",
+      "evidencia": "Respuesta y comprobante VUPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Presentar solicitud y atender prevención única",
+      "tipo": "Obligación",
+      "condicion": "Participación y prevención notificada",
+      "momento": "Etapas 6–8",
+      "evidencia": "Acuses OPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Presentar aceptación de obras y, si procede, de obras redefinidas",
+      "tipo": "Obligación",
+      "condicion": "Notificación y supuesto de reevaluación",
+      "momento": "Etapas 10 y 12; plazo relativo de dos días hábiles para reevaluación",
+      "evidencia": "Formato y acuse VUPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CNE y Comité Técnico",
+      "accion": "Resolver y notificar permisos aprobados",
+      "tipo": "Obligación",
+      "condicion": "Solicitudes sometidas y aprobadas según etapa",
+      "momento": "21–24 de septiembre",
+      "evidencia": "Resolución, publicación y notificación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Desistir de solicitudes anteriores comprendidas",
+      "tipo": "Obligación",
+      "condicion": "Obtención de permiso y existencia de trámites previos aplicables",
+      "momento": "25–30 de septiembre",
+      "evidencia": "Acuse OPE",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Segunda modificación a la Segunda Convocatoria",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5789883",
+      "localizador": "Preámbulo y firma de la Secretaria de Energía; Primero; Considerandos; Numeral 7, etapas 3–17; 8.2, 9.1 y 9.2; Considerando primero; etapas 3–17; Segundo; etapas 14–17; Transitorio único; Considerandos y primero; Considerando tercero; Considerandos 1–4; primero y segundo; Etapa 3; Etapas 4–5; Etapas 6–8; Etapas 9–10; Etapas 11–12; Numeral 8.2; etapa 13; Etapas 14–16; numerales 9.1 y 9.2; Etapa 17; Segundo y transitorio único"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-08. El expediente no incorpora información posterior a ese día.",
+    "HTML oficial completo de 183 líneas, recuperado mediante enlace de pantalla completa de ficha SIDOF; DOC alternativo no accesible. Tabla de etapas 3–17 disponible en texto íntegro.",
+    "Se identificaron fichas oficiales de antecedentes; no se cotejaron sus textos completos ni se cuantificaron diferencias de días frente al calendario anterior. Los supuestos remitidos a numerales no reproducidos requieren consultar convocatoria íntegra.",
+    "No se calculan vencimientos relativos adicionales ni se incorporan resultados posteriores al corte.",
+    "La modificación exige actualizar el calendario de cumplimiento; no acredita permisos otorgados ni resultados de etapas futuras."
+  ],
+  "pdf_oficial": null
+}
