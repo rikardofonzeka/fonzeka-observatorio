@@ -1,0 +1,137 @@
+{
+  "codigo_dof": "5795908",
+  "fecha_dof": "2026-08-11",
+  "institucion": "CNE",
+  "titulo": "CNE establece un registro transitorio para el despacho de petrolíferos para autoconsumo",
+  "tema": "Despacho para autoconsumo de petrolíferos",
+  "resumen": "Registro temporal obligatorio para actividades preexistentes sin permiso, con transición al régimen definitivo.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5795908&fecha=11/08/2026",
+  "tipo": "Acuerdo y programa de registro",
+  "contexto": "El acuerdo invoca la LSH y su Reglamento y la necesidad de mantener continuidad económica y trazabilidad durante la transición.",
+  "cambio": "Constancia temporal por instalación, requisitos de inscripción, control comercial y posterior permiso.",
+  "alcance": "Nacional; excluye venta a terceros, distingue operadores existentes y proveedores permisionarios, y prevé restricciones y supuestos transitorios.",
+  "vigencia": "prevista · 2026-08-12 · Día hábil siguiente a publicación del martes 11 de agosto de 2026.",
+  "actores": [
+    "CNE · Registro, regulación y supervisión",
+    "Personas que realizan despacho para autoconsumo · Preexistentes sin permiso, con excepciones transitorias; otros titulares según régimen aplicable",
+    "Distribuidores y comercializadores permisionarios · Suministro a autoconsumidores",
+    "ASEA · Coordinación en sus competencias"
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco, sujetos y transición",
+      "texto": "El Comité Técnico aprobó el instrumento el 29 de julio de 2026, acuerdo CT/7.SE/2-2026. [F1 Considerandos finales]\n\nEl programa obliga a operadores preexistentes sin permiso al entrar en vigor; distribuidores y comercializadores no se inscriben por esa actividad, pero deben observar el programa. [F1 arts.1–3]\n\nEl autoconsumo se limita al suministro para vehículos propios o en posesión vinculados con la actividad económica; no admite venta, cesión ni transferencia a terceros; otra actividad requiere el permiso aplicable. [F1 arts.4–5]\n\nLa inscripción debe hacerse por cada instalación mediante formulario y documentación; la constancia no es permiso ni crea derechos. [F1 arts.6,10,13]\n\nLos inscritos deben solicitar y obtener permiso según futura regulación; pueden continuar hasta concluir plazo correspondiente. La constancia no asegura resolución favorable. [F1 arts.13,17–18]\n\nLa entrada en vigor se prevé el 12 de agosto de 2026 y el formulario el 13 de agosto, aplicando el día hábil siguiente a publicación del martes 11 y el día siguiente a vigencia. [F1 transitorios primero y segundo]\n\nPermisos vigentes de expendio para autoconsumo se sujetan a futura regulación; solicitudes pendientes pueden acogerse al registro. Instalaciones aseguradas bajo investigación o proceso penal quedan excluidas conforme a condiciones del cuarto transitorio hasta resolución aplicable; la excepción termina al emitirse regulación. [F1 transitorios tercero a quinto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Registro y calendario",
+      "texto": "La inscripción termina el 31 de diciembre de 2026; después solo pueden continuar bajo el programa quienes tengan constancia de la instalación correspondiente. [F1 art.9]\n\nEl solicitante debe aportar documentos de identidad, fiscales, evidencia de actividad, procedencia lícita y manifestaciones, y firmar con e.firma. El anexo 1 precisa constancia fiscal expedida hace no más de tres meses. [F1 art.10 y anexo 1, instructivo sección II inciso a]\n\nLa CNE debe emitir automáticamente constancia con identificación, folio, instalación y productos, publicar padrón actualizado y proteger datos personales. [F1 arts.11–12,14–15; anexo 3]\n\nLa CNE cuenta con hasta doce meses calendario tras cierre de inscripción para emitir regulación y debe promover coordinación con ASEA; atención prioritaria es posibilidad, no garantía. [F1 arts.16–17]\n\nEl anexo 1 contiene formulario e instructivo, el 2 formato de relación vehicular e instructivo y el 3 modelo de constancia que reitera temporalidad; las ocho imágenes oficiales fueron revisadas visualmente. [F1 anexos 1–3, imágenes HTML líneas 232–249]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Suministro, supervisión y cumplimiento",
+      "texto": "Las instalaciones inscritas deben cumplir seguridad industrial, operativa y ambiental. [F1 art.7]\n\nDistribuidores y comercializadores deben limitar operaciones con autoconsumidores a quienes cuenten con constancia o permiso vigente en los términos del programa; concluido plazo de obtención de permiso no pueden venderles sin permiso. [F1 arts.14,18–19]\n\nLa CNE conserva facultades de supervisión y puede cancelar registro por cualquiera de seis supuestos: transferencias prohibidas, origen ilícito o aseguramiento, riesgos, información defectuosa, omisiones o impedimento de inspección. [F1 arts.20–21]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas que realizan despacho para autoconsumo",
+      "accion": "Inscribir cada instalación y aportar documentación y firma electrónica",
+      "tipo": "Obligación",
+      "condicion": "Actividad preexistente sin permiso y elegible",
+      "momento": "Desde entrada en vigor hasta 31 de diciembre de 2026",
+      "evidencia": "Constancia y expediente conforme a anexo 1 y 2",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas que realizan despacho para autoconsumo",
+      "accion": "Limitar suministro al autoconsumo autorizado por el programa y cumplir seguridad y protección ambiental",
+      "tipo": "Obligación",
+      "condicion": "Operación bajo programa",
+      "momento": "Durante operación",
+      "evidencia": "Registros de cumplimiento",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CNE",
+      "accion": "Emitir constancias y mantener padrón actualizado con protección de datos",
+      "tipo": "Obligación",
+      "condicion": "Inscripción conforme a programa",
+      "momento": "Durante vigencia",
+      "evidencia": "Constancias y padrón",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CNE",
+      "accion": "Emitir regulación de permisos y promover coordinación con ASEA",
+      "tipo": "Obligación",
+      "condicion": "Cierre de inscripción para cómputo de regulación",
+      "momento": "Hasta 12 meses calendario tras cierre",
+      "evidencia": "Regulación emitida y coordinación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas que realizan despacho para autoconsumo",
+      "accion": "Solicitar y obtener permiso conforme a futura regulación",
+      "tipo": "Obligación",
+      "condicion": "Inscrito en registro y regulación emitida",
+      "momento": "Plazos que establezca regulación",
+      "evidencia": "Resolución favorable",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Distribuidores y comercializadores permisionarios",
+      "accion": "Verificar constancia o permiso y limitar operaciones conforme al programa",
+      "tipo": "Obligación",
+      "condicion": "Suministro a autoconsumidores",
+      "momento": "Antes de suministro y conforme a etapas",
+      "evidencia": "Evidencia de validación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas que realizan despacho para autoconsumo",
+      "accion": "Revisar elegibilidad y mantener evidencia de cumplimiento para prevenir cancelación",
+      "tipo": "Recomendación",
+      "condicion": "Operación o solicitud",
+      "momento": "Antes y durante inscripción",
+      "evidencia": "Expediente de cumplimiento",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo de la Comisión Nacional de Energía por el que se establece el Programa de Registro de Personas que Cuentan con Instalaciones en las que se realiza la actividad de despacho para autoconsumo de petrolíferos.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5795908",
+      "localizador": "Encabezado, acuerdo CT/7.SE/2-2026 y firma del director general; arts.1–2,6,9,13,18; Considerandos, en particular arts.76 LSH y 140 Reglamento invocados; arts.6–19; arts.2–5,19, transitorios tercero a quinto; arts.6,9,13,16–21; Transitorio primero; Considerandos finales; arts.1–3; arts.4–5; arts.6,10,13; art.7; art.9; art.10 y anexo 1, instructivo sección II inciso a; arts.11–12,14–15; anexo 3; arts.16–17; arts.13,17–18; arts.14,18–19; arts.20–21; transitorios primero y segundo; transitorios tercero a quinto; anexos 1–3, imágenes HTML líneas 232–249"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-08-11. El expediente no incorpora información posterior a ese día.",
+    "Se revisó el HTML oficial completo de 252 líneas, 21 artículos, cinco transitorios y las ocho imágenes oficiales que integran los tres anexos; no se verificó el funcionamiento posterior del portal ni el archivo Excel descargable independiente, previsto para habilitación futura. Se cotejó el formato publicado del anexo 2.",
+    "Los antecedentes normativos se atribuyen al texto del acuerdo, no se efectúa comparación jurídica exhaustiva de sus originales. No se reproducen detalles de infraestructura sensible ni se utilizan hechos posteriores al corte.",
+    "El registro no sustituye el permiso; su utilidad depende de cumplir condiciones, plazos y regulación futura. No se acredita implementación posterior al corte."
+  ],
+  "pdf_oficial": null
+}
