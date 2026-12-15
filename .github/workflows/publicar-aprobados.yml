@@ -14,6 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   monitor:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, '[solo-visor] ')
     runs-on: ubuntu-latest
     env:
       MESA_TOKEN: ${{ secrets.FONZEKA_MESA_SERVICE_TOKEN }}
@@ -44,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[solo-visor] ') && github.sha) || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -54,7 +55,17 @@ jobs:
           MESA_TOKEN: ${{ secrets.FONZEKA_MESA_SERVICE_TOKEN }}
           MESA_ORIGIN: https://fonzeka-mesa-privada.rikardo-fonzeka.chatgpt.site
           EVENTO: ${{ github.event_name }}
+          SOLO_VISOR: ${{ github.event_name == 'push' && startsWith(github.event.head_commit.message, '[solo-visor] ') }}
         run: |
+          if [[ "$SOLO_VISOR" == true ]]; then
+            curl -fsS --max-time 20 'https://rikardofonzeka.github.io/fonzeka-observatorio/publicaciones/dof/catalogo.json' -o "$RUNNER_TEMP/catalogo-live.json"
+            if ! cmp -s publicaciones/dof/catalogo.json "$RUNNER_TEMP/catalogo-live.json"; then
+              echo '::error::El catálogo del commit difiere del catálogo público. El despliegue del visor se cancela.'
+              exit 1
+            fi
+            echo "publicar=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           publicar=false
           if [[ "$EVENTO" != schedule ]]; then publicar=true; fi
           if [[ -n "$MESA_TOKEN" ]]; then
