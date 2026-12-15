@@ -1,0 +1,106 @@
+{
+  "codigo_dof": "5790937",
+  "fecha_dof": "2026-06-18",
+  "institucion": "SENER",
+  "titulo": "Migración de autoabastecimiento y cogeneración: permisos, calendario y transición comercial",
+  "tema": "Transición de permisos legados",
+  "resumen": "Programa temporal de migración voluntaria de permisos y centros de carga.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5790937&fecha=18/06/2026",
+  "tipo": "Acuerdo y lineamientos",
+  "contexto": "Desarrolla transitorios de LSE y reglamento según considerandos.",
+  "cambio": "Simplificación de permisos, contratos y registro mediante calendario coordinado.",
+  "alcance": "Centrales legadas ≥0.7 MW y centros asociados; exclusión de centrales con capacidad PIE.",
+  "vigencia": "confirmada · 2026-06-18 · Mismo día de publicación",
+  "actores": [
+    "SENER · Según modalidad y atribuciones",
+    "Titulares de permisos y usuarios · Según modalidad y atribuciones",
+    "CNE, CENACE y CFE · Según modalidad y atribuciones"
+  ],
+  "analisis": [
+    {
+      "titulo": "Permisos y calendario",
+      "texto": "Migración voluntaria, total y definitiva; si no se migra se conserva vigencia original. [F1 Considerandos, arts.1–4,12]\n\nPeriodo 19/06/2026–06/10/2028; centrales legadas ≥0.7 MW. [F1 Art.3 IX,XVII]\n\nExención de criterios de planeación vinculante del art.4 para permiso migrado, no para otros actos. [F1 Art.5 I]\n\nSin derechos o aprovechamientos del procedimiento; con contrato legado no se exigen estudios ni refuerzos adicionales ni pagos asociados. [F1 Art.5 II–III]\n\nVigencia restante de contrato legado; centrales operativas hasta 15 años adicionales, máximo total 30, previa valoración de modernización; sin operación máximo 25 años. [F1 Arts.5 IV,25,38]\n\nNo incremento de capacidad; almacenamiento opcional, sujeto a condiciones para integración. [F1 Arts.5 X,6–7]\n\nTres figuras de generación y seis modalidades; demanda calificada individual o agregada ≥1 MW. [F1 Arts.5 XI,13–15]\n\nInterés 19/06–18/09/2026; solicitud 21/09–16/10/2026; resolución 28/12/2026–12/02/2027. [F1 Arts.17–18]\n\nNueve etapas art.17; autoconsumo aislado cuatro; centrales sin operación cuatro y octava si contrato legado. [F1 Art.17 I]\n\nOcho etapas art.18; básico excluye quinta, séptima y octava; habilitación original 05–23/09/2027. [F1 Art.18]\n\nPruebas 15/02–30/04/2027 o 01/10/2027–28/04/2028; habilitación general 06/10/2028. [F1 Art.17 II]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Transición técnica y comercial",
+      "texto": "Siete pruebas mínimas: tensión, reactivos, V/Hz, reactivos bajo potencia máxima, frecuencia, control primario y calidad; hasta 30 días hábiles continuos. [F1 Arts.5 IX,42]\n\nVentanilla y expediente único; firma avanzada o Llave MX. [F1 Arts.22–24,27–28]\n\nIncumplimiento puede concluir procedimiento; actos formalizados conservan validez y negativa conserva permiso legado hasta vencimiento. [F1 Arts.32,35–36]\n\nMedición mínima de cinco minutos y comunicación continua; cargas menores a 1 MW pueden conservar equipos que cumplan funcionalidad; centrales y cargas ≥1 MW sujetas a requisitos MEM. [F1 Arts.3 X,44–45]\n\nCENACE y CFE coordinan baja y habilitación misma fecha; reconocimiento efectivo de capacidad y potencia desde habilitación. [F1 Arts.40–41,52–53]\n\nSalida anticipada condicionada; CENACE cinco días hábiles y formalización diez. [F1 Art.48]\n\nVigencia desde publicación; cogeneración eficiente mantiene acreditación; centrales con capacidad PIE sujetas a lineamientos específicos. [F1 Transitorios 1,4,5]\n\nReglas especiales por vencimiento previo a 28/12/2026, contratos antes de octava etapa e importación/exportación legada. [F1 Transitorios 10–12]\n\nRepresentación conjunta o individual mediante instrumento legal o comisión mercantil; sustitución de participante por única ocasión, CENACE resuelve en diez días hábiles, solicitud antes del fin de octava etapa art.17 o inicio de séptima art.18. [F1 Arts.19–21, p.5]\n\nPara suministro calificado se exige exclusión de todas las figuras legadas; contrato de suministro básico al solicitar, salvo modalidades conjuntas de autoconsumo V y VI. [F1 Art.26, p.6]\n\nTitular debe notificar manifestación de interés a integrantes; CNE notifica admisión de solicitud individual al titular para manifestación en tres días hábiles; separación de migración conjunta conserva actuaciones válidas. [F1 Arts.29–31, pp.6–7]\n\nTransportista o distribuidora revisa funcionalidad antes del registro; permisionarios y usuarios mantienen funcionalidad mínima durante transición. Fallas deben restablecerse en 90 días naturales para medición y 30 para comunicación desde notificación. [F1 Arts.54–57, p.8]\n\nVisitas de revisión previstas febrero–marzo de 2028 y, si procede, junio–julio de 2028; incumplimiento tras periodo puede dar lugar a suspensión conforme art.60 o actuación CNE conforme art.61. [F1 Arts.58–61, pp.8–9]\n\nPermisos previamente migrados con contratos legados vigentes pueden incorporarse; admisión determina etapa de inicio y, en su caso, modificación del permiso en cuarta etapa. [F1 Transitorio séptimo, p.9]\n\nEvaluación de acreditación de empresas públicas considera su naturaleza jurídica; no las exime de obligaciones aplicables por operaciones MEM. [F1 Transitorio décimo tercero, p.10]\n\nLa CNE debe resolver permiso y exclusiones o registro de usuarios calificados según modalidad en cuarta etapa; negativa de permiso conserva figura legada hasta vencimiento. [F1 Arts.36–38, p.7]\n\nPrograma de modernización para centrales en operación; si se requieren modificaciones técnicas, plan de negocios con inversión estimada, fechas y descripción. Centrales sin operación deben informar avance trimestral y respetar fecha autorizada. [F1 Art.25, p.6]\n\nLa formalización del nuevo permiso implica renuncia al permiso legado; conclusión del procedimiento termina anticipadamente contratos vinculados. Continuidad durante migración requiere contrato de interconexión vigente. [F1 Arts.4,12, pp.2–3]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Titulares de permisos y usuarios",
+      "accion": "Preparar expediente y evaluar modalidad",
+      "tipo": "Recomendación",
+      "condicion": "Modalidad aplicable",
+      "momento": "Antes de solicitud",
+      "evidencia": "Actuaciones documentadas",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Titulares de permisos y usuarios",
+      "accion": "Programar pruebas y adecuaciones",
+      "tipo": "Recomendación",
+      "condicion": "Modalidad aplicable",
+      "momento": "Según calendario",
+      "evidencia": "Actuaciones documentadas",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CNE, CENACE y CFE",
+      "accion": "Coordinar actuaciones de transición",
+      "tipo": "Recomendación",
+      "condicion": "Modalidad aplicable",
+      "momento": "Según calendario",
+      "evidencia": "Actuaciones documentadas",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Titulares de permisos y usuarios",
+      "accion": "Mantener funcionalidad mínima y restablecer fallas en plazos aplicables",
+      "tipo": "Obligación",
+      "condicion": "Participación en migración y notificación de falla",
+      "momento": "90 días naturales medición; 30 comunicación",
+      "evidencia": "Reportes técnicos y constancia de restablecimiento",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CNE, CENACE y CFE",
+      "accion": "Resolver permisos y exclusiones o registros según modalidad",
+      "tipo": "Obligación",
+      "condicion": "Solicitud admitida",
+      "momento": "Cuarta etapa",
+      "evidencia": "Resolución CNE",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo por el que se emiten los Lineamientos para la migración voluntaria y expedita de autoabastecimiento y cogeneración de energía eléctrica a las figuras previstas en la Ley del Sector Eléctrico.",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5790937",
+      "localizador": "Encabezado y firma; Arts.1–3; Considerandos; Arts.5,17–18; Arts.3,15; transitorio cuarto; Arts.4,12,25,42–61 y transitorios VII,X–XI; Transitorio primero; Considerandos, arts.1–4,12; Art.3 IX,XVII; Art.5 I; Art.5 II–III; Arts.5 IV,25,38; Arts.5 X,6–7; Arts.5 XI,13–15; Arts.17–18; Art.17 I; Art.18; Art.17 II; Arts.5 IX,42; Arts.22–24,27–28; Arts.32,35–36; Arts.3 X,44–45; Arts.40–41,52–53; Art.48; Transitorios 1,4,5; Transitorios 10–12; Arts.19–21, p.5; Art.26, p.6; Arts.29–31, pp.6–7; Arts.54–57, p.8; Arts.58–61, pp.8–9; Transitorio séptimo, p.9; Transitorio décimo tercero, p.10; Arts.36–38, p.7; Art.25, p.6; Arts.4,12, pp.2–3"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-18. El expediente no incorpora información posterior a ese día.",
+    "DOC de 10 páginas, 195168 bytes, íntegro desde considerandos hasta firma, 61 artículos y 13 transitorios. Cotejo visual de calendarios con edición 161/2026 pp.13–15, instrumento pp.5–26. DOC es representación principal; PDF de edición completa se conserva como respaldo local, no fuente material adicional necesaria. No se incorpora nota aclaratoria posterior al corte ni se auditan íntegramente normas referidas. No se cuantifican ahorros ni migraciones efectivas.",
+    "Facilita transición condicionada a modernización, medición y requisitos comerciales; no acredita ahorros ni migraciones efectivas. La continuidad requiere contrato vigente y la transición efectiva depende de habilitación, cumplimiento técnico y formalización; existen vías especiales por vencimiento y permisos previamente migrados."
+  ],
+  "pdf_oficial": null
+}
