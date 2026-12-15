@@ -1,0 +1,120 @@
+{
+  "codigo_dof": "5791369",
+  "fecha_dof": "2026-06-23",
+  "institucion": "SENER",
+  "titulo": "Consulta pública sobre eficiencia energética y seguridad de ventiladores",
+  "tema": "Eficiencia energética, seguridad y conformidad de ventiladores",
+  "resumen": "Consulta pública de una propuesta conjunta de requisitos energéticos y de seguridad para ventiladores. El aviso establece el canal de participación, no la exigibilidad de la futura NOM.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5791369&fecha=23/06/2026",
+  "tipo": "Aviso de consulta pública de proyecto de NOM",
+  "contexto": "El procedimiento deriva de la Ley de Infraestructura de la Calidad invocada por el aviso. Los dos comités aprobaron el proyecto en fechas distintas antes de su publicación.",
+  "cambio": "Se abre una ventana de 60 días naturales posteriores a la publicación para comentarios en español. El contenido técnico detallado se remite a un documento separado.",
+  "alcance": "Equipos de techo, pared, pedestal, piso, mesa y 3 en 1, hasta 140 V c.a. y aspas de 10 a 214 cm, dentro del mercado mexicano y con exclusiones expresas. Alcance propuesto, no definitivo.",
+  "vigencia": "no_aplica · Aviso de consulta, no NOM definitiva; la ventana de comentarios se computa desde el día posterior a la publicación según considerando segundo. No se afirma que el aviso carezca de efectos.",
+  "actores": [
+    "CONUEE y Dirección General de Normas · Comités y emisores del aviso",
+    "Personas interesadas · Participación facultativa en consulta",
+    "Fabricantes, importadores y comercializadores · Productos dentro del ámbito del proyecto",
+    "Laboratorios y organismos de evaluación de conformidad · Requisitos del proyecto sujetos a revisión",
+    "Personas usuarias · Beneficios potenciales, no cuantificados"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance regulatorio y consulta pública",
+      "texto": "El acto abre la consulta de un proyecto de NOM, no expide la norma definitiva. [F1 Encabezado y considerando segundo]\n\nLa aprobación del proyecto por los comités de energía y economía ocurrió el 28 de noviembre de 2025 y el 1 de abril de 2026, respectivamente. [F1 Considerando primero]\n\nSe prevén 60 días naturales siguientes a la publicación para remitir comentarios en español al comité de energía, mediante domicilio o correos indicados. [F1 Considerando segundo]\n\nEl aviso está firmado el 29 de mayo de 2026 por las personas titulares de CONUEE y Dirección General de Normas en sus cargos de presidencia de los comités correspondientes. [F1 Firma al cierre]\n\nEl aviso remite el texto completo a PLATIICA y proporciona enlaces CONUEE y DOF; el proyecto técnico no se reproduce íntegramente en el aviso. [F1 Considerando tercero y enlaces finales]\n\nLa publicación del aviso no acredita entrada en vigor de requisitos técnicos definitivos ni obligación inmediata de recertificación. [F1 Encabezado, considerando segundo y síntesis]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Alcance técnico y evaluación de conformidad",
+      "texto": "La propuesta comprende ventiladores de techo, pared, pedestal, piso, mesa y 3 en 1. [F1 Síntesis, primer y segundo párrafos]\n\nEl ámbito propuesto comprende alimentación hasta 140 V c.a. y diámetro de aspas de 10 a 214 cm para equipos fabricados, importados o comercializados en México. [F1 Síntesis, segundo párrafo]\n\nSe excluyen equipos incorporados a productos terminados, extractores, ventiladores de torre, de iones o sin aspas, modelos con fuentes alternativas de energía y equipos con ornamentos de cancelería. [F1 Síntesis, tercer párrafo]\n\nLa propuesta abarca eficiencia mínima, seguridad, ensayos, información comercial y evaluación de conformidad; para ventiladores de techo incluye cálculo del consumo en espera. [F1 Síntesis, primer párrafo]\n\nLa finalidad declarada incluye protección física, salud y conservación de recursos. [F1 Síntesis, cuarto párrafo]\n\nEl archivo aportado contiene 44 páginas numeradas, 12,153,064 bytes y proyecto firmado el 14 de abril de 2026 por titulares de CONUEE y DGN. Coincide en identidad y alcance con el aviso; el servidor recuperó los mismos bytes desde la ruta oficial sin www y comprobó coincidencia SHA-256. [F2 Páginas 1, 4 y 44; huella local SHA-256]\n\nTabla 1: eficiencia mínima de 0.30 m³/min/W para diámetro mayor de 10 y hasta 30.5 cm; 0.65 m³/min/W para mayor de 30.5 y hasta 152 cm, en ventiladores de pared, pedestal, 3 en 1, piso y mesa. [F2 P. 7, 4.2, 5.1, tabla 1]\n\nTabla 2, con D en cm: VSD D menor a 30.5 cm: 0.5947; D mayor a 30.5: (3.16 D/2.54 − 17.04) × 0.0283168; estándar (0.65 D/2.54 + 38.03) × 0.0283168; empotrado (0.29 D/2.54 + 34.46) × 0.0283168; HSSD (4.16 D/2.54 + 0.02) × 0.0283168. Unidades m³/min/W. [F2 P. 8, 5.2, tabla 2, cotejo visual]\n\nEl campo incluye aspas desde 10 cm, pero 4.2 y tabla 1 dicen mayor de 10; tabla 2 VSD usa D menor o mayor de 30.5 sin igualdad explícita. Conviene pedir precisión durante consulta; no se presume solución normativa. [F2 Pp. 4, 7–8, 1.2, 4.2, tablas 1–2]\n\nLa eficiencia de pared, pedestal, piso y mesa se expresa como caudal medido en m³/min dividido entre potencia de entrada en W a máxima velocidad. Se propone ensayo a 127 V ±1 %, 60 Hz ±1 %, con condiciones ambientales y metrológicas definidas. Los 3 en 1 se prueban como pedestal. [F2 Pp. 8–13, capítulo 6, figuras 1–3]\n\nPara techo se diferencian configuración estándar, empotrada, montaje múltiple, cabezales múltiples y flujo no descendente; el método utiliza áreas efectivas, velocidad de aire y potencia, con mediciones en activo y espera cuando corresponde. [F2 Pp. 13–23, capítulo 7, figuras 4–7, tablas 3–5]\n\nLa eficiencia ponderada de techo divide suma de caudales por horas de operación entre suma de potencia por horas de operación más potencia de espera por horas de espera. Tabla 5 usa 3.4 h alta, 3.0 h baja y 17.6 h espera o apagado para LSSD y VSD aplicables; HSSD tiene régimen distinto en la misma tabla. [F2 Pp. 21–24, 7.9–7.10, tabla 5; pp. 38–39, apéndice C]\n\nSeguridad propuesta conforme a NMX-J-521/2-80-ANCE-2014 complementada por NMX-J-521/1-ANCE-2012; techo con control de velocidad independiente de iluminación si existe y ajuste cuando hay varias velocidades; reversión opcional salvo equipos vendidos para exterior. [F2 Pp. 4, 8, 24, 2.1–2.2, 5.3 y 8]\n\nLa agrupación por familia considera tipo, potencia o corriente según intervalos de tabla 6, diámetro y protección/construcción aplicables; el modelo representativo es el de mayor potencia o corriente según el parámetro elegido. [F2 P. 24, capítulo 9, tabla 6]\n\nSe propone ensayo de eficiencia antes que seguridad, muestreo aleatorio y selección del OCP; tablas 7–8 establecen una muestra de ensayo y una testigo por modelo/familia aplicable. El seguimiento evita repetir modelos salvo las excepciones expresas. [F2 P. 25, capítulo 10, tablas 7–8]\n\nCriterio de aceptación: eficiencia medida no inferior al límite de tabla aplicable; tolerancia de decremento de hasta 5 % respecto de la etiqueta, sin sustituir el umbral mínimo. [F2 P. 25, capítulo 11]\n\nEtiqueta propuesta incluye marca, modelo, caudal, diámetro, eficiencia mínima y del equipo, porcentaje de diferencia respecto al mínimo, advertencias y seguridad. Debe permanecer hasta adquisición por el consumidor final. Tamaño 14 × 10 cm, tolerancia ±1 cm. [F2 Pp. 26–28, capítulo 12, figura 8]\n\nLa fórmula del indicador de ahorro de la etiqueta es [(eficiencia del equipo/eficiencia mínima) − 1] × 100. Es una comparación de eficiencias, no una demostración del porcentaje real de reducción de consumo eléctrico en hogares; depende del uso y servicio. [F2 Pp. 26–28, 12.2.14–12.2.17, figura 8]\n\nLa evaluación de conformidad se propone por organismos acreditados y aprobados; costos de certificación, ensayos y seguimiento a cargo del solicitante. Los OCP informarían a CONUEE dentro de los primeros 10 días naturales de enero, abril, julio y octubre. [F2 P. 28, 13.1; p. 43 apéndice D]\n\nDos modalidades: pruebas periódicas por modelo/familia (vigencia un año); sistema de gestión de calidad de línea de producción (tres años con certificado o dos con informe). Informe de pruebas: 90 días naturales desde emisión. [F2 Pp. 29–30, 13.2–13.3]\n\nSeguimiento anual documental y por muestreo, a más tardar en noveno mes y concluyendo dentro de vigencia del certificado; revisión de sistema de calidad cuando aplica. [F2 Pp. 30–31, 13.4]\n\nSuspensión o cancelación por causales previstas, con 30 días naturales para aclarar o subsanar una suspensión y cancelación si persiste; renovación antes del vencimiento bajo condiciones de modalidad sin cambiar ésta. [F2 Pp. 31–33, 13.5–13.7]\n\nResponsabilidades: laboratorio verifica indelebilidad, entrega informe con resultados, calibraciones y fotografías; OCP coteja etiqueta y vigencia, emite certificado con identificación, alcance y parámetros técnicos. [F2 Pp. 33–34, 13.8]\n\nExpediente técnico normativo del apéndice A comprende descripción, informes, diagramas cuando aplica, documentación y fotografías; conservar cinco años después de última fabricación, importación o comercialización. [F2 P. 35, apéndice A]\n\nApéndices B, C y D son informativos: identificación de clases de techo, áreas efectivas y tablas de sensores, formato de reporte de certificación. El proyecto contiene 16 capítulos y cuatro apéndices A–D; cierra con bibliografía y firmas, no contiene transitorios propios ni fecha de entrada en vigor definitiva. [F2 Pp. 2–4, 34–44, índice, apéndices y cierre]\n\nLa vigilancia propuesta corresponde a SENER por CONUEE, Economía y PROFECO conforme a sus facultades; no se presupone sanción actual por incumplimiento de un proyecto. [F2 P. 34, capítulos 14–15]\n\nEl texto declara no equivalencia con norma internacional y lista referencias bibliográficas; no acredita por sí solo derogación ni sustitución de una NOM anterior. [F2 Pp. 34 y 44, capítulos 15–16]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas interesadas",
+      "accion": "Revisar propuesta y, si procede, presentar observaciones técnicas en español por los canales del aviso.",
+      "tipo": "Recomendación",
+      "condicion": "Participación voluntaria",
+      "momento": "Dentro de los 60 días naturales siguientes a publicación",
+      "evidencia": "Acuse de presentación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Inventariar modelos y contrastar preliminarmente su eficiencia, clasificación y seguridad con las tablas propuestas; consultar casos fronterizos y no presuponer exigibilidad.",
+      "tipo": "Recomendación",
+      "condicion": "Equipos en mercado mexicano",
+      "momento": "Durante consulta",
+      "evidencia": "Fichas técnicas y matriz de alcance",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Laboratorios y organismos de evaluación de conformidad",
+      "accion": "Preparar matriz de métodos y brechas metrológicas, agrupación, muestreo, etiquetas y conformidad; no emitir certificado con fundamento exclusivo en el proyecto.",
+      "tipo": "Verificación",
+      "condicion": "Como preparación ante posible norma definitiva; confirmar el texto final cuando exista.",
+      "momento": "Antes de concluir análisis técnico",
+      "evidencia": "Proyecto original, huella y matriz de ensayos",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "CONUEE y Dirección General de Normas",
+      "accion": "Dar seguimiento documental a etapas de normalización sin anticipar resultado.",
+      "tipo": "Recomendación",
+      "condicion": "Seguimiento histórico desde el corte",
+      "momento": "Durante consulta y actos futuros, sin incorporarlos al corte",
+      "evidencia": "Aviso y expedientes oficiales",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Simular etiqueta y preparar expediente técnico y calendario de certificación, sin prometer ahorros reales ni fechas obligatorias.",
+      "tipo": "Recomendación",
+      "condicion": "Si el requisito se conserva en la NOM definitiva",
+      "momento": "Durante consulta y preparación preliminar",
+      "evidencia": "Borrador de etiqueta, fichas y memoria de cálculo",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-041-ENER/SE-2025, Eficiencia energética y requisitos de seguridad de ventiladores. Límites, métodos de prueba y etiquetado.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5791369",
+      "localizador": "Encabezado, preámbulo y firmas; Encabezado y considerandos; Preámbulo y considerando primero; Considerandos segundo y tercero; Síntesis, párrafos segundo y tercero; Considerando segundo; Encabezado y considerando segundo; Considerando primero; Síntesis, primer y segundo párrafos; Síntesis, segundo párrafo; Síntesis, tercer párrafo; Síntesis, primer párrafo; Síntesis, cuarto párrafo; Firma al cierre; Considerando tercero y enlaces finales; Encabezado, considerando segundo y síntesis"
+    },
+    {
+      "id": "F2",
+      "titulo": "PROY-NOM-041-ENER/SE-2025, proyecto técnico completo",
+      "url": "https://dof.gob.mx/2026/SENER/PROY_NOM_041_ENER.pdf",
+      "localizador": "Pp. 7–35, capítulos 5–14 y apéndice A; p. 44; Páginas 1, 4 y 44; huella local SHA-256; P. 7, 4.2, 5.1, tabla 1; P. 8, 5.2, tabla 2, cotejo visual; Pp. 4, 7–8, 1.2, 4.2, tablas 1–2; Pp. 8–13, capítulo 6, figuras 1–3; Pp. 13–23, capítulo 7, figuras 4–7, tablas 3–5; Pp. 21–24, 7.9–7.10, tabla 5; pp. 38–39, apéndice C; Pp. 4, 8, 24, 2.1–2.2, 5.3 y 8; P. 24, capítulo 9, tabla 6; P. 25, capítulo 10, tablas 7–8; P. 25, capítulo 11; Pp. 26–28, capítulo 12, figura 8; Pp. 26–28, 12.2.14–12.2.17, figura 8; P. 28, 13.1; p. 43 apéndice D; Pp. 29–30, 13.2–13.3; Pp. 30–31, 13.4; Pp. 31–33, 13.5–13.7; Pp. 33–34, 13.8; P. 35, apéndice A; Pp. 2–4, 34–44, índice, apéndices y cierre; P. 34, capítulos 14–15; Pp. 34 y 44, capítulos 15–16"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-23. El expediente no incorpora información posterior a ese día.",
+    "Fecha de corte 23 de junio de 2026, sin hechos ni fuentes posteriores.",
+    "F1 y F2 cotejadas por servidor. F2 escaneo de 44 páginas, 12,153,064 bytes, SHA-256 1758d0a0cccf286f1a480078d5ee17f02983bee3705fca4420b73146fdfa9a20. URL original HTTP 526 superado por ruta oficial https://dof.gob.mx/2026/SENER/PROY_NOM_041_ENER.pdf HTTP 200, mismos bytes.",
+    "Cobertura de F2: pp.1–4 identidad/índice/alcance; 5–8 definiciones/clasificación/especificaciones; 8–24 métodos de prueba, fórmulas y seguridad; 24–28 familia/muestreo/aceptación/etiqueta; 28–34 evaluación y vigilancia; 35–44 apéndices A–D y firmas. Se revisó mediante OCR y contraste visual de ecuaciones críticas; no se transcriben tablas completas.",
+    "La propuesta no contiene transitorios propios; no se infiere vigencia definitiva. Los límites exactos de 10 y 30.5 cm requieren precisión de la autoridad, sin prejuzgar respuesta.",
+    "La consulta ofrece oportunidad para discutir límites, casos fronterizos, pruebas, etiquetado y certificación. Los requisitos son propuestos, no exigibles como NOM definitiva al corte. El servidor comprobó coincidencia SHA-256 del archivo aportado con el PDF oficial recuperado por ruta alterna sin www. No se cuantifican ahorros reales ni costos sin datos específicos."
+  ],
+  "pdf_oficial": null
+}
