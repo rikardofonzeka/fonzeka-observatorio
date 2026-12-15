@@ -1,0 +1,201 @@
+{
+  "codigo_dof": "5793261",
+  "fecha_dof": "2026-07-10",
+  "institucion": "SENER",
+  "titulo": "SENER reordena el procedimiento de proyectos estratégicos en asociación con CFE",
+  "tema": "Generación renovable, almacenamiento, planeación vinculante y asociación CFE",
+  "resumen": "La segunda modificación reorganiza la ruta de evaluación, asociación, permisos y conexión de proyectos estratégicos.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5793261&fecha=10/07/2026",
+  "tipo": "Acuerdo modificatorio",
+  "contexto": "La convocatoria original del 15 de mayo fue modificada el 26 de mayo para ampliar el calendario. El nuevo acuerdo mantiene las fechas de registro y modifica la secuencia.",
+  "cambio": "La CFE expresa interés en evaluar el proyecto antes de la determinación y pago de estudios; SENER y CENACE sustentan la evaluación del GAT y la solicitud del permiso se presenta tras formalizar la asociación.",
+  "alcance": "Generación renovable y almacenamiento no asociado desde 0.7 MW, sujetos a los criterios y exclusiones de la convocatoria original. La segunda modificación no sustituye íntegramente el instrumento.",
+  "vigencia": "confirmada · 2026-07-10 · Entrada en vigor el día de publicación; segundo transitorio prevé opción para solicitudes anteriores.",
+  "actores": [
+    "SENER · Coordinación, evaluación y notificación",
+    "CFE · Interés, asociación y conexión",
+    "CENACE · Estudios, capacidad, costos y garantías",
+    "CNE · Permisos y planeación",
+    "Personas solicitantes · Participación en convocatoria",
+    "Grupo de Análisis Técnico · Opinión técnica"
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco normativo y transición",
+      "texto": "La etapa de registro del 2 de junio al 2 de septiembre de 2026 se conserva de la primera modificación. [F3 17.1 etapa 2; F1 17.1 etapa 2]\n\nSe permite participar simultáneamente en otras convocatorias, antes prohibido por la regla XII. [F2 3.1 XII; F1 3.1 XII]\n\nLas etapas son secuenciales salvo excepciones expresas; incumplimiento impide continuar. [F1 6.2 segundo párrafo]\n\nSolicitantes con registro y estudios solicitados antes de publicación deben manifestar en hasta cinco días hábiles interés en continuar con procedimiento previo; en ausencia de manifestación se aplica el nuevo. [F1 Transitorio segundo]\n\nGeneración renovable y SAEE no asociados desde 0.7 MW conservan su ámbito y exclusiones; el acuerdo declara no añadir requisitos de elegibilidad. [F2 1.2–1.2.2; F1 Considerandos]\n\nSi no continúa la vía tras opinión GAT, permanecen disponibles solicitudes ordinarias conforme a normativa. [F1 10.3 y 17.3]",
+      "fuentes": [
+        "F3",
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Planeación y capacidad",
+      "texto": "La capacidad requerida pasa de una definición fija por múltiples parámetros a objetivo progresivo de generación por sistema interconectado y potencia SAEE por GCR; se eliminan definiciones de capacidad comprometida y remanente. [F2 2 V–VII; F1 Primero, 2 V]\n\nCENACE no debe considerar proyectos donde no exista capacidad requerida o esté cubierta; anteriormente la regla nombraba a CNE. [F2 3.1 XI; F1 3.1 XI]\n\nLa publicación periódica pasa de actualización mensual obligatoria de capacidades a facultad de publicar/actualizar capacidad y listado de proyectos con permiso; carácter informativo se conserva. [F2 14; F1 14]\n\nLa tabla SAEE conserva 935 MW y tres horas; equivalente nominal calculado 2805 MWh. No representa adjudicación. [F1 18.2 tabla; F2 18.2 tabla]\n\nSe conserva prioridad a proyectos con operación comercial antes de 2030. [F1 18; F2 18]",
+      "fuentes": [
+        "F2",
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Estudios y costos",
+      "texto": "Prevención inicial de CENACE: 7 días hábiles, dos para prevenir y cinco siguientes para subsanar; antes 4 días. [F1 17.1 etapa 3; F2 17.1 etapa 3]\n\nCFE debe manifestar en 10 días hábiles si interesa evaluar el proyecto para asociarse; una respuesta negativa concluye esta vía. [F1 17.1 etapa 4]\n\nCENACE comunica monto de estudios o revalidación sin pago adicional; si procede revalidación se omiten etapas 6 y 7. [F1 17.1 etapas 5–7]\n\nLos costos estimados de refuerzo comunes se asignan proporcionalmente a MW de los proyectos, sujetos a cobertura de capacidad requerida y aceptación/continuidad. [F1 8.3 II]\n\nAceptación de costos en cinco días hábiles mediante Anexo 19.3; la no aceptación concluye el procedimiento. Antes eran seis días. [F1 17.1 etapa 9; F2 17.1 etapa 8]\n\nGarantías financieras preceden firma de contrato; CENACE valida y en su caso instruye firma. [F1 17.4 etapas 8–9; F2 17.4 etapa 8]\n\nLa etapa inicial de interés CFE antes de estudios puede reducir desembolsos en proyectos que no prosigan; no se acredita ahorro efectivo. [F1 17.1 etapas 4–7; F2 17.1 etapas 4–6]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Asociación, GAT y permisos",
+      "texto": "SENER remite al GAT la evaluación SENER/CENACE; la opinión se emite en cinco días hábiles y SENER notifica por VUPE. [F1 10.1–10.2, 17.1 etapa 10, 17.2]\n\nEmitida opinión GAT, CFE inicia procedimiento de asociación; si no se formaliza informa a SENER para notificación de conclusión. [F1 17.3]\n\nFormalizada asociación, solicitante o CFE presenta permiso en OPE en 15 días hábiles; antes 22 días. [F1 8.1 y 17.4 etapa 1; F2 17.4 etapa 1]\n\nCNE revisa requisitos y prevención en 10 días hábiles, evalúa planeación vinculante en siete y resuelve en cinco; notifica en uno. [F1 17.4 etapas 2–5]\n\nCon permiso otorgado y trámite previo, solicitante debe desistir de solicitud previa en cuatro días hábiles. [F1 17.4 etapa 6]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Manifestar interés en conservar procedimiento anterior",
+      "tipo": "Obligación",
+      "condicion": "Registro y solicitud de estudios anteriores a publicación",
+      "momento": "Hasta 5 días hábiles conforme al transitorio segundo",
+      "evidencia": "Manifestación y acuse",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE",
+      "accion": "Manifestar interés en evaluar proyecto",
+      "tipo": "Obligación",
+      "condicion": "Registro procedente",
+      "momento": "10 días hábiles etapa 4",
+      "evidencia": "Notificación VUPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CENACE",
+      "accion": "Determinar pagos o revalidación y aplicar regla de capacidad",
+      "tipo": "Obligación",
+      "condicion": "Continuidad tras interés CFE",
+      "momento": "Etapa 5: 2 días hábiles",
+      "evidencia": "Línea de captura o comunicación de revalidación",
+      "fuentes": [
+        "F2",
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Presentar aceptación de obras y costos cuando continúe",
+      "tipo": "Obligación",
+      "condicion": "Notificación de estudios y decisión de continuar",
+      "momento": "5 días hábiles etapa 9",
+      "evidencia": "Anexo 19.3 y acuse VUPE",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "SENER",
+      "accion": "Remitir evaluación al GAT y notificar opinión",
+      "tipo": "Obligación",
+      "condicion": "Proyecto evaluado",
+      "momento": "Etapa 10 y numeral 17.2",
+      "evidencia": "Expediente y notificación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE",
+      "accion": "Iniciar formalización e informar si no se concreta",
+      "tipo": "Obligación",
+      "condicion": "Opinión GAT emitida",
+      "momento": "Numeral 17.3 sin plazo fijo expreso",
+      "evidencia": "Instrumento o comunicación a SENER",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Presentar permiso por OPE o coordinar presentación por CFE",
+      "tipo": "Obligación",
+      "condicion": "Asociación formalizada",
+      "momento": "15 días hábiles etapa 1",
+      "evidencia": "Acuse OPE",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "CNE",
+      "accion": "Evaluar requisitos, planeación, resolver y notificar",
+      "tipo": "Obligación",
+      "condicion": "Solicitud recibida",
+      "momento": "10, 7, 5 y 1 días hábiles según etapas",
+      "evidencia": "Resolución y notificación OPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Desistir de solicitud previa",
+      "tipo": "Obligación",
+      "condicion": "Permiso otorgado y trámite previo",
+      "momento": "4 días hábiles etapa 6",
+      "evidencia": "Acuse de desistimiento",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas solicitantes",
+      "accion": "Evaluar exposición a estudios, refuerzos y garantías antes de comprometer recursos",
+      "tipo": "Recomendación",
+      "condicion": "Proyecto en desarrollo",
+      "momento": "Antes de asumir compromisos",
+      "evidencia": "Modelo financiero y revisión contractual",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo por el que se emite la segunda modificación a la Convocatoria para la Atención de Proyectos Estratégicos de Generación y Almacenamiento de Energía Eléctrica, alineados a la planeación vinculante.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5793261",
+      "localizador": "Encabezado y firma; Primero, numerales 6.2, 17.1–17.4; 17.1 etapa 2; 17.1 etapas 4–10, 10.1, 17.3–17.4; Considerandos y Primero; 3.1 XI, 6.2, 17.1 etapas 4–9, 17.3–17.4; Transitorios primero y segundo; Primero; Primero, 2 V; 3.1 XI; 3.1 XII; 6.2 segundo párrafo; 17.1 etapa 3; 17.1 etapa 4; 17.1 etapas 5–7; 8.3 II; 17.1 etapa 9; 10.1–10.2, 17.1 etapa 10, 17.2; 17.3; 8.1 y 17.4 etapa 1; 17.4 etapas 2–5; 17.4 etapa 6; 17.4 etapas 8–9; 14; 18.2 tabla; 18; Transitorio segundo; 17.1 etapas 4–7; Considerandos; 10.3 y 17.3"
+    },
+    {
+      "id": "F2",
+      "titulo": "Convocatoria para la Atención de Proyectos Estratégicos de Generación y Almacenamiento de Energía Eléctrica, alineados a la planeación vinculante",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5787666",
+      "localizador": "17.1 etapa 2; 1.2–1.2.2; Texto original; 2 V–VII; 3.1 XI; 3.1 XII; 17.1 etapa 3; 17.1 etapa 8; 17.4 etapa 1; 17.4 etapa 8; 14; 18.2 tabla; 18; 17.1 etapas 4–6"
+    },
+    {
+      "id": "F3",
+      "titulo": "Acuerdo por el que se emite la modificación a la Convocatoria para la Atención de Proyectos Estratégicos de Generación y Almacenamiento de Energía Eléctrica, alineados a la planeación vinculante",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5788508",
+      "localizador": "Primero; 17.1 etapa 2"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-07-10. El expediente no incorpora información posterior a ese día.",
+    "F1 HTML 274 líneas: lectura de considerandos, Primero, glosario y reglas, procedimiento y tablas 17.1 y 17.4, tabla 18.2, Segundo, transitorios y firma. F2 HTML 513 líneas: cotejo dirigido de numerales pertinentes 1–3, 9–10, 12–14, 17–19; no se declara auditoría integral de anexos o de todas las disposiciones externas. F3 HTML 39 líneas: texto completo. No se utiliza información posterior al corte.",
+    "Los 935 MW son una referencia de potencia y no proyectos adjudicados; 2805 MWh es cálculo nominal 935×3, no capacidad instalada.",
+    "No se estima ahorro monetario sin datos de proyectos. No se infiere plazo total del procedimiento, pues la asociación no tiene duración fijada en el numeral 17.3. Se preservan disposiciones no modificadas. No se fija fecha individual para segundo transitorio sin verificar calendario de días inhábiles.",
+    "El nuevo orden puede disminuir desembolsos prematuros de estudios, pero la continuidad depende de CFE, capacidad requerida, aceptación de costos y cumplimiento de etapas. La convocatoria no garantiza contratos, permisos ni rentabilidad."
+  ],
+  "pdf_oficial": null
+}
