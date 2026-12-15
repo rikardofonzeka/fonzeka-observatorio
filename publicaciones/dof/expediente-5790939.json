@@ -1,0 +1,148 @@
+{
+  "codigo_dof": "5790939",
+  "fecha_dof": "2026-06-18",
+  "institucion": "CNE",
+  "titulo": "CNE cambia el cálculo del cargo de transmisión para contratos legados",
+  "tema": "Porteo legado, liquidaciones de mercado, facturación y transición contractual",
+  "resumen": "La CNE dispone que, para los permisionarios con permiso, contrato de interconexión y convenio de transmisión bajo la LSPEE, CFE calcule el cargo mensual a partir de cuatro importes en pesos de las liquidaciones del CENACE. La nueva metodología entra en vigor el 19 de octubre de 2026 y conserva temporalmente el régimen previo para quienes cumplan las condiciones de migración.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5790939&fecha=18/06/2026",
+  "tipo": "Acuerdo regulatorio",
+  "contexto": "El esquema renovable y de cogeneración eficiente de 2010 partía de cargos unitarios por nivel de tensión y los sumaba por punto de carga según la trayectoria. La RES/194/2010 cambió a mensual la actualización de los cargos por inflación conforme al anexo TB-RC. Para fuentes convencionales existía una línea metodológica distinta, documentada por los procedimientos de 2020 para tensiones de 69 kV o mayores.",
+  "cambio": "El cálculo de 2026 suma importes de mercado individualizados por permisionario por transmisión, distribución, operación del CENACE y servicios conexos no incluidos en el MEM. Los instrumentos legados mantienen la función de regir la notificación y el cobro, y sus referencias a metodologías anteriores se entienden remitidas a la nueva conforme al régimen transitorio.",
+  "alcance": "La metodología es nacional y comprende a CFE como Suministradora y a titulares de permisos de generación otorgados bajo la LSPEE que tengan tanto el contrato de interconexión como el convenio de transmisión bajo esa ley. El transitorio quinto establece una regla específica para energía compensada en contratos legados de renovables o cogeneración eficiente.",
+  "vigencia": "prevista · 2026-10-19 · Fecha fijada expresamente por el transitorio primero. A la fecha de corte es futura. Para casos de migración, el cambio de facturación puede depender de las condiciones y notificaciones de los transitorios tercero y cuarto.",
+  "actores": [
+    "Personas permisionarias con contratos bajo la LSPEE · Titulares de permiso de generación y con contrato de interconexión y convenio de transmisión conforme a la LSPEE.",
+    "Comisión Federal de Electricidad y CFE Intermediación de Contratos Legados · CFE factura como Suministradora. CFE ICL remite los datos de energía compensada al CENACE en los casos del transitorio quinto.",
+    "Centro Nacional de Control de Energía · Determina importes de las liquidaciones de mercado y recibe datos de energía compensada para los casos cubiertos.",
+    "Comisión Nacional de Energía · Emite y puede revisar la metodología, y recibe los informes mensuales de CFE.",
+    "Secretaría de Energía · Coordinación institucional y lineamientos de referencia para la migración conforme al transitorio tercero."
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance contractual, vigencia y migración",
+      "texto": "La metodología de alcance nacional se aplica a CFE y a titulares de permisos de generación con contrato de interconexión y convenio de transmisión celebrados al amparo de la LSPEE. La definición también exige permiso otorgado conforme a esa ley. [F2 Páginas 33–34, numerales 1.1–1.2 y 2.1 VII y X.]\n\nLa entrada en vigor se fija para el 19 de octubre de 2026. Desde esa fecha quedan sin efectos las disposiciones anteriores para determinar los cargos del universo legado que define el acuerdo y sus referencias contractuales se entienden hechas a la nueva metodología, sujeto a la excepción del transitorio tercero. [F2 Páginas 34–35, transitorios primero, segundo y tercero.]\n\nDel 19 de octubre de 2026 al 6 de octubre de 2028 se conserva el régimen anterior para quienes tengan contrato de interconexión y convenio de transmisión con vigencia posterior al 6 de octubre de 2028 e inicien la migración voluntaria y expedita mediante registro de interés y solicitud conforme a los lineamientos de SENER. [F2 Página 35, transitorio tercero, fracciones I y II y último párrafo.]\n\nLa excepción cesa si no se completan las etapas de migración, si se obtiene la habilitación en el registro de activos físicos o si inicia la operación en el MEM una vez terminada la migración. Ante la notificación de la resolución respectiva, se aplica el cargo del acuerdo o la tarifa correspondiente desde el siguiente periodo de facturación inmediato. [F2 Página 35, transitorio cuarto, fracciones I a III y último párrafo.]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Fórmula y comparación con los esquemas anteriores",
+      "texto": "Para cada permisionaria i, el cargo en pesos se obtiene con CSTᵢ = ISPTEEᵢ + ISPDEEᵢ + ISOCENACEᵢ + ISCnMEMᵢ. Los cuatro importes determinados en la Liquidación de Mercado corresponden a transmisión, distribución, operación del CENACE y servicios conexos no incluidos en el MEM. La definición de liquidación comprende también reliquidaciones. [F2 Página 34, numerales 2.1 VI y VIII y 3.1–3.2, ecuación y cuadro de variables.]\n\nCFE debe facturar mensualmente conforme a la metodología y notificar y cobrar según el contrato y el convenio. También debe informar por oficio a la CNE los cargos cobrados del mes informado en un máximo de diez días hábiles después de su último día. [F2 Página 34, numerales 3.3–3.4.]\n\nLa RES/066/2010 fijó para renovables o cogeneración eficiente valores base de 0.03037 pesos/kWh en alta y media tensión y 0.06074 en baja tensión, a precios del 1 de enero de 2010. Para cada punto de carga sumaba los niveles requeridos sin duplicar un nivel. La RES/194/2010 cambió de anual a mensual la actualización inflacionaria según el anexo TB-RC. La facturación mensual ya existía en el numeral 3.7 de la RES/066/2010. [F3 Anexo, numerales 3.1 a 3.5 y 3.7.; F4 Resolutivo primero, cambio al numeral 3.5.]\n\nEl régimen anterior para fuentes convencionales a 69 kV o más tenía procedimientos de actualización anual de variables económicas para CFE ICL. El instrumento de 2020 vincula dicho esquema a RES/083/98, RES/254/99 y RES/146/2001. [F5 Encabezado, resultando segundo y resolutivos primero, tercero y cuarto.]",
+      "fuentes": [
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "titulo": "Liquidaciones, energía compensada y coordinación",
+      "texto": "Para cada permisionaria i, el cargo en pesos se obtiene con CSTᵢ = ISPTEEᵢ + ISPDEEᵢ + ISOCENACEᵢ + ISCnMEMᵢ. Los cuatro importes determinados en la Liquidación de Mercado corresponden a transmisión, distribución, operación del CENACE y servicios conexos no incluidos en el MEM. La definición de liquidación comprende también reliquidaciones. [F2 Página 34, numerales 2.1 VI y VIII y 3.1–3.2, ecuación y cuadro de variables.]\n\nCFE debe facturar mensualmente conforme a la metodología y notificar y cobrar según el contrato y el convenio. También debe informar por oficio a la CNE los cargos cobrados del mes informado en un máximo de diez días hábiles después de su último día. [F2 Página 34, numerales 3.3–3.4.]\n\nMientras se actualizan las Reglas del Mercado, en los contratos legados de renovables o cogeneración eficiente se deben incluir en los cargos del numeral 3.2 los resultantes de energía compensada conforme a la cláusula contractual señalada. CFE, por conducto de CFE ICL, debe remitir al CENACE los datos para su inclusión en las liquidaciones. [F2 Página 35, transitorio quinto, cláusula décima quinta, fracción XV.3, inciso ii).]\n\nSENER, CNE, CENACE y CFE deben coordinarse dentro de sus competencias y realizar las adecuaciones técnicas, operativas y jurídicas que correspondan. [F2 Página 35, transitorio sexto.]",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas permisionarias con contratos bajo la LSPEE",
+      "accion": "Cotejar permiso, contrato, convenio, fecha de vencimiento y acuses de migración para clasificar el régimen aplicable.",
+      "tipo": "Verificación",
+      "condicion": "Cuando se evalúe un contrato bajo la LSPEE.",
+      "momento": "Antes del primer periodo de facturación que pudiera cambiar.",
+      "evidencia": "Permiso, contrato, convenio, manifestación y solicitud de migración, y resolución notificada.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Comisión Federal de Electricidad y CFE Intermediación de Contratos Legados",
+      "accion": "Aplicar la fórmula de cuatro importes, facturar conforme al contrato y convenio, y presentar el informe mensual de cargos a la CNE.",
+      "tipo": "Obligación",
+      "condicion": "Cuando aplique la nueva metodología.",
+      "momento": "Facturación mensual e informe hasta diez días hábiles tras el último día del mes informado.",
+      "evidencia": "Liquidación de mercado, factura, registro de notificación y oficio con acuse.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Comisión Federal de Electricidad y CFE Intermediación de Contratos Legados",
+      "accion": "Remitir al CENACE los datos de energía compensada a través de CFE ICL.",
+      "tipo": "Obligación",
+      "condicion": "Contratos legados de renovables o cogeneración eficiente previstos en el transitorio quinto.",
+      "momento": "Mientras se actualizan las Reglas del Mercado.",
+      "evidencia": "Registro de datos transmitidos y conciliación de liquidaciones.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Centro Nacional de Control de Energía",
+      "accion": "Cotejar que la liquidación identifique los cuatro importes y que la energía compensada se pueda rastrear donde corresponda.",
+      "tipo": "Verificación",
+      "condicion": "Al conciliar los cargos con CFE.",
+      "momento": "En el ciclo de liquidación aplicable.",
+      "evidencia": "Liquidación, reliquidaciones, conciliación con CFE y registros de energía compensada.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Coordinar con CNE, CENACE y CFE las adecuaciones requeridas para aplicar el acuerdo.",
+      "tipo": "Obligación",
+      "condicion": "Dentro del ámbito de atribuciones de cada entidad.",
+      "momento": "Según el calendario de implementación que corresponda.",
+      "evidencia": "Documentos de coordinación e instrumentos operativos o jurídicos.",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo de la CNE, texto íntegro en SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5790939",
+      "localizador": "Encabezado, considerandos, artículo único y firma del Director General del 15 de junio de 2026."
+    },
+    {
+      "id": "F2",
+      "titulo": "DOF 18 de junio de 2026, edición matutina, pp. 32–35",
+      "url": "https://sidof.segob.gob.mx/notas/getNewsletter/18-06-2026/Matutina/327985",
+      "localizador": "Páginas 33–35, numerales 1.1–1.2, 2.1 VII y X, 3.1–3.4 y transitorios primero a cuarto.; Página 34, fórmula y definiciones del numeral 3.2, numeral 3.4 y transitorio segundo, continuado en p. 35.; Páginas 33–35, numerales 1.1–1.2 y 2.1 VII y X, y transitorio quinto.; Páginas 34–35, numerales 3.1–3.4 y transitorios primero a quinto.; Páginas 34–35, transitorios primero a cuarto.; Páginas 33–34, numerales 1.1–1.2 y 2.1 VII y X.; Página 34, numerales 2.1 VI y VIII y 3.1–3.2, ecuación y cuadro de variables.; Página 34, numerales 3.3–3.4.; Páginas 34–35, transitorios primero, segundo y tercero.; Página 35, transitorio tercero, fracciones I y II y último párrafo.; Página 35, transitorio cuarto, fracciones I a III y último párrafo.; Página 35, transitorio quinto, cláusula décima quinta, fracción XV.3, inciso ii).; Página 35, transitorio sexto."
+    },
+    {
+      "id": "F3",
+      "titulo": "Resolución RES/066/2010 de la CRE",
+      "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5139525",
+      "localizador": "Anexo, numerales 2.3 y 3.1–3.7.; Anexo, numerales 3.1–3.7.; Resolutivo primero y anexo, numerales 3.1–3.7.; Anexo, numerales 3.1 a 3.5 y 3.7."
+    },
+    {
+      "id": "F4",
+      "titulo": "Resolución RES/194/2010 de la CRE",
+      "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5155266",
+      "localizador": "Resolutivo primero y cuadro comparativo del numeral 3.5.; Resolutivo primero.; Resolutivo primero, texto modificado.; Resolutivo primero, cambio al numeral 3.5."
+    },
+    {
+      "id": "F5",
+      "titulo": "Procedimientos para las variables económicas de transmisión convencional publicados en 2020",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5594924",
+      "localizador": "Resultando segundo y resolutivos primero y tercero.; Encabezado, resultando segundo y resolutivos primero y tercero.; Encabezado, resultando segundo y resolutivos primero, tercero y cuarto."
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-18. El expediente no incorpora información posterior a ese día.",
+    "Corte histórico al 18 de junio de 2026. Las fechas futuras se consignan en los términos del acuerdo publicado, sin atribuir efectos a actuaciones posteriores al corte.",
+    "El numeral 3.2 se cotejó visualmente en la página 34 de la edición oficial, donde aparecen la ecuación y su cuadro de variables. No se reproduce una tarifa vigente por kWh ni se estima una factura individual.",
+    "El comparativo documental se centra en RES/066/2010 y RES/194/2010 y utiliza los procedimientos publicados en 2020 para identificar el antecedente convencional. La aplicación por contrato depende de los instrumentos, liquidaciones y notificaciones pertinentes.",
+    "El cambio consiste en pasar de un esquema previo basado en metodologías y condiciones contractuales legadas a la suma de importes individualizados provenientes de liquidaciones del CENACE. Para saber cuándo cambia una factura debe comprobarse la vigencia de los instrumentos, la elegibilidad transitoria, el estado del trámite de migración y la fecha de la notificación aplicable. El acuerdo no determina por sí solo el efecto económico de un contrato concreto."
+  ],
+  "pdf_oficial": {
+    "url": "https://sidof.segob.gob.mx/notas/getNewsletter/18-06-2026/Matutina/327985",
+    "tipo": "edicion",
+    "paginas": ""
+  }
+}
