@@ -1,0 +1,123 @@
+{
+  "codigo_dof": "5807612",
+  "fecha_dof": "2026-12-15",
+  "institucion": "SENER",
+  "titulo": "SENER elimina nueve trámites y unifica dos formatos en exploración y extracción de hidrocarburos",
+  "tema": "Reconocimiento y exploración superficial; exploración y extracción de hidrocarburos",
+  "resumen": "La Subsecretaría de Hidrocarburos de SENER eliminó nueve trámites de reconocimiento y exploración superficial y de exploración y extracción de hidrocarburos. Para la notificación de siniestros o contingencias y la notificación de emanaciones estableció formatos únicos en los Anexos I y II.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807612&fecha=15/12/2026",
+  "tipo": "Acuerdo general de simplificación administrativa",
+  "contexto": "La simplificación sigue a la transferencia a SENER de funciones anteriormente ejercidas por la Comisión Nacional de Hidrocarburos. El Acuerdo aclara que eliminar una gestión independiente no extingue por sí misma derechos u obligaciones sustantivas previstos en otras disposiciones o instrumentos.",
+  "cambio": "Se eliminan nueve homoclaves del numeral TERCERO. SENER-00-006 y SENER-00-007 se mantienen con formatos únicos incorporados como Anexos I y II, que estructuran datos de responsables, evento o hallazgo, ubicación, descripción, acciones y manifestaciones.",
+  "alcance": "Aplica en todo México a personas físicas o morales comprendidas. Los trámites iniciados conservan el régimen vigente al presentarse, salvo desistimiento permitido; las notificaciones anteriores conservan las disposiciones aplicables al momento de presentación.",
+  "vigencia": "confirmada · 2026-12-16 · Día hábil siguiente a la publicación del Acuerdo en el DOF.",
+  "actores": [
+    "Secretaría de Energía, Subsecretaría de Hidrocarburos y unidades competentes · Aplican la simplificación y actualizan trámites, sistemas, formatos y disposiciones.",
+    "Personas autorizadas, asignatarias, contratistas y demás sujetos comprendidos · Deben identificar la ruta aplicable y usar los formatos cuando corresponda.",
+    "Personas con trámites o notificaciones previos · Conservan el régimen de presentación o pueden desistirse en los términos previstos."
+  ],
+  "analisis": [
+    {
+      "titulo": "Eliminación de trámites",
+      "texto": "El numeral TERCERO elimina nueve trámites y sus homoclaves. [F1 Numeral TERCERO, tabla de nueve homoclaves]\n\nLa eliminación de trámites no extingue por sí misma derechos y obligaciones sustantivas establecidos en disposiciones o instrumentos vigentes. [F1 Considerando sobre el análisis de once trámites]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Formatos únicos de notificación",
+      "texto": "Las notificaciones SENER-00-006 y SENER-00-007 deben presentarse con los formatos únicos incorporados en los Anexos I y II cuando resulte aplicable. [F1 Numeral CUARTO; Anexos I y II]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Vigencia y expedientes previos",
+      "texto": "Los trámites previos se substancian bajo las disposiciones vigentes en su fecha de presentación, con opción de desistimiento en el supuesto previsto. [F1 Transitorio SEGUNDO]\n\nLas notificaciones SENER-00-006 y SENER-00-007 previas conservan las disposiciones aplicables al momento de presentación. [F1 Transitorio TERCERO]\n\nEl Acuerdo entra en vigor el día hábil siguiente a su publicación. [F1 Transitorio PRIMERO]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Implementación institucional",
+      "texto": "SENER debe actualizar información, formatos, sistemas, medios, plataformas, bases, procedimientos y disposiciones relacionadas dentro de los plazos transitorios. [F1 Transitorios CUARTO, QUINTO y SEXTO]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas autorizadas, asignatarias, contratistas y demás sujetos comprendidos",
+      "accion": "Identificar si la actuación corresponde a un trámite eliminado, a una obligación que migra o a una de las dos notificaciones con formato único.",
+      "tipo": "Verificación",
+      "condicion": "Antes de presentar información o asumir que una obligación terminó.",
+      "momento": "A partir de la entrada en vigor.",
+      "evidencia": "Normativa, catálogo actualizado y acuse.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas autorizadas, asignatarias, contratistas y demás sujetos comprendidos",
+      "accion": "Utilizar el Anexo I o II y aportar datos y manifestaciones aplicables.",
+      "tipo": "Obligación",
+      "condicion": "Notificación SENER-00-006 o SENER-00-007.",
+      "momento": "Al ocurrir el supuesto y conforme al plazo aplicable.",
+      "evidencia": "Formato, acuse y anexos.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía, Subsecretaría de Hidrocarburos y unidades competentes",
+      "accion": "Substanciar trámites previos bajo el régimen de presentación y documentar cualquier desistimiento.",
+      "tipo": "Obligación",
+      "condicion": "Expediente anterior a la entrada en vigor.",
+      "momento": "Durante la tramitación.",
+      "evidencia": "Expediente, fecha y escrito de desistimiento.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía, Subsecretaría de Hidrocarburos y unidades competentes",
+      "accion": "Actualizar plataformas, formatos, bases, procedimientos y disposiciones relacionadas.",
+      "tipo": "Obligación",
+      "condicion": "Conforme a los transitorios CUARTO a SEXTO.",
+      "momento": "Dentro de los plazos transitorios.",
+      "evidencia": "Versiones, registros y publicaciones.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas con trámites o notificaciones previos",
+      "accion": "Conservar acuse y versión normativa para acreditar el régimen temporal.",
+      "tipo": "Recomendación",
+      "condicion": "Trámite o notificación anterior.",
+      "momento": "Durante la substanciación.",
+      "evidencia": "Acuse, expediente y norma vigente al presentar.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo de simplificación para trámites de reconocimiento, exploración y extracción de hidrocarburos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807612",
+      "localizador": "Encabezado, fundamentación y firma del Subsecretario de Hidrocarburos; Numerales PRIMERO a CUARTO; Anexos I y II; Considerandos sobre la reforma de 2024, legislación de 18 de marzo de 2025 y análisis de once trámites; Numerales TERCERO y CUARTO; Anexos I y II; Numeral SEGUNDO; Transitorios SEGUNDO y TERCERO; Considerando sobre los once trámites; numerales TERCERO y CUARTO; Transitorios SEGUNDO y TERCERO; Transitorio PRIMERO; Considerandos segundo y tercero; Fundamentación inicial; Numeral TERCERO, tabla de nueve homoclaves; Considerando sobre el análisis de once trámites; Numeral CUARTO; Anexos I y II; Transitorio SEGUNDO; Transitorio TERCERO; Transitorios CUARTO, QUINTO y SEXTO"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-15.",
+    "Eliminar una homoclave no acredita por sí solo la extinción de obligaciones sustantivas.",
+    "La tabla no detalla qué información de cada trámite eliminado migra a otra vía; debe cotejarse con la normativa y plataformas actualizadas.",
+    "No se calcularon fechas límite exactas de los plazos de 180 días naturales, un año o 15 días hábiles.",
+    "Los anexos no sustituyen obligaciones técnicas, ambientales, de seguridad o contractuales aplicables.",
+    "La eliminación de nueve homoclaves no debe interpretarse como eliminación automática de obligaciones sustantivas. Para expedientes nuevos y en curso debe identificarse si la información migra a otro trámite, si desaparece la gestión independiente o si continúa una notificación con formato único."
+  ],
+  "pdf_oficial": null
+}

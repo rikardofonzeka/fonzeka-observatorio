@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807612&fecha=15/12/2026",
+      "codigo_dof": "5807612",
+      "fecha_dof": "2026-12-15",
+      "tema": "Reconocimiento y exploración superficial; exploración y extracción de hidrocarburos",
+      "resumen": "La Subsecretaría de Hidrocarburos de SENER eliminó nueve trámites de reconocimiento y exploración superficial y de exploración y extracción de hidrocarburos. Para la notificación de siniestros o contingencias y la notificación de emanaciones estableció formatos únicos en los Anexos I y II.",
+      "titulo": "SENER elimina nueve trámites y unifica dos formatos en exploración y extracción de hidrocarburos",
+      "institucion": "SENER"
+    },
+    {
       "institucion": "SENER",
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807611&fecha=15/12/2026",
       "titulo": "SENER fusiona los trámites de permisos previos de importación y exportación de hidrocarburos",
