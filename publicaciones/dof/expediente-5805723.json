@@ -1,0 +1,145 @@
+{
+  "codigo_dof": "5805723",
+  "fecha_dof": "2026-11-27",
+  "institucion": "PRES",
+  "titulo": "PEF 2027: asignaciones agregadas de SENER, CFE y PEMEX",
+  "tema": "Asignaciones presupuestarias e instrumentos de seguimiento con incidencia en el sector energético",
+  "resumen": "El PEF 2027 aprueba gasto neto total de $10,636,488,100,000 y prevé déficit de $1,358,558,800,000. En pesos, Ramo 18 Energía suma $85,634,169,732 de gasto programable. El gasto programable y el costo financiero son $523,747,874,551 y $51,467,682,694 para CFE, y $527,121,932,415 y $151,540,768,821 para PEMEX. El Anexo 6.A aprueba $12,802,172,131 para nuevos PIDIREGAS directos de CFE. El Anexo 15 clasifica $20,289,094,821 como transversal de transición energética.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5805723&fecha=27/11/2026",
+  "tipo": "Decreto presupuestario federal",
+  "contexto": "Es el decreto anual que distribuye el gasto federal y establece reglas de ejercicio, control, seguimiento, evaluación y rendición de cuentas. Se apoya en la facultad exclusiva de la Cámara de Diputados y fue promulgado por la titular del Ejecutivo.",
+  "cambio": "Las asignaciones de 2027 se expresan en categorías con efectos distintos. El gasto programable, el costo financiero no programable, las metas de balance, los techos de servicios personales, los compromisos PIDIREGAS y las previsiones para amortizaciones deben seguirse por separado. El Anexo 35 concilia importes del proyecto con adecuaciones y montos aprobados.",
+  "alcance": "Comprende Ramo 18, las empresas públicas del Estado PEMEX y CFE, y la clasificación transversal de programas en la Estrategia Nacional de Transición Energética. Se distinguen partidas de Ramo 18 y recursos de otras instituciones, incluida la SICT. El análisis de PIDIREGAS alcanza los agregados de CFE del Anexo 6 y sus reglas de reporte. Los montos, variaciones y flujos aprobados por proyecto quedan fuera del análisis porque el Tomo VII aprobado no está disponible para cotejo. Los cuadros del PPEF 2027 son antecedentes del proyecto.",
+  "vigencia": "confirmada · 2027-01-01 · Entrada en vigor expresamente prevista en el Primero Transitorio.",
+  "actores": [
+    "Secretaría de Hacienda y Crédito Público · Interpreta y administra el Decreto en su ámbito y conduce controles presupuestarios.",
+    "Secretaría de Energía · Ejecuta asignaciones del Ramo 18 y programas energéticos.",
+    "Comisión Federal de Electricidad · Ejecuta presupuesto, compromisos PIDIREGAS y deberes de información.",
+    "Cámara de Diputados · Aprueba el Presupuesto y recibe informes.",
+    "Analistas y responsables de seguimiento sectorial · Verifican tomos e informes antes de atribuir efectos por proyecto.",
+    "Petróleos Mexicanos · Empresa pública con gasto programable, costo financiero, meta de balance y techo de servicios personales diferenciados.",
+    "Secretaría de Infraestructura, Comunicaciones y Transportes · Ramo 9, programa K019 identificado en el Anexo 15 como acción transversal de transición energética."
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco presupuestario y vigencia",
+      "texto": "El gasto neto total es $10,636,488,100,000 y el déficit previsto $1,358,558,800,000. [F2 Artículo 2, líneas 39-41.]\n\nEl Decreto entra en vigor el 1 de enero de 2027 y conserva temporalmente disposiciones previas no opuestas hasta su reforma o abrogación. [F2 Transitorios Primero y Segundo, líneas 626-629.]\n\nCFE debe incluir en el último informe trimestral información sobre ingresos, construcción, montos ejercidos y comprometidos, saldos y fechas de proyectos PIDIREGAS, y publicarla en su sitio. [F2 Artículo 25, obligación de información y publicación, línea 379.]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Asignaciones y compromisos financieros",
+      "texto": "El gasto neto total es $10,636,488,100,000 y el déficit previsto $1,358,558,800,000. [F2 Artículo 2, líneas 39-41.]\n\nRamo 18 cuenta con $85,634,169,732; CFE registra $523,747,874,551 de gasto programable y $51,467,682,694 de costo financiero. [F2 Anexo 1, líneas 697-742; Anexo 35, líneas 5554-5614.]\n\nPara nuevos PIDIREGAS de inversión directa de CFE se autorizan $12,802,172,131; el Anexo 6 presenta montos agregados de proyectos previos, compromisos y previsiones. [F2 Artículo 25, líneas 370-377; Anexo 6, líneas 823-845.]\n\nEl Anexo 15 consolida $20,289,094,821 para transición energética, incluidos $7,052,665,588 de CFE en K024. [F2 Anexo 15, líneas 2216-2266.]\n\nPEMEX tiene $527,121,932,415 de gasto programable y $151,540,768,821 de costo financiero no programable. El Anexo 35 presenta esos importes aprobados, junto con los de CFE y Ramo 18, sin modificación neta respecto de las filas correspondientes del proyecto. [F2 Anexo 1, apartados B y E, y Anexo 35, filas Energía, TYY y TVV.; F3 PDF, pp. 33–34 y 176–178.]\n\nEl artículo 4 aprueba metas de balance de $95,103,000,000 para PEMEX y $25,049,336,000 para CFE. Los techos de servicios personales son $118,609,169,760 y $94,044,496,887, respectivamente. [F2 Artículo 4.; F3 PDF, p. 5.]\n\nEl Anexo 6.B cifra en $767,219,901,697 los PIDIREGAS anteriores y el 6.C en $780,022,073,828 el agregado con nuevos proyectos. El 6.D registra $119,408,423,958 de monto comprometido directo anterior y el 6.E $106,048,079,289 como máximo de compromiso condicionado. El 6.F prevé para 2027 $12,170,909,157, integrados por $7,691,572,112 de amortizaciones y $4,479,337,045 de costo financiero. Cada cifra tiene alcance propio. [F2 Artículo 25, párrafos segundo a séptimo y Anexo 6.B–F.; F3 PDF, pp. 19 y 36–37.]",
+      "fuentes": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "titulo": "Planeación y transición energética",
+      "texto": "El Anexo 15 consolida $20,289,094,821 para transición energética, incluidos $7,052,665,588 de CFE en K024. [F2 Anexo 15, líneas 2216-2266.]\n\nEl Anexo 15 registra $1,104,039,897 de PEMEX, integrados por $999,282,505 en B010 y $104,757,392 en K025. Identifica $8,778,152,000 del Ramo 9 en K019 y $569,207,495 de Ramo 18, suma de $11,497,891, $525,384,659 y $32,324,945 de tres objetivos. CFE figura con $7,052,665,588 en K024. Son componentes de la clasificación transversal. [F2 Anexo 15, objetivos 1 a 3, filas Ramo 18, Ramo 9, PEMEX y CFE.; F3 PDF, pp. 78–79.]",
+      "fuentes": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "titulo": "Infraestructura productiva de largo plazo",
+      "texto": "Para nuevos PIDIREGAS de inversión directa de CFE se autorizan $12,802,172,131; el Anexo 6 presenta montos agregados de proyectos previos, compromisos y previsiones. [F2 Artículo 25, líneas 370-377; Anexo 6, líneas 823-845.]\n\nCFE debe incluir en el último informe trimestral información sobre ingresos, construcción, montos ejercidos y comprometidos, saldos y fechas de proyectos PIDIREGAS, y publicarla en su sitio. [F2 Artículo 25, obligación de información y publicación, línea 379.]\n\nEl Anexo 6 no permite identificar por sí solo el monto de cada proyecto; el desglose requiere el Tomo VII. [F2 Artículo 25, líneas 372-377; Anexo 6, líneas 823-845.]\n\nEl Anexo 6.B cifra en $767,219,901,697 los PIDIREGAS anteriores y el 6.C en $780,022,073,828 el agregado con nuevos proyectos. El 6.D registra $119,408,423,958 de monto comprometido directo anterior y el 6.E $106,048,079,289 como máximo de compromiso condicionado. El 6.F prevé para 2027 $12,170,909,157, integrados por $7,691,572,112 de amortizaciones y $4,479,337,045 de costo financiero. Cada cifra tiene alcance propio. [F2 Artículo 25, párrafos segundo a séptimo y Anexo 6.B–F.; F3 PDF, pp. 19 y 36–37.]",
+      "fuentes": [
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Alinear programación, ejercicio y seguimiento de recursos con las asignaciones aprobadas.",
+      "tipo": "Obligación",
+      "condicion": "En el ámbito del Ramo 18 y programas a cargo.",
+      "momento": "Desde el 1 de enero de 2027.",
+      "evidencia": "Registros presupuestarios, calendarios, informes y Cuenta Pública.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Comisión Federal de Electricidad",
+      "accion": "Integrar y publicar la información de seguimiento PIDIREGAS exigida por el Decreto.",
+      "tipo": "Obligación",
+      "condicion": "Para proyectos en operación, construcción y concluidos comprendidos en el artículo 25.",
+      "momento": "En el último informe trimestral de 2027.",
+      "evidencia": "Informe trimestral remitido y publicación oficial de CFE.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Analistas y responsables de seguimiento sectorial",
+      "accion": "Consultar Tomo VII e informes antes de atribuir montos, avances o fechas a proyectos individuales.",
+      "tipo": "Verificación",
+      "condicion": "Cuando el análisis descienda a un proyecto específico.",
+      "momento": "Antes de publicar conclusiones por proyecto.",
+      "evidencia": "Tomo VII, ficha presupuestaria, informes y documentos de ejecución.",
+      "fuentes": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Dar seguimiento separado a asignación aprobada y ejercicio efectivo de transición energética.",
+      "tipo": "Recomendación",
+      "condicion": "Para evaluación de la Estrategia Nacional de Transición Energética.",
+      "momento": "Durante 2027, con cortes trimestrales y cierre anual.",
+      "evidencia": "Informes trimestrales, Cuenta Pública e indicadores oficiales.",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Petróleos Mexicanos",
+      "accion": "Dar seguimiento separado al gasto programable, al costo financiero, a la meta de balance, al techo de servicios personales y a los programas transversales.",
+      "tipo": "Recomendación",
+      "condicion": "Para seguimiento de su presupuesto 2027.",
+      "momento": "Durante el ejercicio y al cierre.",
+      "evidencia": "PEF 2027, informes trimestrales y Cuenta Pública.",
+      "fuentes": [
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Presupuesto de Egresos de la Federación 2027, Word íntegro del SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5805723",
+      "localizador": "Encabezado, título oficial y decreto de la Cámara de Diputados promulgado por la Presidenta de la República. La ficha SIDOF asociada identifica la agrupación y la edición matutina del 27 de noviembre de 2026."
+    },
+    {
+      "id": "F2",
+      "titulo": "Texto oficial íntegro del Presupuesto de Egresos de la Federación 2027 y anexos",
+      "url": "https://dof.gob.mx/2026/SHCP/PEF_2027_DOF_271126.html",
+      "localizador": "Encabezado y decreto, líneas 2-11: promulgación presidencial y aprobación de la Cámara de Diputados.; Artículos 2 a 4, anexos 1 apartados B y E, 6.A y 15.; Encabezado y artículo 1, líneas 2-34.; Artículos 3, 4 y 25. Anexos 1, 6 y 35.; Artículos 1, 4, 19 y 25. Anexos 1, 6 y 15.; Artículo 25 y anexos 1, 6, 15 y 35.; Transitorios Primero y Segundo, líneas 626-629.; Artículo 2, líneas 39-41.; Anexo 1, líneas 697-742; Anexo 35, líneas 5554-5614.; Artículo 25, líneas 370-377; Anexo 6, líneas 823-845.; Anexo 15, líneas 2216-2266.; Artículo 25, obligación de información y publicación, línea 379.; Artículo 25, líneas 372-377; Anexo 6, líneas 823-845.; Anexo 1, apartados B y E, y Anexo 35, filas Energía, TYY y TVV.; Artículo 4.; Artículo 25, párrafos segundo a séptimo y Anexo 6.B–F.; Anexo 15, objetivos 1 a 3, filas Ramo 18, Ramo 9, PEMEX y CFE."
+    },
+    {
+      "id": "F3",
+      "titulo": "PEF 2027, versión oficial en PDF de 179 páginas",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1118364/PEF_2027.pdf",
+      "localizador": "PDF, pp. 33–37 y 78–79.; PDF, pp. 5, 19, 33–37 y 176–178.; PDF, pp. 19, 33–37, 78–79 y 176–178.; PDF, pp. 33–34 y 176–178.; PDF, p. 5.; PDF, pp. 19 y 36–37.; PDF, pp. 78–79."
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-02.",
+    "Los montos agregados no acreditan ejecución, contratación ni avance físico.",
+    "El alcance presupuestario de PIDIREGAS se limita a los agregados aprobados del Anexo 6. Quedan fuera los montos, variaciones y flujos por proyecto que el artículo 25 remite al Tomo VII aprobado. Los cuadros 4, 6 y 7 del PPEF 2027 pertenecen al proyecto.",
+    "No se hizo comparación interanual con el PEF 2026.",
+    "La lectura sectorial se limita a disposiciones con incidencia energética material.",
+    "El Anexo 15 es transversal y sus importes se presentan por programas y objetivos. No deben sumarse de nuevo al gasto institucional. La vista disponible no acredita las asignaciones institucionales completas de cada organismo desconcentrado o sectorizado.",
+    "El decreto y sus anexos sustentan las asignaciones agregadas, las previsiones anuales y las obligaciones de reporte. Para CFE, el Anexo 6 distingue las autorizaciones multianuales del flujo presupuestario de 2027. La atribución de montos, variaciones y flujos a cada proyecto requiere los cuadros TVV del Tomo VII aprobado. La contratación, el ejercicio y el avance físico requieren evidencia propia de ejecución."
+  ],
+  "pdf_oficial": null
+}
