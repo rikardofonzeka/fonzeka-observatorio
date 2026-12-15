@@ -13,7 +13,34 @@
     let s=panel('resumen','Resumen ejecutivo');paragraph(s,d.resumen);s=panel('contexto','Contexto y antecedentes');paragraph(s,d.contexto);s=panel('cambio','Qué cambia');paragraph(s,d.cambio);s=panel('alcance','A quién afecta');paragraph(s,d.alcance);paragraph(s,'Vigencia: '+d.vigencia);for(const a of d.actores)paragraph(s,a);
     s=panel('analisis','Análisis especializado');for(const m of d.analisis){add(s,'h3',m.titulo);paragraph(s,m.texto);refs(s,m.fuentes);}
     s=panel('acciones','Acciones por interesado');for(const a of d.acciones){const r=add(s,'article','','dof-action');add(r,'span',a.tipo,'dof-tag');add(r,'h3',a.interesado);paragraph(r,a.accion);for(const [k,v] of [['Condición',a.condicion],['Momento',a.momento],['Evidencia',a.evidencia]])if(v)paragraph(r,k+': '+v);refs(r,a.fuentes);}
-    s=panel('fuentes','Evidencia y alcance');for(const f of d.fuentes){const row=add(s,'p','','dof-source');if(official(f.url)){const a=add(row,'a',f.id+' · '+f.titulo);a.href=f.url;a.target='_blank';a.rel='noopener noreferrer';}if(f.localizador)textNode(row,' · '+f.localizador);if(f.url)textNode(row,' · '+f.url);}for(const l of d.limites)paragraph(s,l);
+    const originPrefix='Limitaciones de la fuente oficial · ';
+    const originLimits=d.limites.filter(value=>value.startsWith(originPrefix)&&value.slice(originPrefix.length).trim());
+    if(originLimits.length){
+      s=panel('limitaciones-origen','Limitaciones de la fuente oficial');
+      s.style.overflowWrap='anywhere';
+      const labels=['Información no determinable: ','Alcance sustentado: ','Restricción de aplicación: '];
+      for(const value of originLimits){
+        const article=add(s,'article','','dof-action');
+        const segments=value.slice(originPrefix.length).split(/ (Información no determinable: |Alcance sustentado: |Restricción de aplicación: )/);
+        const heading=segments[0].trim();
+        const citation=heading.match(/ \((F\d+) · (.+)\)\.$/);
+        add(article,'h3',citation?heading.slice(0,citation.index):heading);
+        for(let i=1;i<segments.length;i+=2){
+          if(labels.includes(segments[i])&&segments[i+1]?.trim()){
+            const p=paragraph(article,'');
+            add(p,'strong',segments[i]);textNode(p,segments[i+1].trim());
+          }
+        }
+        if(citation){
+          const ids=[...new Set([citation[1],...(citation[2].match(/\bF\d+\b/g)||[])])].filter(id=>sources.has(id));
+          refs(article,ids);
+          add(article,'p','Localizadores: '+citation[2],'dof-source');
+        }
+      }
+      const context=add(s,'p','');
+      const a=add(context,'a','Consultar los hallazgos y las condiciones de aplicación');a.href='#analisis';
+    }
+    s=panel('fuentes','Evidencia y alcance');for(const f of d.fuentes){const row=add(s,'p','','dof-source');if(official(f.url)){const a=add(row,'a',f.id+' · '+f.titulo);a.href=f.url;a.target='_blank';a.rel='noopener noreferrer';}if(f.localizador)textNode(row,' · '+f.localizador);if(f.url)textNode(row,' · '+f.url);}for(const l of d.limites)if(!l.startsWith(originPrefix))paragraph(s,l);
   }).catch(e=>{status.textContent=e.message==='Este expediente todavía no está publicado.'?e.message:'No se pudo abrir el expediente. Vuelve a intentarlo desde el catálogo.';status.classList.add('dof-error');detail.replaceChildren();$('buttons').hidden=true;$('navigation').hidden=true;});
   function textNode(p,s){p.append(document.createTextNode(s));}
 })();
