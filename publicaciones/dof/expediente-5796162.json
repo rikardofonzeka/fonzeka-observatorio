@@ -1,0 +1,135 @@
+{
+  "codigo_dof": "5796162",
+  "fecha_dof": "2026-08-13",
+  "institucion": "SENER",
+  "titulo": "SHCP autoriza 141 aprovechamientos de SENER para el ejercicio fiscal 2026",
+  "tema": "Ingresos no tributarios y servicios energéticos",
+  "resumen": "Autorización de cobro de 141 aprovechamientos a SENER.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5796162&fecha=13/08/2026",
+  "tipo": "Oficio de autorización de aprovechamientos",
+  "contexto": "Solicitud SENER.411/0772/2026 por DEPAMIN; se invocan CFF y LIF 2026.",
+  "cambio": "Fijación de cuotas de cobro regular y concentración de ingresos federales.",
+  "alcance": "141 partidas: 101 de uso de bienes, 40 de prestación de servicios, 138 cuotas monetarias y tres porcentuales. El anexo marca descuento S con clave 1 en 28 filas. Veinticuatro celdas de importes siguen ND. La regla de pago al cierre concierne a las claves 129–131.",
+  "vigencia": "condicionada · Artículo 13 LIF 2026: autorización particular con efectos limitados al ejercicio 2026, cuyo límite es 31/12/2026. El régimen provisional de cuotas previas opera mientras no sean autorizadas las nuevas; para porcentajes, hasta respuesta de SHCP. La fecha individual de exigibilidad no se acredita sin constancia de comunicación o aplicación pertinente; no se equipara firma o publicación a inicio de cobro. La clasificación condicionada describe la transición legal, no una condición suspensiva inventada para el oficio.",
+  "actores": [
+    "SHCP · Autoridad que autoriza",
+    "SENER y Dirección General de Programación y Presupuesto · Cobro autorizado",
+    "TESOFE y SAT · Concentración y sistema de pago",
+    "Personas usuarias de bienes y servicios · Según conceptos aplicables del anexo"
+  ],
+  "analisis": [
+    {
+      "titulo": "Autorización y concentración de ingresos",
+      "texto": "SHCP autoriza a la Dirección General de Programación y Presupuesto de SENER el cobro de 141 aprovechamientos por uso de bienes y prestación de servicios. [F1 Párrafos primero y segundo]\n\nLa autorización considera importes propuestos determinados con base en el costo total del bien o servicio; no se acredita independientemente su cálculo. [F1 Párrafo segundo]\n\nLos ingresos por conceptos autorizados deben concentrarse en TESOFE mediante oficinas autorizadas, sistema electrónico aprobado por SAT y claves de referencia asignadas. [F1 Párrafo tercero]\n\nEl oficio corresponde a fijación de cuotas de cobro regular, ciclo 2026, folio 2026-18-411-17 y proceso 697207. [F1 Encabezado del anexo]\n\nEl documento fue firmado electrónicamente el 3 de junio de 2026 y certificado en nueve fojas el 3 de agosto de 2026. [F1 Firma y certificación final]\n\nLa autorización de aprovechamientos de SHCP se limita al ejercicio fiscal 2026. El artículo 13 dispone un régimen provisional de cuotas previas actualizadas y de porcentajes previos mientras se resuelve la autorización. El oficio acredita la resolución de 3 de junio, no la fecha individual de inicio de exigibilidad. [F3 Artículo 13; F1 Párrafo segundo y firma]\n\nLas claves 129–131 disponen pagar a más tardar dentro de los diez días hábiles siguientes al cierre del ejercicio fiscal. Para la base respectiva se atiende al primer hecho que ocurra en el ejercicio: cobro, exigibilidad de la contraprestación o expedición del comprobante fiscal, según las condiciones descritas para cada modalidad. [F1 Imagen 7, claves 129–131, columna Descripción]",
+      "fuentes": [
+        "F1",
+        "F3"
+      ]
+    },
+    {
+      "titulo": "Composición económica, cuotas y condiciones particulares",
+      "texto": "Siete tablas, 141 claves consecutivas de 5 a 145, todas con clave de entero 700182. Hay 24 celdas impresas con almohadillas: mínimo en 27, 28, 29, 50, 86, 87, 88, 99, 100, 101, 102, 103, 104, 105, 106, 107, 109 y 124 y máximo en 88, 102, 104, 105, 107 y 109. El auxiliar corregido las registra como ND. El máximo de la clave 13 (7,400.4300 MXN) y el costo de producción de la 95 (2,444.2500 MXN) se recuperaron mediante lectura visual de su columna original. [F1 Imágenes 1–7, columnas de cuota; imágenes 2–6 con campos ocultos; F2 pp.112–118; p.113 confirma anomalía]\n\nEjemplos de cuotas monetarias con mínimo y máximo coincidentes: análisis de aceites SARA por estudio 96,336.30 MXN; gravedad API por muestra 3,519.10 MXN; agua rutinaria por muestra 25,131.21 MXN; biomarcadores por muestra 75,393.63 MXN; revisión y evaluación de solicitud de aprobación de plan de desarrollo de extracción 726,995.68 MXN. [F1 Imágenes 1 y 6, descripción, tipo de cuota, valores mínimo y máximo]\n\nVariación consignada respecto del ejercicio anterior: 124 partidas de 3.69%, cinco de 3.71%, tres de 3.77%, tres de 3.67%, una de 3.72%, una de 3.70%, una de 3.68% y tres sin variación. El cotejo acredita los porcentajes reportados; no se recalcularon contra 2025. [F1 Imágenes 1–7, columnas Variación y Variación (%)]\n\n138 cuotas monetarias y tres porcentuales. Las claves 129, 130 y 131 muestran 7.5%, 2.5% y 30% sobre los ingresos efectivamente percibidos, según la modalidad descrita para cada transacción de información; en las tres se consigna variación cero. [F1 Imágenes 1–7, Tipo de cuota; imagen 7, claves 129–131]\n\n101 aprovechamientos de uso de bienes y 40 de prestación de servicios. La distribución por concepto genérico es 57 servicios técnicos (118), 36 venta de bases de datos (134), 32 uso de materiales y accesorios (130) y 16 estudios técnicos (31). [F1 Imágenes 1–7, columnas Bien o Servicio y Concepto genérico]\n\nLas claves 44–49, 58–63, 65, 67, 69, 71 y 74–85 tienen S con clave de descuento 1; las otras 113 filas consignan N y no presentan clave. El código identifica la clave asentada. No está acreditada la cuantía individual del descuento. [F1 Imágenes 1–7, columnas Aplica descuentos y Claves de descuento; imágenes 3 y 4 para casos S]\n\nLos 120 mínimos monetarios legibles van de 4.09 MXN (48) a 883,530.41 MXN (113). Los 132 máximos monetarios legibles van de 4.09 MXN (48) a 9,831,471.79 MXN (103). Son extremos observados entre conceptos con diversas unidades de cobro. Excluyen los ND y las tres cuotas porcentuales. [F1 Imágenes 1–7, columnas Tipo de cuota y Mínimo/Máximo; claves 48, 103 y 113]\n\nLas claves 129–131 disponen pagar a más tardar dentro de los diez días hábiles siguientes al cierre del ejercicio fiscal. Para la base respectiva se atiende al primer hecho que ocurra en el ejercicio: cobro, exigibilidad de la contraprestación o expedición del comprobante fiscal, según las condiciones descritas para cada modalidad. [F1 Imagen 7, claves 129–131, columna Descripción]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "SENER y Dirección General de Programación y Presupuesto",
+      "accion": "Concentrar ingresos en TESOFE conforme al mecanismo autorizado",
+      "tipo": "Obligación",
+      "condicion": "Ingresos por conceptos autorizados",
+      "momento": "Al recaudar conforme al régimen aplicable",
+      "evidencia": "Comprobantes de pago y concentración",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "SENER y Dirección General de Programación y Presupuesto",
+      "accion": "Cotejar concepto, cuota, unidad y condiciones. Para los campos ND, obtener respaldo oficial del importe aplicable antes de calcular el cobro.",
+      "tipo": "Recomendación",
+      "condicion": "Aplicación de la autorización",
+      "momento": "Antes de cada cobro",
+      "evidencia": "Celda legible o confirmación documental oficial del importe.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "SENER y Dirección General de Programación y Presupuesto",
+      "accion": "Comprobar la comunicación de la autorización y el hecho relevante para la operación. Distinguir la exigibilidad individual del plazo especial de 129–131.",
+      "tipo": "Verificación",
+      "condicion": "Aplicación de cuotas nuevas y transición desde cuotas previas",
+      "momento": "Antes de establecer fecha individual de cobro",
+      "evidencia": "Constancia de comunicación y evidencia del hecho de la operación.",
+      "fuentes": [
+        "F3",
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas usuarias de bienes y servicios",
+      "accion": "Determinar el primer hecho de integración de la base y pagar la cuota porcentual aplicable dentro del plazo previsto.",
+      "tipo": "Obligación",
+      "condicion": "Operación que encuadre en las modalidades de las claves 129–131.",
+      "momento": "Dentro de los diez días hábiles siguientes al cierre del ejercicio fiscal.",
+      "evidencia": "Documentación de la operación y comprobante de pago.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "SENER y Dirección General de Programación y Presupuesto",
+      "accion": "Cotejar la marca de descuento y acreditar la regla y cuantía aplicables por separado.",
+      "tipo": "Verificación",
+      "condicion": "Operaciones de claves con S y clave 1.",
+      "momento": "Antes de calcular o aplicar descuentos.",
+      "evidencia": "Anexo y respaldo oficial de cuantía y condiciones.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Oficio No. 349-B-174 mediante el cual la Unidad de Política de Ingresos no Tributarios y sobre Hidrocarburos de la Subsecretaría de Ingresos de la Secretaría de Hacienda y Crédito Público, autoriza a la Secretaría de Energía cobrar bajo la naturaleza jurídica de aprovechamientos, 141 aprovechamientos por concepto de Uso de bienes y Prestación de Servicios.",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5796162",
+      "localizador": "Sello, párrafo segundo y firma; Párrafo segundo; Párrafos primero y segundo; Párrafos segundo y tercero; encabezado del anexo; Imágenes 1–7, columnas de clasificación, importes, descuentos y descripción; Cuerpo del oficio e imágenes 1–7; Párrafo segundo, firma y encabezado ciclo 2026; Párrafo tercero; Encabezado del anexo; Firma y certificación final; Imágenes 1–7, columnas de cuota; imágenes 2–6 con campos ocultos; Imágenes 1 y 6, descripción, tipo de cuota, valores mínimo y máximo; Imágenes 1–7, columnas Variación y Variación (%); Imágenes 1–7, Tipo de cuota; imagen 7, claves 129–131; Párrafo segundo y firma; Imágenes 1–7, columnas Bien o Servicio y Concepto genérico; Imágenes 1–7, columnas Aplica descuentos y Claves de descuento; imágenes 3 y 4 para casos S; Imágenes 1–7, columnas Tipo de cuota y Mínimo/Máximo; claves 48, 103 y 113; Imagen 7, claves 129–131, columna Descripción"
+    },
+    {
+      "id": "F2",
+      "titulo": "DOF edición matutina 13 de agosto de 2026, publicación 219/2026, páginas 111–118",
+      "url": "https://sidof.segob.gob.mx/notas/getNewsletter/13-08-2026/Matutina/329065",
+      "localizador": "pp. 111–118; pp.112–118; p.113 confirma anomalía"
+    },
+    {
+      "id": "F3",
+      "titulo": "Decreto por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5772357",
+      "localizador": "Artículo 13; Artículo 13, párrafos sobre resolución particular, efectos anuales, publicación y régimen provisional"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-08-13. El expediente no incorpora información posterior a ese día.",
+    "Corte histórico 13 de agosto de 2026. Identidad, fecha y huellas oficiales F1–F3 conservadas.",
+    "PDF ampliado auxiliar de siete páginas, SHA-256 ff8960f088f801d1a52d4886ccfe35a3934d38ecac6cd35c2183afb582a81762. Excel corregido recibido, SHA-256 a478a366c5e865de6bb7fe1bf88790436aeb67b969025faed040cc714d1672ff. Excel definitivo con matriz y bitácora, SHA-256 48ca5efaa67cabfbbc7e99f4ff49b0f6cb775d7f601541c30f7251f0ede70e74. Los hallazgos remiten al anexo oficial.",
+    "Mínimos ND en 27, 28, 29, 50, 86, 87, 88, 99, 100, 101, 102, 103, 104, 105, 106, 107, 109 y 124; máximos ND en 88, 102, 104, 105, 107 y 109. El costo de producción se conserva en su propia columna. Las coincidencias en celdas visibles no acreditan la cuota enmascarada.",
+    "Rangos restringidos a cuotas monetarias legibles. Las variaciones son las reportadas; no se comparan con valores de 2025 ni se estima recaudación.",
+    "El valor de la clave de descuento 1 y la aplicación individual requieren respaldo adicional. El Excel es auxiliar de cotejo y no sirve como tarifario oficial autónomo.",
+    "El plazo de 129–131 no acredita la fecha de comunicación de la autorización ni la exigibilidad de una operación individual.",
+    "Se acredita la composición de los 141 aprovechamientos autorizados para 2026, la obligación de concentración de ingresos y las variaciones y marcas de descuento consignadas. Los rangos se circunscriben a celdas monetarias legibles. El plazo de diez días hábiles posteriores al cierre aplica a las claves 129–131. La liquidación particular requiere verificar el concepto, la unidad, los importes ND, la cuantía del descuento y las circunstancias que determinen la exigibilidad de cada operación.",
+    "Limitaciones de la fuente oficial · Persisten 24 campos enmascarados. El Excel ya corrige las marcas de descuento, mantiene ND y documenta dos lecturas visuales recuperadas. (F1 · F1, imágenes 2–6 para máscaras, imágenes 3–4 para descuentos; F2, pp. 112–118). Información no determinable: Importes ocultos, cuantía del descuento, extremos absolutos o variaciones recalculadas. Alcance sustentado: Composición, valores legibles, rangos observados, marca y clave de descuentos y variación publicada. Restricción de aplicación: Los campos ocultos limitan la liquidación. La marca de descuento no acredita su cuantía.",
+    "Limitaciones de la fuente oficial · La fecha de comunicación y el momento de exigibilidad individual siguen sin acreditarse. (F3 · F3, artículo 13; F1, firma e imagen 7, claves 129–131). Información no determinable: Fecha de comunicación, exigibilidad particular o aplicación retroactiva. Alcance sustentado: Alcance fiscal anual y plazo de pago de diez días hábiles posteriores al cierre para las claves 129–131. Restricción de aplicación: No se puede establecer una fecha individual ni extender el plazo de pago a otras claves.",
+    "Huella del expediente · 7818a548dcf3cab52b22a1c8b09edfd98f6b7b8ee6b7ec521ee11430d70c5e93"
+  ],
+  "pdf_oficial": {
+    "url": "https://sidof.segob.gob.mx/notas/getNewsletter/13-08-2026/Matutina/329065",
+    "tipo": "edicion",
+    "paginas": ""
+  }
+}
