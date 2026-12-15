@@ -1,0 +1,87 @@
+{
+  "codigo_dof": "5789107",
+  "fecha_dof": "2026-06-01",
+  "institucion": "SENER",
+  "titulo": "El INEEL plantea recuperar sus capacidades científicas y tecnológicas hacia 2030",
+  "tema": "Investigación, innovación y transición energética",
+  "resumen": "Programa de recuperación de capacidades de investigación, desarrollo e innovación, formación y vinculación, con cuatro objetivos y cuatro indicadores anuales.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5789107&fecha=01/06/2026",
+  "tipo": "Programa institucional",
+  "contexto": "El diagnóstico del propio instituto identifica pérdida de personal, reducción de proyectos y limitaciones de infraestructura; atribuye estos problemas a factores históricos y presupuestarios, sin corroboración causal externa en este expediente.",
+  "cambio": "Se fijan metas anuales de proyectos, solicitudes de patentes, participaciones de capacitación y convenios, así como líneas de acción tecnológicas e institucionales.",
+  "alcance": "Compromisos programáticos del INEEL y coordinación con actores sectoriales; no otorga permisos, contratos ni asignaciones presupuestarias adicionales.",
+  "vigencia": "no_aplica · Horizonte programático 2026–2030; no se identifica cláusula específica de entrada en vigor en el programa.",
+  "actores": [
+    "INEEL · Responsable del programa",
+    "SENER y ejecutores de gasto · Coordinación y recursos aprobados",
+    "CFE, PEMEX, CENACE, LitioMx, industria y academia · Colaboración según líneas de acción",
+    "Personal investigador y participantes en capacitación · Programas y acciones de formación"
+  ],
+  "analisis": [
+    {
+      "titulo": "Diagnóstico y estrategia",
+      "texto": "La ejecución y seguimiento se financian con recursos aprobados anualmente; INEEL coordina integración, publicación, ejecución y rendición de cuentas. [F1 2 y 4]\n\nEl diagnóstico institucional informa reducción de proyectos totales de 154 a 66 y plantilla de 938 a 523 entre 2018 y 2024; distingue restricciones financieras, laborales y de infraestructura. [F1 5, antecedentes y diagnóstico FODA]\n\nLa agenda incluye energías renovables, eficiencia y modernización de laboratorios. El apartado 6.1 prevé atender las necesidades tecnológicas de CFE y PEMEX para mejorar su eficiencia y contribuir a la transición energética. [F1 6.1 y 7, estrategias 1.1–1.2]\n\nSe prevén desarrollos tecnológicos para almacenamiento, hidrógeno, movilidad y cadenas nacionales de valor; no constituyen proyectos financiados o autorizados por sí mismos. [F1 6.2 y 7, estrategias 2.1–2.4]\n\nEl objetivo 3 prevé posgrados, diplomados y cursos, formación de mujeres electricistas en sistemas fotovoltaicos y programas con enfoque de paridad, además de transferir conocimiento de investigadores próximos al retiro. [F1 6.3, párrafos de formación, coordinación con SENER y SECIHTI y transferencia generacional, y 7, estrategias 3.1–3.3]\n\nSe promueven alianzas con academia, industria y centros de investigación y transferencia de tecnología. [F1 6.4 y 7, estrategias 4.1–4.2]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Indicadores y seguimiento",
+      "texto": "Proyectos I+D+i activos: base 24 en 2025; metas anuales 34,36,38,40,42 de 2026 a 2030. Incremento 75% = (42-24)/24. No es comparable directamente con todos los proyectos del diagnóstico. [F1 8, indicador 1.1]\n\nSolicitudes de patentes ante IMPI: base 2 en 2025; metas anuales 2,4,4,4,4. Incremento 100% = (4-2)/2. No mide patentes concedidas. [F1 8, indicador 2.1]\n\nCapacitación: base 453; metas 453,453,454,454,455. Variación 0.44% = (455-453)/453. Cuenta participaciones por acción, no personas únicas; exige asistencia mínima de 80% y calificación mínima 8. [F1 8, indicador 3.1]\n\nConvenios formalizados: base 6; metas 6,6,7,7,8; variación 33.33% = (8-6)/6. No mide resultados de los convenios. [F1 8, indicador 4.1]\n\nLa recuperación de capacidades depende de presupuesto y colaboración; los indicadores miden productos y actividad, no por sí solos impactos en soberanía, confiabilidad o emisiones. [F1 2, 5 visión 2030 y 2050, 8]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "INEEL",
+      "accion": "Dar seguimiento a los cuatro indicadores con sus definiciones y metas anuales",
+      "tipo": "Recomendación",
+      "condicion": "Ejecución del programa",
+      "momento": "Anualmente",
+      "evidencia": "Registros y reportes de indicadores",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "INEEL",
+      "accion": "Priorizar recuperación de capacidades y cartera conforme a recursos disponibles",
+      "tipo": "Recomendación",
+      "condicion": "Presupuesto aprobado",
+      "momento": "Cada ejercicio",
+      "evidencia": "Presupuesto, cartera y avances",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE, PEMEX, CENACE, LitioMx, industria y academia",
+      "accion": "Evaluar oportunidades de colaboración y transferencia tecnológica",
+      "tipo": "Recomendación",
+      "condicion": "Interés y acuerdos aplicables",
+      "momento": "Horizonte del programa",
+      "evidencia": "Convenios y proyectos formalizados",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Programa Institucional INEEL 2026-2030",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5789107",
+      "localizador": "Apartado 4 y firma del Director General, 21 de enero de 2026; 6–8; 5, antecedentes y FODA; 7–8; 2,4,6–7; 2,5,8; Título, apartados 4 y 8, firma; 2 y 4; 5, antecedentes y diagnóstico FODA; 6.1 y 7, estrategias 1.1–1.2; 6.2 y 7, estrategias 2.1–2.4; 6.3, párrafos de formación, coordinación con SENER y SECIHTI y transferencia generacional, y 7, estrategias 3.1–3.3; 6.4 y 7, estrategias 4.1–4.2; 8, indicador 1.1; 8, indicador 2.1; 8, indicador 3.1; 8, indicador 4.1; 2, 5 visión 2030 y 2050, 8"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-01. El expediente no incorpora información posterior a ese día.",
+    "Se cotejó el HTML íntegro del SIDOF desde el índice hasta la firma y las referencias, incluidos los apartados de beneficio social, atención tecnológica a CFE y PEMEX y formación de talento del objetivo 3. La identificación se contrastó con la ficha de la edición matutina del 1 de junio de 2026.",
+    "No se cotejaron de forma autónoma los instrumentos antecedentes ni las fuentes de datos del diagnóstico; las cifras se atribuyen al programa. No se incorporan hechos posteriores al corte ni se afirma ejecución de metas.",
+    "No se cuantifica presupuesto ni impacto causal sobre resultados energéticos. Las metas no son acumuladas.",
+    "La ejecución requiere recursos y coordinación; los indicadores permiten seguimiento de actividad, pero no acreditan por sí solos impactos finales."
+  ],
+  "pdf_oficial": null
+}
