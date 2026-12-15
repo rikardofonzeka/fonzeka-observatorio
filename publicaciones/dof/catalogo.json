@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "institucion": "SENER",
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807611&fecha=15/12/2026",
+      "titulo": "SENER fusiona los trámites de permisos previos de importación y exportación de hidrocarburos",
+      "fecha_dof": "2026-12-15",
+      "codigo_dof": "5807611",
+      "tema": "Permisos previos de comercio exterior de hidrocarburos, petrolíferos y petroquímicos",
+      "resumen": "La Subsecretaría de Hidrocarburos de SENER fusionó las modalidades existentes de permisos previos de importación y exportación de hidrocarburos, petrolíferos y petroquímicos en dos trámites, con nuevas homoclaves y un formato guía único. Conserva requisitos generales y establece requisitos diferenciados por operación, cantidad, vigencia y uso."
+    },
+    {
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807549&fecha=14/12/2026",
       "titulo": "CENACE define días inhábiles y horarios de atención para 2027",
       "fecha_dof": "2026-12-14",

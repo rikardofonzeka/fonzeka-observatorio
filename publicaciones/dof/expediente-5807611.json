@@ -1,0 +1,123 @@
+{
+  "codigo_dof": "5807611",
+  "fecha_dof": "2026-12-15",
+  "institucion": "SENER",
+  "titulo": "SENER fusiona los trámites de permisos previos de importación y exportación de hidrocarburos",
+  "tema": "Permisos previos de comercio exterior de hidrocarburos, petrolíferos y petroquímicos",
+  "resumen": "La Subsecretaría de Hidrocarburos de SENER fusionó las modalidades existentes de permisos previos de importación y exportación de hidrocarburos, petrolíferos y petroquímicos en dos trámites, con nuevas homoclaves y un formato guía único. Conserva requisitos generales y establece requisitos diferenciados por operación, cantidad, vigencia y uso.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807611&fecha=15/12/2026",
+  "tipo": "Acuerdo general de simplificación administrativa",
+  "contexto": "La medida se apoya en el régimen de permisos de la Ley del Sector Hidrocarburos, en la política de simplificación de trámites y en la habilitación de la Ventanilla Única de Trámites de Comercio Exterior. No elimina la regulación material de las mercancías ni las facultades de supervisión de SENER.",
+  "cambio": "Las modalidades de importación enumeradas en el numeral CUARTO se concentran en SENER-2026-074-026, y las modalidades de exportación del numeral QUINTO en SENER-2026-074-025. El Anexo Único reúne datos del solicitante, mercancía, volumen, vigencia, relaciones comerciales, logística, costos y manifestaciones aplicables.",
+  "alcance": "Es obligatorio en todo México para quienes soliciten permisos previos comprendidos. Los requisitos varían según operación, cantidad, vigencia, uso y cadena logística. Las solicitudes anteriores a la entrada en vigor continúan bajo las disposiciones vigentes al presentarse.",
+  "vigencia": "confirmada · 2026-12-16 · Día hábil siguiente a la publicación del Acuerdo en el DOF.",
+  "actores": [
+    "Secretaría de Energía y Subsecretaría de Hidrocarburos · Administran permisos, actualizan la información y adecuan instrumentos vinculados.",
+    "Personas físicas y morales solicitantes · Deben utilizar el trámite y acreditar los requisitos aplicables.",
+    "Participantes de la cadena comercial y logística · Sus datos, permisos o relaciones se acreditan cuando el supuesto lo exige.",
+    "Laboratorios acreditados y aprobados · Intervienen cuando corresponde acreditar composición o calidad."
+  ],
+  "analisis": [
+    {
+      "titulo": "Fusión y aplicabilidad",
+      "texto": "Las modalidades de importación se fusionan en SENER-2026-074-026 y las de exportación en SENER-2026-074-025. [F1 Numerales CUARTO y QUINTO; Transitorio SEGUNDO]\n\nLa observancia es obligatoria en todo el territorio nacional para quienes soliciten los permisos comprendidos. [F1 Numeral SEGUNDO]\n\nLas solicitudes presentadas antes de la entrada en vigor deben resolverse conforme a las disposiciones vigentes en su fecha de presentación. [F1 Transitorio TERCERO]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Requisitos y formato único",
+      "texto": "Los requisitos se diferencian por operación, cantidad, vigencia, uso y cadena logística. [F1 Tablas de los numerales CUARTO y QUINTO; Anexo Único, secciones II a IX]\n\nEl Anexo Único establece el formato guía y campos de datos, mercancías, antecedentes, proyecciones, logística, usos y manifestaciones. [F1 Numeral SEXTO; Anexo Único, secciones I a IX]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Vigencia y transición",
+      "texto": "Las solicitudes presentadas antes de la entrada en vigor deben resolverse conforme a las disposiciones vigentes en su fecha de presentación. [F1 Transitorio TERCERO]\n\nEl Acuerdo entra en vigor el día hábil siguiente a su publicación. [F1 Transitorio PRIMERO]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Adecuaciones institucionales",
+      "texto": "SENER debe actualizar información de los trámites y adecuar instrumentos normativos vinculados dentro del plazo previsto. [F1 Transitorios CUARTO y QUINTO]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas físicas y morales solicitantes",
+      "accion": "Identificar el trámite unificado y completar apartados y documentos aplicables.",
+      "tipo": "Obligación",
+      "condicion": "Nueva solicitud comprendida.",
+      "momento": "A partir de la entrada en vigor.",
+      "evidencia": "Solicitud, Anexo Único y documentos.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas físicas y morales solicitantes",
+      "accion": "Conservar evidencia de cantidad, vigencia, relaciones comerciales, permisos logísticos, calidad y proyecciones cuando corresponda.",
+      "tipo": "Recomendación",
+      "condicion": "Según mercancía, operación, cantidad, vigencia y uso.",
+      "momento": "Antes de presentar.",
+      "evidencia": "Contratos, permisos, constancias, reportes y archivos.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía y Subsecretaría de Hidrocarburos",
+      "accion": "Resolver solicitudes previas conforme al régimen vigente al presentarse.",
+      "tipo": "Obligación",
+      "condicion": "Solicitud anterior a la entrada en vigor.",
+      "momento": "Durante su substanciación.",
+      "evidencia": "Expediente y fecha de presentación.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía y Subsecretaría de Hidrocarburos",
+      "accion": "Actualizar información y adecuar instrumentos vinculados.",
+      "tipo": "Obligación",
+      "condicion": "Conforme a los transitorios.",
+      "momento": "Dentro de los plazos de los transitorios CUARTO y QUINTO.",
+      "evidencia": "Actualizaciones y publicaciones.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas físicas y morales solicitantes",
+      "accion": "Verificar el régimen temporal antes de reutilizar homoclaves o formatos anteriores.",
+      "tipo": "Verificación",
+      "condicion": "Nueva solicitud o expediente previo.",
+      "momento": "Antes de presentar o continuar.",
+      "evidencia": "Fecha, acuse y versión del formato.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo de simplificación de permisos previos de importación y exportación de hidrocarburos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807611",
+      "localizador": "Encabezado, fundamentación y firma del Subsecretario de Hidrocarburos; Numerales PRIMERO a SEXTO; Anexo Único; Considerandos sobre los artículos 76 y 115 de la Ley del Sector Hidrocarburos, la Ley Nacional para Eliminar Trámites Burocráticos y la VUTCE; Numerales CUARTO, QUINTO y SEXTO; Transitorio SEGUNDO; Anexo Único, secciones I a IX; Numeral SEGUNDO; tablas de los numerales CUARTO y QUINTO; Transitorio TERCERO; Numerales CUARTO a SEXTO; Transitorios SEGUNDO y TERCERO; Anexo Único; Transitorio PRIMERO; Considerando segundo; numeral TERCERO, fracción I; Numerales CUARTO y QUINTO; Transitorio SEGUNDO; Numeral SEGUNDO; Tablas de los numerales CUARTO y QUINTO; Anexo Único, secciones II a IX; Numeral SEXTO; Anexo Único, secciones I a IX; Transitorio TERCERO; Transitorios CUARTO y QUINTO"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-15.",
+    "No permite determinar requisitos de una solicitud concreta sin conocer mercancía, cantidad, vigencia, uso y logística.",
+    "No se calcularon vencimientos particulares ni se evaluó la suficiencia de documentos de solicitantes.",
+    "La fusión no sustituye permisos sectoriales, aduaneros, de calidad o logísticos aplicables.",
+    "La simplificación reduce el número de trámites, pero cada solicitante debe identificar importación o exportación, cantidad, vigencia, mercancía, uso y participantes logísticos para determinar los requisitos aplicables. Los expedientes anteriores conservan su régimen de presentación."
+  ],
+  "pdf_oficial": null
+}
