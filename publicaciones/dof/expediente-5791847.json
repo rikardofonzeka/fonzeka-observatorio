@@ -1,0 +1,111 @@
+{
+  "codigo_dof": "5791847",
+  "fecha_dof": "2026-06-26",
+  "institucion": "SENER",
+  "titulo": "SENER adelanta a abril de 2027 la habilitación de activos físicos de centros de carga que migran a suministro calificado",
+  "tema": "Migración voluntaria de centros de carga y habilitación en MEM",
+  "resumen": "Corrige exclusivamente las fechas de la séptima etapa del calendario del artículo 18, fracción II, inciso g).",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5791847&fecha=26/06/2026",
+  "tipo": "Nota aclaratoria",
+  "contexto": "Los lineamientos originales regulan un procedimiento temporal y voluntario. El artículo 18 corresponde a migración individual de centros de carga a suministro calificado o básico, con exclusión de la séptima etapa para suministro básico.",
+  "cambio": "El registro habilitado y notificación pasan del 5–23 de septiembre de 2027 al 5–23 de abril de 2027, sin cambio de actividad.",
+  "alcance": "Corrección limitada al calendario del artículo 18; no modifica el calendario del artículo 17, ni obliga a migrar, ni aplica la etapa séptima a suministro básico.",
+  "vigencia": "no_aplica · Nota aclaratoria sin cláusula autónoma de entrada en vigor; corrige calendario del acuerdo vigente desde 18/06/2026. Fecha de publicación de aclaración 26/06/2026; la ventana corregida es 05–23/04/2027, no fecha de vigencia autónoma.",
+  "actores": [
+    "SENER · Emite aclaración",
+    "Participante del Mercado en modalidad Suministradora · Representa centros de carga en migración a suministro calificado",
+    "CENACE · Registro de activos físicos conforme al artículo 40",
+    "Transportista o Distribuidora · Destinataria de notificación",
+    "Usuarias Finales y titulares de Centros de Carga · Modalidad aplicable"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance jurídico de la aclaración",
+      "texto": "La aclaración sustituye únicamente las fechas del artículo 18 II g): septiembre por abril de 2027, del día 5 al 23. [F1 Dice / Debe decir; F2 Art.18 II g]\n\nAmbos extremos de la ventana se adelantan 153 días naturales (cinco meses); se conserva la duración calendario nominal. [F1 Fechas de ambas filas; diferencia de calendario]\n\nLa etapa séptima no aplica a centros que migran a suministro básico, cuyo procedimiento termina en sexta etapa. [F2 Art.18 I último párrafo]\n\nLos plazos de calendarios de los artículos 17 y 18 son improrrogables. [F2 Art.5 V]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Registro y transición comercial",
+      "texto": "La actividad de registro habilitado y notificación a transportista o distribuidora no cambia. [F1 Ambas filas]\n\nLa sexta etapa prevé formalización de conexión y exclusión contractual del 8 de marzo al 2 de abril de 2027; la ventana corregida comienza el 5 de abril. [F2 Art.18 II f; F1 Debe decir]\n\nCENACE debe registrar activos asociados al participante acreditado; para centros del art.18 el registro habilitado da inicio a suministro calificado conforme al art.52. [F2 Art.40]\n\nLa solicitud de sustitución de participante en procedimientos del artículo 18 debe presentarse antes de iniciar la séptima etapa. [F2 Art.21]\n\nLa etapa octava conserva la ventana de cumplimiento de sistemas de medición del 15/02/2027 al 15/08/2028. [F2 Art.18 II h; F1 Alcance puntual]\n\nLa corrección puede reducir el intervalo entre formalización contractual y habilitación, sin demostrar ahorro económico ni operación efectiva. [F1 Debe decir; F2 Art.18 II f–g y 40]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Participante del Mercado en modalidad Suministradora",
+      "accion": "Coordinar registro habilitado y notificación conforme a calendario corregido",
+      "tipo": "Recomendación",
+      "condicion": "Representación de centros que migran a suministro calificado",
+      "momento": "05–23/04/2027",
+      "evidencia": "Registro y notificación conforme a procedimiento",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "CENACE",
+      "accion": "Realizar registro de activos conforme al calendario y participante acreditado",
+      "tipo": "Obligación",
+      "condicion": "Procedimiento artículo 18 aplicable",
+      "momento": "Ventana corregida 05–23/04/2027",
+      "evidencia": "Registro habilitado",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Usuarias Finales y titulares de Centros de Carga",
+      "accion": "Presentar solicitud de sustitución de participante antes de iniciar etapa séptima, si se decide sustituir",
+      "tipo": "Obligación",
+      "condicion": "Sustitución en procedimiento artículo 18",
+      "momento": "Antes del 05/04/2027; observar días hábiles aplicables",
+      "evidencia": "Acuse de solicitud",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Usuarias Finales y titulares de Centros de Carga",
+      "accion": "Actualizar programación contractual y comercial según modalidad, sin anticipar operación efectiva",
+      "tipo": "Recomendación",
+      "condicion": "Migración voluntaria a suministro calificado",
+      "momento": "Previo a etapa séptima",
+      "evidencia": "Cronograma actualizado",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Nota Aclaratoria al Acuerdo por el que se emiten los Lineamientos para la migración voluntaria y expedita de autoabastecimiento y cogeneración de energía eléctrica a las figuras previstas en la Ley del Sector Eléctrico, publicada el 18 de junio de 2026.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5791847",
+      "localizador": "Encabezado y firma; Dice / Debe decir; Localización de la aclaración; Debe decir; Texto completo y firma; Párrafo de localización; Fechas de ambas filas; diferencia de calendario; Ambas filas; Alcance puntual"
+    },
+    {
+      "id": "F2",
+      "titulo": "Acuerdo por el que se emiten los Lineamientos para la migración voluntaria y expedita de autoabastecimiento y cogeneración de energía eléctrica a las figuras previstas en la Ley del Sector Eléctrico",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5790937",
+      "localizador": "Artículos 1, 2, 15 III–IV y 18 I; Art.18 II g; Art.18 I y II; Art.18 II f–h, 21, 40; Transitorio primero; Art.18 I último párrafo; Art.18 II f; Art.40; Art.21; Art.5 V; Art.18 II h; Art.18 II f–g y 40"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-26. El expediente no incorpora información posterior a ese día.",
+    "F1 HTML líneas 0–30 leído completo, encabezado, fundamento, localización, ambas filas y firma; no contiene anexos ni transitorios autónomos. F2 cotejo dirigido de artículos 1–5, 13–15, 18, 21, 40 y transitorio primero; no se afirma auditoría integral de los 61 artículos.",
+    "Cálculo calendario: 05/09/2027 menos 05/04/2027 = 153 días naturales, igual para el día 23; cinco meses calendario. No se calculan días hábiles efectivos ni fecha de operación individual.",
+    "No se incorporan hechos posteriores al corte ni se atribuye motivo de la errata no expresado por SENER. No se cuantifican ahorros ni efectos financieros efectivos.",
+    "La habilitación se adelanta 153 días naturales en ambos extremos de la ventana y queda calendarizada inmediatamente después de la sexta etapa. Se requiere revisar programación de sustitución de participante, contratos, medición y transición comercial según las reglas aplicables; no equivale a acreditar migraciones efectivas."
+  ],
+  "pdf_oficial": null
+}
