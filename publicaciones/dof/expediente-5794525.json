@@ -1,0 +1,114 @@
+{
+  "codigo_dof": "5794525",
+  "fecha_dof": "2026-07-23",
+  "institucion": "SENER",
+  "titulo": "NOM-022-ENER/SE-2025 regula eficiencia y seguridad en refrigeración comercial",
+  "tema": "Eficiencia energética y seguridad de refrigeración comercial",
+  "resumen": "Establece límites de consumo, seguridad, pruebas y etiquetado para refrigeración comercial autocontenida.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5794525&fecha=23/07/2026",
+  "tipo": "Norma Oficial Mexicana",
+  "contexto": "Los considerandos identifican consulta pública del proyecto el 5/02/2025 y el procedimiento de normalización. Los transitorios regulan certificados de la NOM de 2014.",
+  "cambio": "Regula equipos incluidos los de uso médico y establece requisitos de eficiencia y seguridad con evaluación de conformidad.",
+  "alcance": "Equipos nuevos, usados y reconstruidos de fabricación, importación, comercialización o suministro promocional nacional, sujetos a capacidades mínimas y exclusiones.",
+  "vigencia": "prevista · 2027-01-19 · 180 días naturales desde el día siguiente a publicación del 23/07/2026.",
+  "actores": [
+    "SENER/CONUEE y Secretaría de Economía · Autoridades normalizadoras",
+    "Fabricantes, importadores y comercializadores · Productos comprendidos",
+    "Laboratorios de prueba y organismos de certificación · Acreditación y aprobación",
+    "Usuarios finales · Información y seguridad del producto"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance y transición",
+      "texto": "El ámbito incluye equipos de refrigeración comercial autocontenidos y de uso médico, nuevos, usados y reconstruidos. [F1 1]\n\nCapacidades mínimas: enfriador vertical 25 L; horizontal y congeladores 50 L; vitrinas cerradas y conservadores de hielo 100 L. [F1 Tabla 1]\n\nLa entrada en vigor se prevé el 19/01/2027, 180 días naturales después de publicación. [F1 Transitorio primero]\n\nLos certificados de la NOM 2014 emitidos antes de entrada en vigor conservan vigencia hasta vencimiento, sin posibilidad de renovación bajo esa norma. [F1 Transitorio segundo]\n\nLos equipos fabricados o importados antes de entrada en vigor pueden comercializarse hasta agotar inventario; equipos certificados en tránsito pueden importarse hasta vencimiento del certificado. El tránsito debe acreditarse mediante conocimiento de embarque. [F1 Transitorio tercero]\n\nLaboratorios y certificadores pueden iniciar acreditación y aprobación desde publicación, sin emitir informes o certificados de la nueva NOM antes de entrada en vigor. [F1 Transitorio quinto]\n\nAl entrar en vigor cancela y sustituye la NOM-022-ENER/SCFI-2014; el interesado puede obtener nuevo certificado desde esa fecha sin esperar vencimiento del anterior. [F1 Transitorios cuarto y sexto, p.36]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Eficiencia, seguridad y pruebas",
+      "texto": "El consumo específico se expresa en Wh/L en 24 horas; los límites dependen de clasificación y capacidad. [F1 3.18 y 5.1, tabla 2]\n\nLa NOM prohíbe aparatos clase 0 y 0I; establece ecuaciones por 13 tipos en tabla 2 y límites constantes por encima de sus intervalos. [F1 5.1, tabla 2, p.6]\n\nLa prueba energética exige 32 ±1.5 °C, humedad 65 ±5%, 24 h de medición tras estabilización mínima de 2 h y lecturas al menos cada 5 min; el volumen útil se determina según apéndice C. [F1 6.1.1.5, 6.1.3–6.1.4, pp.11–12; apéndices B–E]\n\nEl abatimiento de temperatura aplicable a enfriadores con aire forzado e híbridos tiene límites de 19 h para vertical de cristal y horizontal, 17 h para vertical de puerta sólida. [F1 5.2, tabla 3; 6.2; pp.6,13]\n\nPara refrigerantes inflamables A3 se limita la carga a 150 g por circuito separado; A2L no tiene ese límite en 5.3.3. Se requiere símbolo de advertencia de al menos 15 mm y otras medidas de seguridad. [F1 5.3.3–5.3.8, p.7; apéndice G, p.36]\n\nLa tolerancia de hasta 5% respecto al consumo etiquetado no permite superar el máximo normativo; si falla una primera muestra, se permite segunda idéntica en características aplicables. [F1 8.4 y 11.5.5.2, pp.16,22]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Etiquetado y conformidad",
+      "texto": "Los equipos comprendidos deben portar etiqueta visible de eficiencia y seguridad hasta adquisición por usuario final. [F1 9.1–9.1.3]\n\nEl marcado permanente debe identificar tipo y cantidad de refrigerante y agente espumante. [F1 9.2.1]\n\nLa evaluación de conformidad se realiza mediante organismos acreditados y aprobados; existen modalidades por pruebas periódicas y gestión de calidad. [F1 11.4.2 y 11.5.4]\n\nLa vigencia de certificados es de uno o tres años según modalidad. [F1 11.5.6]\n\nLa etiqueta declara tipo de refrigerante, consumo normativo y del aparato, ahorro adicional y cumplimiento de seguridad; QR opcional. El término ecológico se define por PCG menor a 150; no equivale a prohibición general de otros refrigerantes. [F1 3.40, 9.1.3, figuras 3–4; pp.5,17–18; apéndice H]\n\nEl informe de pruebas tiene vigencia de 90 días para certificación; seguimiento modalidad 1 al menos anual desde sexto mes y modalidad 2 al menos una vez en no más de 15 meses desde inicio. [F1 11.3.8, 11.5.7.1, pp.20,22]\n\nLa vigilancia corresponde a SENER por CONUEE, Economía y PROFECO según atribuciones; los gastos de certificación y pruebas corren por cuenta del interesado. [F1 10, 11.9.2, pp.20,23]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Preparar certificación y etiquetado de equipos comprendidos",
+      "tipo": "Recomendación",
+      "condicion": "Producto en campo de aplicación",
+      "momento": "Antes de entrada en vigor y conforme a transición",
+      "evidencia": "Expediente y certificado aplicable",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Cumplir etiquetado y marcado exigibles",
+      "tipo": "Obligación",
+      "condicion": "Producto comprendido por nueva NOM",
+      "momento": "Desde entrada en vigor conforme a transición",
+      "evidencia": "Etiqueta y marcado",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Laboratorios de prueba y organismos de certificación",
+      "accion": "No emitir informes ni certificados bajo la nueva NOM antes de entrada en vigor",
+      "tipo": "Obligación",
+      "condicion": "Acreditación y aprobación para nueva NOM",
+      "momento": "Periodo transitorio",
+      "evidencia": "Fecha de emisión",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Adecuar diseño, refrigerantes, protecciones y desempeño térmico a las especificaciones aplicables",
+      "tipo": "Obligación",
+      "condicion": "Modelo comprendido en nueva NOM",
+      "momento": "Desde entrada en vigor conforme al régimen transitorio",
+      "evidencia": "Informes de pruebas y documentación técnica",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Laboratorios de prueba y organismos de certificación",
+      "accion": "Ejecutar pruebas y seguimiento conforme a los métodos, plazos y modalidades aplicables",
+      "tipo": "Obligación",
+      "condicion": "Organismo acreditado y aprobado",
+      "momento": "Desde entrada en vigor",
+      "evidencia": "Informe de pruebas, muestreo y seguimiento",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Norma Oficial Mexicana NOM-022-ENER/SE-2025, Eficiencia energética y requisitos de seguridad al usuario para aparatos de refrigeración comercial autocontenidos. Límites, métodos de prueba y etiquetado.",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5794525",
+      "localizador": "Encabezado y considerandos; Numeral 1; Considerandos y transitorios; Numerales 1, 5 y 11; Numeral 1 y tabla 1; 5–9, 11 y transitorios primero a sexto; Transitorio primero; 1; Tabla 1; 3.18 y 5.1, tabla 2; 9.1–9.1.3; 9.2.1; 11.4.2 y 11.5.4; 11.5.6; Transitorio segundo; Transitorio tercero; Transitorio quinto; 5.1, tabla 2, p.6; 6.1.1.5, 6.1.3–6.1.4, pp.11–12; apéndices B–E; 5.2, tabla 3; 6.2; pp.6,13; 5.3.3–5.3.8, p.7; apéndice G, p.36; 3.40, 9.1.3, figuras 3–4; pp.5,17–18; apéndice H; 8.4 y 11.5.5.2, pp.16,22; 11.3.8, 11.5.7.1, pp.20,22; Transitorios cuarto y sexto, p.36; 10, 11.9.2, pp.20,23"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-07-23. El expediente no incorpora información posterior a ese día.",
+    "DOC aportado por propietario, 15,548,384 bytes, huella local reportada en revisión anterior. Representación de 36 páginas: numerales 1–10 pp.1–20; PEC pp.20–24; concordancia p.24; apéndices A–G pp.24–36, H y seis transitorios p.36. Revisadas figuras A.1–A.8, C.1–C.11, D.1, E.1–E.18, F.1 y símbolo G, tabla 2 y figuras de etiquetado y pruebas. El cotejo de servidor debe confirmar bytes. No se afirma comparación cuantitativa con NOM 2014 ni cumplimiento de equipos individuales; no se auditan íntegramente las normas referenciadas.",
+    "Fabricantes e importadores deben preparar certificación y transición de inventarios. No se determina cumplimiento individual ni ahorro agregado sin pruebas y datos de equipos. La sustitución de NOM 2014 está prevista al entrar en vigor la nueva norma; los certificados e inventarios se rigen por las salvedades expresas."
+  ],
+  "pdf_oficial": null
+}
