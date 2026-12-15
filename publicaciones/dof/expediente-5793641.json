@@ -1,0 +1,94 @@
+{
+  "codigo_dof": "5793641",
+  "fecha_dof": "2026-07-15",
+  "institucion": "SENER",
+  "titulo": "NOM-042-NUCL-2026 establece el marco de seguridad física nuclear en el transporte terrestre y acuático",
+  "tema": "Seguridad física nuclear en transporte",
+  "resumen": "Establece criterios de categorización y requisitos de seguridad física nuclear para transporte.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5793641&fecha=15/07/2026",
+  "tipo": "Norma Oficial Mexicana",
+  "contexto": "Según los considerandos, el proyecto se publicó el 31 de julio de 2024; el comité resolvió sobre comentarios y ajustes el 18 de septiembre de 2025 y la aprobación definitiva fue notificada a la autoridad normalizadora el 8 de junio de 2026.",
+  "cambio": "Establece un marco normativo de protección graduada, evaluación de conformidad y vigilancia.",
+  "alcance": "Transporte terrestre y acuático de materiales comprendidos por la norma y elementos de transporte asociados. Análisis regulatorio e institucional, sin reproducir especificaciones sensibles ni constituir guía técnica de expedición.",
+  "vigencia": "prevista · 2027-01-11 · 180 días naturales siguientes a la publicación de 15/07/2026. El segundo transitorio dispone la aplicación temporal de un requisito específico mientras se expide la NOM sobre el contenido del plan de seguridad física nuclear para el transporte.",
+  "actores": [
+    "SENER por conducto de CNSNS · Autoridad normalizadora y verificadora",
+    "Sujetos regulados del transporte de materiales comprendidos · Según campo de aplicación",
+    "Expedidores, transportistas y destinatarios · En el ámbito de sus responsabilidades conforme a la NOM"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance jurídico y vigencia",
+      "texto": "La norma tiene por objeto regular la categorización y la seguridad física nuclear en el transporte. [F1 1.1]\n\nSu ámbito comprende transporte terrestre y acuático. [F1 1.2]\n\nProtege objetivos de interés público relacionados con salud, seguridad nacional y ambiente. [F1 1.3]\n\nLa entrada en vigor está prevista 180 días naturales después de publicación, el 11 de enero de 2027. [F1 Transitorio primero]\n\nEl segundo transitorio establece una disposición temporal vinculada a la futura NOM que especifique el contenido del plan de seguridad física nuclear para el transporte. [F1 Transitorio segundo]\n\nEl documento declara ausencia de equivalencia con una norma internacional al momento de elaboración. [F1 9]\n\nLos considerandos documentan publicación del proyecto el 31/07/2024, resolución del comité sobre comentarios y ajustes el 18/09/2025 y notificación de aprobación definitiva el 08/06/2026. [F1 Considerandos]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Conformidad y vigilancia",
+      "texto": "La conformidad requiere acreditar el cumplimiento mediante evidencia documental o física conforme al procedimiento normativo. [F1 7.1–7.3]\n\nLa SENER por conducto de CNSNS verifica el cumplimiento; las sanciones se rigen por legislación aplicable. [F1 8]\n\nLa CNSNS ejerce facultades de supervisión y evaluación de la conformidad conforme a las atribuciones previstas. [F1 Numerales 7–8]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Marco técnico y responsabilidades institucionales",
+      "texto": "La norma adopta un enfoque graduado de protección y distingue requisitos según la categorización normativa de los materiales. [F1 Introducción y estructura de numerales 3–6]\n\nLa norma delimita responsabilidades de los participantes y exige que los contratos definan funciones y responsabilidades cuando estas se compartan. [F1 Numeral 5, responsabilidades y coordinación contractual]\n\nLa norma incorpora obligaciones de gestión de seguridad, documentación y protección de información sensible, sujetas a su ámbito de aplicación. [F1 Numerales 5–6, marco general]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Sujetos regulados del transporte de materiales comprendidos",
+      "accion": "Acreditar cumplimiento conforme al procedimiento de evaluación de la conformidad",
+      "tipo": "Obligación",
+      "condicion": "Actividad comprendida por la NOM",
+      "momento": "Desde entrada en vigor conforme al régimen aplicable",
+      "evidencia": "Evidencia documental o física conforme al apartado 7",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Sujetos regulados del transporte de materiales comprendidos",
+      "accion": "Preparar revisión de cumplimiento con personal especializado y consultar disposiciones aplicables",
+      "tipo": "Recomendación",
+      "condicion": "Actividad comprendida",
+      "momento": "Antes de la entrada en vigor",
+      "evidencia": "Evaluación institucional de cumplimiento",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Expedidores, transportistas y destinatarios",
+      "accion": "Delimitar contractualmente las funciones y responsabilidades de seguridad física nuclear cuando sean compartidas.",
+      "tipo": "Obligación",
+      "condicion": "Expediciones con funciones compartidas",
+      "momento": "Conforme al régimen aplicable",
+      "evidencia": "Contratos con delimitación de responsabilidades",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Norma Oficial Mexicana NOM-042-NUCL-2026, Categorización de sustancias fisionables y otros materiales radiactivos y requisitos de seguridad física nuclear para su transporte.",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5793641",
+      "localizador": "Encabezado, fundamentación y firma; 1.1; Considerandos, p.1; Introducción, 1, 7 y 8; 1.2; 7, 8 y transitorio primero; Transitorios primero y segundo; 1.3; 7.1–7.3; 8; Transitorio primero; Transitorio segundo; 9; Considerandos; Introducción y estructura de numerales 3–6; Numeral 5, responsabilidades y coordinación contractual; Numerales 5–6, marco general; Numerales 7–8"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-07-15. El expediente no incorpora información posterior a ese día.",
+    "Consulta directa de HTML oficial: encabezado, considerandos, índice, introducción, apartados 1, 2, 7 a 10 y transitorios; no se acredita revisión integral de los apartados técnicos 3 a 6 ni de todas sus tablas. No se reproducen parámetros, umbrales o detalles operativos sensibles. El análisis es institucional y regulatorio, no certificación de cumplimiento técnico.",
+    "Fecha prevista calculada adicionando 180 días naturales a 15/07/2026, sin incorporar hechos posteriores al corte.",
+    "Antecedente de consulta pública atribuido a los considerandos; no se realizó comparación independiente con el proyecto.",
+    "Revisión posterior con DOC aportado por propietario: 227696 bytes, formato Word OLE, SHA-256 local 3d577ac18d8b3978ad5cbf420069ec97030ebba83ca00042ad056edde3f22496. Se revisó la representación de seis páginas, encabezado, considerandos, prefacio, índice, numerales 0–10, tabla 1, expresiones insertadas como imágenes, transitorios y firma. Se sustituye el HTML parcial por el DOC íntegro del mismo código, sujeto a cotejo de bytes del servidor. No se identificó omisión documental material para las conclusiones regulatorias. Por seguridad no se reproducen ni sistematizan umbrales, fórmulas, medidas diferenciadas por categoría ni especificaciones operativas. Esta delimitación editorial no constituye una deficiencia de origen ni certificación técnica de cumplimiento.",
+    "Los sujetos regulados deberán preparar el cumplimiento y acreditar conformidad ante la autoridad competente; el análisis no sustituye la evaluación técnica especializada ni constituye guía operativa."
+  ],
+  "pdf_oficial": null
+}
