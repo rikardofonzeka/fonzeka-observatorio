@@ -1,0 +1,103 @@
+{
+  "codigo_dof": "5791368",
+  "fecha_dof": "2026-06-23",
+  "institucion": "SENER",
+  "titulo": "Consulta pública de requisitos de rendimiento y seguridad para calentadores solares de baja presión",
+  "tema": "Calentamiento solar de agua y eficiencia energética",
+  "resumen": "Abre consulta de proyecto de requisitos técnicos de calentadores solares de baja presión.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5791368&fecha=23/06/2026",
+  "tipo": "Aviso de consulta pública",
+  "contexto": "Proyecto aprobado por CCNNPURRE el 28/11/2025 y CCONNSE el 01/04/2026; aviso firmado el 29/05/2026.",
+  "cambio": "Se abre participación pública por 60 días naturales; no se expide una NOM definitiva.",
+  "alcance": "Según síntesis, termosifones autocontenidos domésticos o comerciales, presión inferior a 3 kgf/cm² y tanque térmico hasta 0.5 m³, con o sin respaldo de gas o electricidad.",
+  "vigencia": "no_aplica · Aviso de consulta, no entrada en vigor de NOM definitiva. Plazo de 60 días naturales siguientes a publicación, término calculado 22/08/2026.",
+  "actores": [
+    "CONUEE y Secretaría de Economía · Comités normalizadores",
+    "Fabricantes, importadores y comercializadores · Productos descritos en proyecto",
+    "Interesados y organismos técnicos · Participación voluntaria en consulta"
+  ],
+  "analisis": [
+    {
+      "titulo": "Consulta y alcance regulatorio",
+      "texto": "Aviso abre consulta de un proyecto, no expide NOM definitiva. [F1 Considerandos]\n\nAprobaciones del proyecto por comités el 28/11/2025 y 01/04/2026. [F1 Primer considerando]\n\nComentarios en español ante CCNNPURRE durante 60 días naturales siguientes a publicación; término calculado 22/08/2026. [F1 Segundo considerando]\n\nSíntesis comprende equipos solares de baja presión con o sin respaldo de gas LP, natural o electricidad, termosifón autocontenido doméstico o comercial. [F1 Síntesis]\n\nCampo descrito: presión de trabajo inferior a 3 kgf/cm² y tanque térmico hasta 0.5 m³. [F1 Síntesis]\n\nEl aviso indica acceso al proyecto por PLATIICA, CONUEE y DOF. [F1 Enlaces al cierre]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Especificaciones técnicas y conformidad",
+      "texto": "El aviso sintetiza rendimiento térmico, ahorro de gas, seguridad, ensayos, etiquetado y conformidad; el proyecto completo desarrolla sus parámetros. [F1 Síntesis]\n\nProyecto firmado el 14/04/2026; ámbito de termosifones de baja presión con tanque hasta 500 L; clasifica tecnologías de colector y respaldo, domésticos hasta 35 kW y comerciales mayores de 35 hasta 108 kW. [F2 1, 5, pp.3,7–8; firmas p.48]\n\nTabla 1 propone calor útil mínimo en clima templado de 4.2/2.9 MJ para capacidad hasta 50 L y 41.7/29 MJ para 500 L, en 8/24 h respectivamente; para capacidades no tabuladas Q_u8=0.0833 V y Q_u24=0.058 V con V en litros. [F2 6.1.1, tabla 1, p.8]\n\nTabla 2 propone para termosifones con respaldo y tanque ≥150 L ahorros de 16.5–18.5 kg/mes de gas LP y 22.6–25.3 m³/mes de gas natural según cinco intervalos de irradiación desde 17 MJ/m². Para menores de 150 L y autocontenidos se determina y declara ahorro mediante ensayo. [F2 6.1.2, tabla 2, p.9]\n\nSeguridad propuesta: exposición, alta irradiancia, choques térmicos, lluvia, presión positiva 500 ±15 Pa, presión hidrostática 1.5 veces presión de trabajo con mínimo 60 kPa, sobrecalentamiento, heladas −10 ±2 °C, impacto, capacidad y corrosión. [F2 6.2, tablas 3–4, pp.9–11; 8.2 pp.14–21]\n\nEnsayo de ahorro compara consumo del sistema solar con respaldo frente a calentador de referencia durante cuatro días consecutivos, bajo condiciones comunes y extracciones programadas; diferencia mensual estimada multiplicando promedios diarios por 30. [F2 8.1.2–8.1.3.4 pp.12–14; figuras D.1–D.2 p.39]\n\nEtiqueta propuesta identifica presión, capacidad, colector, respaldo cuando aplique, calor útil de 8 h, rendimiento adicional y resistencia al granizo; dimensiones 14 ±1 por 10 ±1 cm. [F2 10, tabla 6 y figura 1, pp.22–24]\n\nPEC propone certificados de uno o tres años según pruebas periódicas o sistema de gestión de calidad; seguimiento, renovación, suspensión y cancelación. [F2 12.3–12.6 pp.25–31]\n\nApéndices A–C normativos: informe de pruebas, manual y garantía, simulador solar; D–G informativos: figuras de ensayo, competencia de instaladores, área de apertura y componentes de instalación. No hay transitorios. [F2 pp.35–48]\n\nEl numeral 12.7 contiene una referencia a pruebas parciales de lavadoras de ropa de uso comercial automáticas, ajena al alcance de calentadores solares; no se presume su aplicación ni se corrige el texto oficial. [F2 12.7 p.31]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Revisar diseños y evidencia de pruebas frente al proyecto íntegro antes de formular comentarios",
+      "tipo": "Recomendación",
+      "condicion": "Participación voluntaria",
+      "momento": "Durante consulta al corte histórico",
+      "evidencia": "Proyecto y comentarios técnicos",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Interesados y organismos técnicos",
+      "accion": "Presentar comentarios en español si decide participar",
+      "tipo": "Recomendación",
+      "condicion": "Interés en proyecto",
+      "momento": "60 días naturales siguientes a publicación",
+      "evidencia": "Acuse de comentarios",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Fabricantes, importadores y comercializadores",
+      "accion": "Evaluar rendimiento, ahorro, seguridad y etiqueta de modelos frente a parámetros propuestos; aportar evidencia de costos y factibilidad",
+      "tipo": "Recomendación",
+      "condicion": "Participación en consulta; no obligación definitiva",
+      "momento": "Durante consulta al corte",
+      "evidencia": "Resultados de ensayo y comentarios",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Interesados y organismos técnicos",
+      "accion": "Revisar capacidad de ensayo y certificación propuesta y solicitar aclaración de referencia a lavadoras",
+      "tipo": "Recomendación",
+      "condicion": "Participación voluntaria",
+      "momento": "Durante consulta",
+      "evidencia": "Comentarios al PEC",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-039-ENER/SE-2025, Rendimiento térmico, ahorro de gas y seguridad de los calentadores de agua solares de baja presión y de los calentadores de agua solares de baja presión con respaldo de un calentador de agua que utiliza como combustible gas L.P. o gas natural. Especificaciones, métodos de prueba y etiquetado.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5791368",
+      "localizador": "Encabezado y firmas; Considerandos y síntesis; Considerandos y cierre; Considerandos; Síntesis; Considerando sobre consulta; Primer considerando; Segundo considerando; Enlaces al cierre"
+    },
+    {
+      "id": "F2",
+      "titulo": "PROY-NOM-039-ENER/SE-2025, proyecto técnico completo",
+      "url": "https://dof.gob.mx/2026/SENER/PROY_NOM_039_ENER.pdf",
+      "localizador": "6, 8–12 y numeral 12.7 p.31; 1, 5, pp.3,7–8; firmas p.48; 6.1.1, tabla 1, p.8; 6.1.2, tabla 2, p.9; 6.2, tablas 3–4, pp.9–11; 8.2 pp.14–21; 8.1.2–8.1.3.4 pp.12–14; figuras D.1–D.2 p.39; 10, tabla 6 y figura 1, pp.22–24; 12.3–12.6 pp.25–31; pp.35–48; 12.7 p.31"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-06-23. El expediente no incorpora información posterior a ese día.",
+    "PDF escaneado de 48 páginas aportado por propietario, 12792159 bytes, SHA-256 local calculada sobre bytes originales. Revisión visual pp.1–48 incluyendo tablas 1–7, etiqueta, apéndices A–G y firmas; sin capa textual. Cotejo independiente acreditado mediante ruta oficial alternativa del DOF, HTTP 200, 12,792,159 bytes y SHA-256 coincidente; el error HTTP 526 de la ruta original queda en el historial. No contiene transitorios. No se realiza comparación exhaustiva con NOM-027-ENER/SCFI-2018 ni se atribuye vigencia definitiva al proyecto. No se cuantifican ahorros reales de usuarios.",
+    "El numeral 12.7 p.31 contiene una referencia a lavadoras ajena al objeto del proyecto; no se usa para derivar requisitos de ampliación de certificados de calentadores. Se conserva la redacción publicada como observación de consulta.",
+    "El aviso abre consulta sobre requisitos propuestos de rendimiento, ahorro de gas, seguridad, etiquetado y certificación. Los umbrales del proyecto permiten evaluar diseños y formular comentarios, no constituyen obligaciones definitivas ni garantizan ahorros reales. Se identifica una referencia incongruente a lavadoras en 12.7 que amerita aclaración durante consulta."
+  ],
+  "pdf_oficial": null
+}
