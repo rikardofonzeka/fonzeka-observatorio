@@ -1,0 +1,68 @@
+{
+  "codigo_dof": "5787666",
+  "fecha_dof": "2026-05-15",
+  "institucion": "SENER",
+  "titulo": "Ruta prioritaria para proyectos estratégicos de generación y almacenamiento",
+  "tema": "Generación y almacenamiento",
+  "resumen": "Ruta prioritaria de evaluación de proyectos; no constituye otorgamiento de permisos.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5787666&fecha=15/05/2026",
+  "tipo": "Convocatoria",
+  "contexto": "La convocatoria invoca el marco de planeación vinculante y las disposiciones de permisos y almacenamiento.",
+  "cambio": "Ordena etapas, evaluación y aceptación de obras para continuar el procedimiento.",
+  "alcance": "Generación renovable y sistemas de almacenamiento no asociados, ambos a partir de 0.7 MW y sujetos a exclusiones y requisitos. La ruta contempla proyectos con y sin asociación con CFE según corresponda.",
+  "vigencia": "prevista · 2026-05-25 · Apertura prevista del registro, no fecha general de entrada en vigor",
+  "actores": [
+    "Solicitantes · Proyectos elegibles",
+    "CNE · Evaluación de permisos"
+  ],
+  "analisis": [
+    {
+      "titulo": "Ruta documental",
+      "texto": "La convocatoria original prevé el registro del 25 de mayo al 25 de agosto de 2026. La VUPE recibe la manifestación de interés y la solicitud de estudios, y la OPE de la CNE recibe la solicitud de permiso. [F1 Numerales 3.1 II, 4.2, 17.1 etapa 2 y 19.1]\n\nLa continuidad exige aceptación de obras y evaluación de alineación; la remisión a CFE no equivale a aprobación. [F1 8, 9, 11.1, 12.2]\n\nEl permisionario debe acreditar financiamiento dentro de ocho meses desde notificación; la garantía precede al contrato. [F1 12.4 I–II]\n\nSe prevén estudios de impacto y de instalaciones según corresponda. El numeral 7.2 remite a la tabla I.1 del MIC para costos y tiempos de estudios de interconexión de generación y el 7.4 permite que el CENACE evalúe el reconocimiento de pagos previos. [F1 Numerales 7.1 a 7.4; F2 Páginas 26–27, tabla I.1]\n\nEl numeral 19.1 remite a la VUPE para presentar en línea la manifestación de interés y la solicitud de estudios del CENACE. El DOF sí reproduce el formato para permisos con trámite previo y la carta de aceptación de obras en los numerales 19.2 y 19.3. [F1 Numerales 4.1–4.3 y 19.1–19.3; F2 Páginas 25 y 35–38 de la edición vespertina]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes",
+      "accion": "Comprobar elegibilidad y preparar evidencia de registro y aceptación de obras.",
+      "tipo": "Recomendación",
+      "condicion": "Si decide participar",
+      "momento": "Etapas del numeral 17",
+      "evidencia": "Acuse VUPE y formato de aceptación",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Convocatoria de proyectos estratégicos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5787666",
+      "localizador": "Encabezado y firma del 13 de mayo; 1, 12; Considerandos; 4–12, 17; 1.2; 11–12; 17.1; 1.1–1.2.2; Numerales 3.1 II, 4.2, 17.1 etapa 2 y 19.1; 8, 9, 11.1, 12.2; 8.3 II; 12.4 I–II; Numerales 7.1 a 7.4; Numerales 4.1–4.3 y 19.1–19.3"
+    },
+    {
+      "id": "F2",
+      "titulo": "DOF del 15 de mayo de 2026, edición vespertina, convocatoria y formatos publicados",
+      "url": "https://sidof.segob.gob.mx/notas/getNewsletter/15-05-2026/Vespertina/327345",
+      "localizador": "Páginas 26–27, tabla I.1; Páginas 25 y 35–38 de la edición vespertina"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-05-15. El expediente no incorpora información posterior a ese día.",
+    "Se cotejaron el glosario, las reglas generales, la tabla I.1 de costos y tiempos del numeral 7.2, y los formatos publicados 19.2 y 19.3 en la edición vespertina. Las tarifas no se extrapolan a proyectos individuales.",
+    "El numeral 19.1 publica la remisión al formulario electrónico de la VUPE. El análisis histórico documenta la vía de presentación y los requisitos que constan en la convocatoria. Los campos y pantallas exactos del formulario histórico quedan fuera del alcance. El instructivo público de la VUPE se revisó como guía de operación, sin atribuirle a esta convocatoria una versión específica de la interfaz.",
+    "El calendario corresponde a la publicación original. No se incluyen cambios ni resultados posteriores al corte.",
+    "La elegibilidad y la opinión técnica no sustituyen la resolución de la CNE ni la formalización de asociación cuando corresponda."
+  ],
+  "pdf_oficial": {
+    "url": "https://sidof.segob.gob.mx/notas/getNewsletter/15-05-2026/Vespertina/327345",
+    "tipo": "edicion",
+    "paginas": ""
+  }
+}
