@@ -1,0 +1,160 @@
+{
+  "codigo_dof": "5782061",
+  "fecha_dof": "2026-03-12",
+  "institucion": "CNE",
+  "titulo": "CNE simplifica avisos de cambio de placas y baja vehicular",
+  "tema": "Actualización de parque vehicular",
+  "resumen": "Avisos para cambio exclusivo de placas y bajas; altas excluidas.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5782061",
+  "tipo": "Acuerdo",
+  "contexto": "Simplificación parcial del antecedente A/015/2022.",
+  "cambio": "Avisos OPE, acuse y revisión ante inconsistencias.",
+  "alcance": "Permisos vigentes de transporte o distribución por medios distintos a ductos, según actividad autorizada.",
+  "vigencia": "prevista · 2026-03-13 · Día siguiente de publicación",
+  "actores": [
+    "Comisión Nacional de Energía · Emisora y revisora",
+    "Permisionarios · Permisos comprendidos"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance regulatorio",
+      "texto": "Cambio exclusivo de placas y baja mediante aviso; altas mediante solicitud de actualización. [F1 Arts. 1–2]\n\nAviso no constituye autorización, modificación, ampliación ni prórroga. [F1 Art. 1]\n\nA/015/2022 antecedente referido; no se acredita abrogación total. [F1 Considerandos y art. 15]\n\nAprobación CT/11.SE/15-2025 y firma de Juan Carlos Solís Ávila el 29 de diciembre de 2025. [F1 Considerandos y firma]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Procedimiento y cumplimiento",
+      "texto": "Aviso individual por cambio de placa; Anexos I y II; baja mediante III. [F1 Arts. 4–5]\n\nPresentación por OPE. [F1 Art. 6]\n\nPermiso, NIV, placa y fecha SICT, tarjeta vigente, póliza íntegra y dictamen aplicable. [F1 Art. 7]\n\nPóliza a nombre del titular y cobertura de unidad; NOM-068-SCT-2-2014 o sustituta en carreteras federales. [F1 Art. 8]\n\nGLP: póliza a nombre del titular y NOM-EM-006-ASEA-2025 o NOM-EM-007-ASEA-2025 según corresponda o sustitutas. [F1 Art. 9]\n\nBaja: permiso, actividad, tipo, ID CNE y NIV. [F1 Art. 10]\n\nCNE emite acuse y actualiza registro. [F1 Art. 12]\n\nCambio de placa: 30 días hábiles posteriores a modificación ante autoridad competente. [F1 Art. 13]\n\nInconsistencias: requerimiento en cualquier momento, respuesta máxima 10 días hábiles y resolución en 10 días hábiles tras recepción. [F1 Art. 14]\n\nDocumentación insatisfactoria: solicitud de actualización conforme A/015/2022 o sustituto. [F1 Arts. 14–15]\n\nVeracidad, exactitud, actualización y conservación documental; sanciones conforme art. 121 LSH. [F1 Arts. 16–17]\n\nEntrada prevista 13 de marzo de 2026. [F1 Transitorio primero]\n\nTrámite abierto: desistimiento mediante aviso para optar por beneficio; excepción al plazo art. 13. [F1 Transitorio segundo]\n\nTitulares vigentes petrolíferos y GLP: actualizar datos de póliza en 30 días hábiles desde entrada en vigor. [F1 Transitorio tercero]\n\nPetroquímicos: condición del transitorio XIV LSH, 180 días naturales desde emisión de regulación de otorgamiento para actividades previas. [F1 Transitorio cuarto]\n\nCNE debe publicar formatos en portal y OPE el día de publicación. [F1 Transitorio quinto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Anexos",
+      "texto": "Anexos I y II: datos, documentos, trámite abierto y manifestación; III: permiso, parque, trámite abierto y manifestación; todos con instructivo. [F1 Anexos I–III]\n\nNota de Anexo III alude a modificación de placa pese a campos de baja; no acredita requisito adicional. [F1 Anexo III, DOC pp. 5–6; art. 10]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Permisionarios",
+      "accion": "Presentar aviso individual con requisitos aplicables",
+      "tipo": "Obligación",
+      "condicion": "Cambio exclusivo de placa",
+      "momento": "30 días hábiles desde modificación",
+      "evidencia": "Acuse y documentos",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios",
+      "accion": "Presentar aviso de baja",
+      "tipo": "Obligación",
+      "condicion": "Baja",
+      "momento": "Sin plazo específico acreditado",
+      "evidencia": "Acuse",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios",
+      "accion": "Atender requerimiento y tramitar actualización si procede",
+      "tipo": "Obligación",
+      "condicion": "Inconsistencias",
+      "momento": "10 días hábiles para respuesta",
+      "evidencia": "Respuesta OPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios",
+      "accion": "Desistirse mediante aviso",
+      "tipo": "Obligación",
+      "condicion": "Trámite abierto y opción por beneficio",
+      "momento": "Al presentar aviso",
+      "evidencia": "Manifestación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios",
+      "accion": "Actualizar pólizas",
+      "tipo": "Obligación",
+      "condicion": "Permiso vigente petrolíferos o GLP",
+      "momento": "30 días hábiles desde vigencia",
+      "evidencia": "Registro OPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios",
+      "accion": "Conservar respaldo y veracidad",
+      "tipo": "Obligación",
+      "condicion": "Avisos",
+      "momento": "Durante cumplimiento",
+      "evidencia": "Documentos",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Emitir acuse y resolver",
+      "tipo": "Obligación",
+      "condicion": "Aviso o requerimiento atendido",
+      "momento": "10 días hábiles para resolución art. 14",
+      "evidencia": "Acuse y resolución",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Publicar formatos",
+      "tipo": "Obligación",
+      "condicion": "Publicación DOF",
+      "momento": "Mismo día",
+      "evidencia": "Portal y OPE",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios",
+      "accion": "Consultar a CNE sobre nota discordante",
+      "tipo": "Recomendación",
+      "condicion": "Duda operativa",
+      "momento": "Antes de inferir requisito adicional",
+      "evidencia": "Aclaración",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "DOC fuente SIDOF 5782061",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5782061",
+      "localizador": "Encabezado y firma; Arts. 1–5; Considerandos; art. 15; Arts. 4–15; Arts. 1–2; transitorio cuarto; Arts. 7–17; Anexo III; Transitorio primero; Arts. 1–2; Art. 1; Arts. 4–5; Art. 6; Art. 7; Art. 8; Art. 9; Art. 10; Art. 12; Art. 13; Art. 14; Arts. 14–15; Arts. 16–17; Transitorio segundo; Transitorio tercero; Transitorio cuarto; Transitorio quinto; Anexos I–III; Anexo III, DOC pp. 5–6; art. 10; Considerandos y art. 15; Considerandos y firma"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-03-12. El expediente no incorpora información posterior a ese día.",
+    "Nota discordante del Anexo III conservada sin alterar original.",
+    "No se acredita implementación efectiva ni vigencia posterior al corte.",
+    "No se calculan vencimientos calendario ni se cotejan antecedentes por separado.",
+    "Simplificación sin eliminar requisitos ni fiscalización; nota discordante de baja no acredita requisito adicional.",
+    "Limitaciones de la fuente oficial · Nota discordante sobre cambio de placa en formato de baja (F1 · Anexo III pp. 5–6 DOC). Información no determinable: Intención de la autoridad o requisito adicional. Alcance sustentado: Campos de baja y nota discordante. Restricción de aplicación: No invalida análisis de baja.",
+    "Huella del expediente · 03de1f38612acee6530c76f4065e0c3e6c85a7eee191011d66c56f611d6af6d4"
+  ],
+  "pdf_oficial": null
+}
