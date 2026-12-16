@@ -1,0 +1,82 @@
+{
+  "codigo_dof": "5781736",
+  "fecha_dof": "2026-03-09",
+  "institucion": "CFE",
+  "titulo": "Tarifas finales de suministro básico CFE para febrero de 2026",
+  "tema": "Tarifas finales del suministro básico",
+  "resumen": "CFE reproduce oficio CNE F00.06.UE/248/2026 y anexos con tarifas finales aplicables desde 1 febrero 2026.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5781736",
+  "tipo": "Publicación de oficio y anexos tarifarios",
+  "contexto": "La CNE aplicó acuerdo CT/11.SE/8-2025 y costos regulados de 2026.",
+  "cambio": "Factor de ajuste de 0.06% sobre cargos de generación respecto de enero, con reconocimiento de 75.6 millones de pesos en diferencial de costos.",
+  "alcance": "Tarifas máximas para usuarios de CFE suministradora de servicios básicos, diferenciadas por división y categoría.",
+  "vigencia": "confirmada · 2026-02-01 · Oficio establece aplicación desde 1 febrero hasta modificación o sustitución.",
+  "actores": [
+    "Comisión Federal de Electricidad · Publica y aplica tarifas de suministro básico",
+    "Comisión Nacional de Energía · Determina tarifas y recibe informe de publicación"
+  ],
+  "analisis": [
+    {
+      "titulo": "Componentes tarifarios",
+      "texto": "CNE notificó tarifas finales aplicables desde 1 febrero 2026 hasta modificación o sustitución. [F1 Oficio CNE párrafo posterior a fundamento]\n\nFactor de ajuste 0.06% sobre cargos de generación y reconocimiento de 75.6 millones de pesos de diferencial de costos. [F1 Anexo I XIX-XXII]\n\nSe identificaron 17 divisiones y 204 combinaciones división-categoría; 1810 cifras decimales coinciden secuencialmente entre PDF y texto aportados tras excluir diez repeticiones de salto de página. NO se ha certificado posición por celda frente a HTML SIDOF ni se avala liquidación individual. H7 documenta anomalía de unidad DB1 Baja California. [F1 Anexo Único cuadros tarifarios]\n\nCotejo secuencial de importes entre PDF aportado y texto aportado para 17 divisiones: 13 coincidencias directas; los diez tokens adicionales en las otras cuatro divisiones son repeticiones al cambiar de página: Bajío DIST intermedio (1.5982, 0.1801, 0.0076, 0.0069), Golfo Norte DIT intermedio (1.3284, 0.0791, 0.0076, 0.0069), Norte DB1 cargo mensual 111.37 y Sureste cargo mensual 1461.92. No se identificaron sustituciones de tokens decimales entre ambas representaciones. Esta prueba no certifica posición y valor celda por celda contra el HTML oficial SIDOF. [F1 Anexo Único, cuadros de 17 divisiones, páginas 5-33 del PDF aportado]\n\nAuditoría de consistencia numérica entre las dos representaciones aportadas: 17 divisiones, 12 categorías por división (204 combinaciones) y 1810 tokens decimales coincidentes en secuencia después de excluir 10 repeticiones causadas por saltos de página del PDF (Bajío 4, Golfo Norte 4, Norte 1, Sureste 1). No se identificaron omisiones ni sustituciones de cifras entre las dos representaciones. Este resultado no demuestra asignación posicional de cada cifra a columna en HTML original SIDOF. [F1 Anexo Único, tablas de 17 divisiones; comparación con PDF de 33 páginas y texto aportados]\n\nCotejo directo con HTML oficial SIDOF y vista visual del PDF aportado: en División Baja California, categoría DB1, el cargo 41.49 se encuentra en columna Operación de la Suministradora de Servicios Básicos pero en el renglón rotulado $/kWh, mientras el renglón $/mes figura vacío. En División Baja California Sur, DB1 41.49 figura en $/mes. Es una diferencia de posición/unidad en la representación oficial, no prueba de error del importe ni autorización para corregirlo por inferencia. Verificación adicional de las 17 divisiones en el PDF: 16 sitúan cargo DB1 de operación SSB en renglón $/mes y únicamente Baja California sitúa 41.49 en renglón $/kWh. El HTML oficial consultado reproduce la misma ubicación; conservar la unidad original sin corrección inferida. [F1 Anexo Único, División Baja California, categoría DB1, primer par de renglones $/mes y $/kWh; División Baja California Sur, DB1. HTML SIDOF líneas 94-104 y 308-318; PDF aportado páginas 6-7.]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Obligaciones de publicidad",
+      "texto": "CFE debe publicar tarifas en web en dos días hábiles desde notificación, oficio y anexos en DOF dentro de veinte días hábiles posteriores al 1 febrero e informar a CNE en cinco días hábiles tras publicación. [F1 Oficio CNE numerales I-III]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Comisión Federal de Electricidad",
+      "accion": "Conservar evidencia de publicación y aviso a CNE.",
+      "tipo": "Verificación",
+      "condicion": "Plazos expresos",
+      "momento": "Según oficio CNE",
+      "evidencia": "Publicaciones y acuses",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Federal de Electricidad",
+      "accion": "Cotejar cuadros tarifarios completos por división y categoría antes de liquidaciones individuales.",
+      "tipo": "Verificación",
+      "condicion": "Necesidad de exactitud numérica",
+      "momento": "Antes de utilizar valores específicos",
+      "evidencia": "Anexo oficial completo y cotejo",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto oficial DOF 5781736 con oficio y cuadros tarifarios",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5781736",
+      "localizador": "Encabezado y firma CFE, oficio CNE; Párrafos iniciales y oficio CNE; Anexo I XIII-XVI; Anexo I XIX-XXII; Oficio y Anexo Único, cuadros por división; Anexo I XX y cuadros tarifarios; Oficio CNE párrafo de notificación; Anexo I XV; Oficio CNE párrafo posterior a fundamento; Oficio CNE numerales I-III; Anexo Único cuadros tarifarios; Anexo Único, cuadros de 17 divisiones, páginas 5-33 del PDF aportado; Anexo Único, tablas de 17 divisiones; comparación con PDF de 33 páginas y texto aportados; Anexo Único, División Baja California, categoría DB1, primer par de renglones $/mes y $/kWh; División Baja California Sur, DB1. HTML SIDOF líneas 94-104 y 308-318; PDF aportado páginas 6-7."
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-03-09. El expediente no incorpora información posterior a ese día.",
+    "Se requiere cotejo estructural y numérico independiente de todos los cuadros tarifarios para liquidaciones individuales; fuente HTML extensa con tablas.",
+    "No se acredita por este acto el cumplimiento de publicación en web ni la notificación posterior a CNE.",
+    "PDF aportado por usuario de 33 páginas, SHA256 a53e15980db96e7593095cea13c87b643192d2a61719e4db4ed4be744732df59: 17 divisiones identificadas, sin cotejo numérico celda a celda contra SIDOF.",
+    "Cotejo automatizado entre dos representaciones del anexo: 17 divisiones, 13 coincidencias directas y 10 tokens decimales adicionales distribuidos en 4 divisiones; pendiente comprobación visual y comparación de celdas con original SIDOF.",
+    "Se resolvieron las diez apariciones adicionales como repeticiones de renglón en saltos de página del PDF; falta certificación independiente de equivalencia numérica y posicional contra el HTML original del SIDOF.",
+    "Auditoría numérica secuencial reproducible: 1810 tokens coincidentes tras eliminar diez duplicaciones de salto de página; 204 categorías-división. No se acredita posición por columna frente a HTML original SIDOF. H4 sigue pendiente en ese alcance.",
+    "H7: anomalía de posición/unidad DB1 Baja California, importe 41.49 alineado con $/kWh en HTML oficial y PDF visual; no normalizar por inferencia. Se requiere aclaración documental o dictamen de limitación de origen para liquidación por celda.",
+    "Limitación de origen H7 confirmada por contraste de DB1 en 17 divisiones: Baja California es la única con cargo 41.49 en $/kWh en lugar de $/mes. No apto para liquidación individual sin aclaración oficial de la unidad.",
+    "Limitación REC-10 D04 H7: DB1 Baja California 41.49 bajo $/kWh; no se certifican importes por celda para liquidaciones individuales.",
+    "El acto fija tarifas máximas desde febrero 2026 y un factor de ajuste de 0.06% solo en generación. El análisis general cubre 17 divisiones y 204 combinaciones división-categoría. No certifica posición de todas las celdas ni permite liquidaciones individuales. En Baja California DB1, 41.49 aparece bajo $/kWh y se conserva sin corregir por inferencia.",
+    "Limitaciones de la fuente oficial · Anomalía de unidad de cargo SSB DB1 Baja California; alcance editorial limitado (F1 · Anexo Único, División Baja California DB1, renglones $/mes y $/kWh; contraste con otras divisiones). Información no determinable: Unidad corregida de 41.49 y liquidaciones individuales; correspondencia posicional exhaustiva de todas las celdas. Alcance sustentado: 17 divisiones, 204 combinaciones, vigencia y factor 0.06% solo en generación; anomalía reproducida sin corrección. Restricción de aplicación: Se excluyen cálculos individuales; el análisis normativo general no depende de reasignar esta unidad.",
+    "Huella del expediente · 358674b05617cd3435ade39a6ef9d2d6dbc7fbae9cb21d9073ec990bde19dd48"
+  ],
+  "pdf_oficial": null
+}
