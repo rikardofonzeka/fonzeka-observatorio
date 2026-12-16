@@ -1,0 +1,95 @@
+{
+  "codigo_dof": "5807827",
+  "fecha_dof": "2026-12-16",
+  "institucion": "CENAGAS",
+  "titulo": "CENAGAS publica su calendario mensual de presupuesto autorizado para 2027",
+  "tema": "Programación mensual del gasto de CENAGAS",
+  "resumen": "CENAGAS publicó la distribución mensual de su presupuesto autorizado para 2027. El importe anual es de $28,780,175,755 y corresponde íntegramente a gasto programable; los doce importes mensuales suman exactamente esa cantidad.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807827&fecha=16/12/2026",
+  "tipo": "Calendario mensual de presupuesto autorizado",
+  "contexto": "El calendario se da a conocer con fundamento en el artículo 23, párrafo cuarto, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el artículo 22, fracción IX, inciso b), de su Reglamento, con base en las erogaciones aprobadas en el Presupuesto de Egresos de la Federación para 2027.",
+  "cambio": "La publicación hace visible la programación temporal del presupuesto de CENAGAS: enero registra $4,481,617,058; los demás meses se sitúan entre $2,022,702,008 y $2,485,625,243. La fila de gasto programable reproduce el total y cada importe mensual de la fila TOTAL.",
+  "alcance": "Informa la calendarización financiera de CENAGAS para 2027. Permite seguir el ritmo mensual autorizado, pero no desagrega programas, capítulos, proyectos, fuentes de financiamiento, compromisos ni pagos efectivos, y no sustituye los controles aplicables a la ejecución.",
+  "vigencia": "no_aplica · El calendario no contiene cláusula de entrada en vigor; informa la programación mensual del ejercicio fiscal 2027.",
+  "actores": [
+    "Centro Nacional de Control del Gas Natural · Entidad cuyo presupuesto autorizado se calendariza.",
+    "Unidad de Administración y Finanzas de CENAGAS · Unidad responsable de la publicación y firma.",
+    "Unidades administrativas ejecutoras del gasto · La programación es referencia financiera sujeta a controles internos.",
+    "Órganos y personas que dan seguimiento al gasto público · Pueden usar el calendario sin confundirlo con gasto pagado."
+  ],
+  "analisis": [
+    {
+      "titulo": "Presupuesto anual y calendarización",
+      "texto": "El presupuesto anual autorizado calendarizado para CENAGAS en 2027 asciende a $28,780,175,755. [F1 Tabla única, fila TOTAL, columna Anual]\n\nLos doce importes mensuales suman $28,780,175,755 y coinciden con el importe anual. [F1 Tabla única, fila TOTAL, columnas Enero-Diciembre y Anual]\n\nLa fila GASTO PROGRAMABLE reproduce el total anual y la distribución mensual de la fila TOTAL. [F1 Tabla única, filas TOTAL y GASTO PROGRAMABLE]\n\nEnero presenta el mayor importe mensual, $4,481,617,058, y mayo el menor, $2,022,702,008. [F1 Tabla única, fila TOTAL, columnas Enero y Mayo; comparación determinista de los doce meses]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Programación y rendición de cuentas",
+      "texto": "La publicación se sustenta en la legislación presupuestaria y en las erogaciones aprobadas en el PEF 2027. [F1 Párrafo introductorio anterior a la tabla]\n\nEl documento no contiene cláusula de entrada en vigor y se refiere al ejercicio fiscal 2027. [F1 Documento completo: encabezado, tabla y firma]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Límites frente a la ejecución efectiva",
+      "texto": "El presupuesto anual autorizado calendarizado para CENAGAS en 2027 asciende a $28,780,175,755. [F1 Tabla única, fila TOTAL, columna Anual]\n\nLa fila GASTO PROGRAMABLE reproduce el total anual y la distribución mensual de la fila TOTAL. [F1 Tabla única, filas TOTAL y GASTO PROGRAMABLE]\n\nEnero presenta el mayor importe mensual, $4,481,617,058, y mayo el menor, $2,022,702,008. [F1 Tabla única, fila TOTAL, columnas Enero y Mayo; comparación determinista de los doce meses]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Unidad de Administración y Finanzas de CENAGAS",
+      "accion": "Conciliar la programación mensual con los registros presupuestarios y conservar la trazabilidad de adecuaciones posteriores.",
+      "tipo": "Recomendación",
+      "condicion": "Durante 2027 y cuando exista una adecuación autorizada.",
+      "momento": "En cada corte de seguimiento.",
+      "evidencia": "Registros presupuestarios, adecuaciones y reportes.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Unidades administrativas ejecutoras del gasto",
+      "accion": "Verificar disponibilidad y controles antes de comprometer o ejercer recursos, sin tratar el calendario como autorización operativa individual.",
+      "tipo": "Verificación",
+      "condicion": "Antes de iniciar compromisos o pagos.",
+      "momento": "Durante 2027.",
+      "evidencia": "Asignación interna, suficiencia presupuestaria y expediente.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Órganos y personas que dan seguimiento al gasto público",
+      "accion": "Distinguir presupuesto calendarizado de gasto comprometido, devengado, ejercido y pagado.",
+      "tipo": "Recomendación",
+      "condicion": "Al comparar con datos de ejecución.",
+      "momento": "En informes posteriores.",
+      "evidencia": "Calendario oficial y estados de ejecución.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Calendario mensual de presupuesto autorizado 2027 del Centro Nacional de Control del Gas Natural",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807827",
+      "localizador": "Logotipo institucional, párrafo de fundamento y firma de la Jefa de Unidad de Administración y Finanzas; Tabla única, filas TOTAL y GASTO PROGRAMABLE, columnas Anual y Enero-Diciembre; Párrafo introductorio anterior a la tabla; Tabla única, filas TOTAL y GASTO PROGRAMABLE; Encabezado PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN 2027; tabla única; Tabla única, fila TOTAL, columnas Anual y Enero-Diciembre; Documento completo: encabezado, párrafo introductorio, tabla y firma; Tabla única, fila TOTAL, columna Anual; Tabla única, fila TOTAL, columnas Enero-Diciembre y Anual; Tabla única, fila TOTAL, columnas Enero y Mayo; comparación determinista de los doce meses; Documento completo: encabezado, tabla y firma"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-16.",
+    "No contiene desglose por programa, capítulo, proyecto, unidad responsable o fuente de financiamiento.",
+    "La calendarización no acredita compromiso, devengo, ejercicio o pago efectivo.",
+    "No se comparó con ejercicios anteriores porque no incorpora una serie histórica.",
+    "La identificación de enero como máximo y mayo como mínimo es un cálculo determinista sobre los doce importes oficiales.",
+    "La suma enero-diciembre es $28,780,175,755, igual al importe anual. Enero es el mes con mayor calendarización y mayo el de menor; estas diferencias describen programación autorizada, no ejecución observada ni variación presupuestaria."
+  ],
+  "pdf_oficial": null
+}

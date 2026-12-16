@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807827&fecha=16/12/2026",
+      "tema": "Programación mensual del gasto de CENAGAS",
+      "titulo": "CENAGAS publica su calendario mensual de presupuesto autorizado para 2027",
+      "codigo_dof": "5807827",
+      "institucion": "CENAGAS",
+      "fecha_dof": "2026-12-16",
+      "resumen": "CENAGAS publicó la distribución mensual de su presupuesto autorizado para 2027. El importe anual es de $28,780,175,755 y corresponde íntegramente a gasto programable; los doce importes mensuales suman exactamente esa cantidad."
+    },
+    {
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807612&fecha=15/12/2026",
       "codigo_dof": "5807612",
       "fecha_dof": "2026-12-15",
