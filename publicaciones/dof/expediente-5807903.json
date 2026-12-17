@@ -1,0 +1,131 @@
+{
+  "codigo_dof": "5807903",
+  "fecha_dof": "2026-12-16",
+  "institucion": "CNE",
+  "titulo": "CNE abre registro transitorio para instalaciones de almacenamiento de petrolíferos para usos propios",
+  "tema": "Almacenamiento para usos propios de petrolíferos",
+  "resumen": "La CNE crea un registro temporal y excepcional para quienes ya realizan almacenamiento de petrolíferos para usos propios en instalaciones con capacidad total igual o mayor a 5,000 litros en un mismo predio y no cuentan con permiso. La inscripción permite continuar temporalmente la actividad, pero no sustituye el permiso definitivo ni otras autorizaciones.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807903&fecha=16/12/2026",
+  "tipo": "Acuerdo regulatorio con programa transitorio de registro",
+  "contexto": "El nuevo marco de la Ley del Sector Hidrocarburos y su Reglamento exige permiso para el almacenamiento para usos propios. El Programa funciona como transición mientras la CNE emite la regulación definitiva para esos permisos.",
+  "cambio": "Las instalaciones existentes comprendidas deben inscribirse hasta el 30 de abril de 2027 mediante formato electrónico y presentar información corporativa, fiscal, técnica, geográfica, volumétrica y de procedencia del producto. La CNE emite una constancia automática que habilita la continuidad temporal en las instalaciones registradas, sin otorgar permiso.",
+  "alcance": "Aplica en todo México a personas físicas, morales, entidades paraestatales y empresas públicas del Estado que realizan almacenamiento para usos propios sin permiso al entrar en vigor, cuando la capacidad total en el predio sea de al menos 5,000 litros. Excluye a permisionarios de distribución o comercialización como sujetos de inscripción, aunque les impone controles previos al suministro.",
+  "vigencia": "confirmada · 2026-12-17 · Día hábil siguiente a la publicación vespertina del 16 de diciembre de 2026.",
+  "actores": [
+    "Personas que realizan almacenamiento para usos propios sin permiso · Capacidad total igual o mayor a 5,000 litros en un mismo predio y actividad existente al entrar en vigor.",
+    "Comisión Nacional de Energía · Administra el Registro, emite constancias, supervisa y debe emitir regulación definitiva.",
+    "Permisionarios de distribución o comercialización de petrolíferos · Deben comprobar constancia o permiso antes de operaciones con personas sujetas al Programa.",
+    "Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos y otras autoridades · Sus autorizaciones, dictámenes y obligaciones no son sustituidos por la constancia."
+  ],
+  "analisis": [
+    {
+      "titulo": "Aplicabilidad y umbral",
+      "texto": "Deben inscribirse las personas que ya realizan almacenamiento para usos propios sin permiso cuando la capacidad total en un mismo predio sea igual o mayor a 5,000 litros. [F1 Artículos 1 y 2]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Ruta de registro y permiso",
+      "texto": "El periodo de inscripción inicia el 17 de diciembre de 2026 y concluye el 30 de abril de 2027. [F1 Artículo 6 y Transitorio PRIMERO; F2 Edición ordinaria del 17 de diciembre de 2026]\n\nLa solicitud exige e.firma y documentación fiscal, corporativa, técnica, geográfica, fotográfica, volumétrica y comercial, además de manifestaciones bajo protesta; el Anexo I reproduce el formato electrónico. [F1 Artículo 7, fracciones I a VII; Anexo I, imágenes oficiales 1 a 7]\n\nLa constancia se emite automática e inmediatamente, habilita continuidad temporal solo para las instalaciones registradas y no constituye permiso ni resolución favorable. [F1 Artículos 8 y 10; Anexo II, imagen oficial 8]\n\nConcluido el periodo de inscripción, la CNE cuenta con un máximo de 12 meses calendario para emitir la regulación de permisos; las personas registradas deberán solicitar el permiso en los términos que esa regulación establezca. [F1 Artículos 15 a 17]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Controles de suministro",
+      "texto": "Los distribuidores y comercializadores deben verificar la vigencia de la constancia antes de cada operación y, después del cierre del registro, no vender a sujetos obligados que carezcan de constancia. [F1 Artículo 18]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Coordinación con otras autorizaciones",
+      "texto": "La constancia no sustituye autorizaciones, permisos, dictámenes u obligaciones de ASEA u otras autoridades y la actividad debe mantener condiciones de seguridad y protección ambiental aplicables. [F1 Artículo 14]\n\nEl Registro puede cancelarse por venta o transferencia prohibida, falta de procedencia lícita, riesgos de seguridad o ambiente, información falsa o incompleta, o impedimento de inspección. [F1 Artículo 20, fracciones I a V]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas que realizan almacenamiento para usos propios sin permiso",
+      "accion": "Determinar aplicabilidad por predio y, si corresponde, completar la inscripción electrónica.",
+      "tipo": "Obligación",
+      "condicion": "Actividad existente, sin permiso y capacidad total igual o mayor a 5,000 litros.",
+      "momento": "Hasta el 30 de abril de 2027.",
+      "evidencia": "Constancia de registro y expediente de soporte.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Personas que realizan almacenamiento para usos propios sin permiso",
+      "accion": "Conservar la constancia vigente y preparar la solicitud de permiso definitivo conforme a la regulación futura.",
+      "tipo": "Obligación",
+      "condicion": "Después de obtener la constancia y cuando la CNE emita la regulación.",
+      "momento": "Durante la habilitación temporal y dentro de los plazos futuros que establezca la regulación.",
+      "evidencia": "Constancia vigente y solicitud de permiso presentada.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios de distribución o comercialización de petrolíferos",
+      "accion": "Verificar la versión pública del Registro antes de cada operación y abstenerse de suministrar cuando falte constancia o permiso exigible.",
+      "tipo": "Obligación",
+      "condicion": "Operaciones con personas que realizan la actividad regulada.",
+      "momento": "Antes de cada operación; regla reforzada tras el 30 de abril de 2027.",
+      "evidencia": "Registro de verificación y documentación comercial.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Emitir la regulación para permisos de almacenamiento para usos propios.",
+      "tipo": "Obligación",
+      "condicion": "Una vez concluido el periodo de inscripción.",
+      "momento": "En un máximo de 12 meses calendario desde la conclusión del registro.",
+      "evidencia": "Publicación oficial de la regulación.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas que realizan almacenamiento para usos propios sin permiso",
+      "accion": "Revisar por separado autorizaciones y obligaciones de seguridad industrial y ambientales aplicables.",
+      "tipo": "Verificación",
+      "condicion": "La constancia no sustituye competencias de ASEA u otras autoridades.",
+      "momento": "Durante toda la actividad.",
+      "evidencia": "Permisos, dictámenes y controles aplicables.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Programa de Registro de personas con instalaciones de Almacenamiento para Usos Propios de Petrolíferos, incluidos Anexos I a IV",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807903",
+      "localizador": "Encabezado: Comisión Nacional de Energía; Firma del Director General Juan Carlos Solís Ávila; Artículos 1, 2, 6, 10 y 14; Considerandos sobre artículos 104, 113 y 115; artículos 15 a 17; Artículos 5 a 10 y Anexos I y II; Artículos 2, 3 fracción VIII, 4 y 18; Artículos 10, 15 a 20; Transitorio PRIMERO; Artículos 1 y 2; Artículo 6 y Transitorio PRIMERO; Artículo 7, fracciones I a VII; Anexo I, imágenes oficiales 1 a 7; Artículos 8 y 10; Anexo II, imagen oficial 8; Artículo 18; Artículos 15 a 17; Artículo 14; Artículo 20, fracciones I a V"
+    },
+    {
+      "id": "F2",
+      "titulo": "Índice oficial del Diario Oficial de la Federación del 17 de diciembre de 2026",
+      "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=17&print=true",
+      "localizador": "Índice oficial DOF del 17 de diciembre de 2026, Edición Matutina; Edición ordinaria del 17 de diciembre de 2026"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-17.",
+    "No se detallan parámetros operativos sensibles de instalaciones.",
+    "El Programa no sustituye permisos, autorizaciones ambientales, de seguridad industrial u otras obligaciones.",
+    "La regulación definitiva de permisos aún debe emitirse.",
+    "El Programa crea una ruta documental de transición: registro, constancia temporal, posterior regulación y solicitud de permiso. La continuidad depende de conservar la constancia, atender la regulación futura y cumplir las obligaciones aplicables; la constancia puede cancelarse por los supuestos expresos del artículo 20."
+  ],
+  "pdf_oficial": null
+}
