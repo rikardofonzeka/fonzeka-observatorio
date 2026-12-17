@@ -1,0 +1,99 @@
+{
+  "codigo_dof": "5780166",
+  "fecha_dof": "2026-02-16",
+  "institucion": "SENER",
+  "titulo": "SENER regula la Manifestación de Impacto Social del Sector Energético",
+  "tema": "Impacto social energético",
+  "resumen": "Regula presentación, evaluación y seguimiento de la Manifestación de Impacto Social, con formatos A-C.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5780166",
+  "tipo": "Acuerdo regulatorio",
+  "contexto": "Regulación expedida por SENER bajo leyes energéticas sectoriales.",
+  "cambio": "Emite DACG nuevas y abroga las de 2018.",
+  "alcance": "Proyectos sujetos a la regulación según actividades y características del artículo 10.",
+  "vigencia": "prevista · 2026-02-17 · Día siguiente a publicación",
+  "actores": [
+    "Secretaría de Energía · Autoridad competente",
+    "Personas promoventes · Proyectos sujetos a manifestación"
+  ],
+  "analisis": [
+    {
+      "titulo": "Lectura documental",
+      "texto": "Emisión de nuevas DACG para Manifestación de Impacto Social [F1 Artículos 1-3]\n\nAnexos A, B y C integrados [F1 Anexos, páginas 18-83]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Regulación",
+      "texto": "Plazo de 90 días naturales en electricidad y 90 hábiles en otros sectores [F1 Artículo 43]\n\nAutorización definitiva previa al desarrollo de infraestructura [F1 Artículo 47]\n\nSupuestos de autorización, condicionamiento y negativa [F1 Artículo 39]\n\nVigencia al día siguiente y abrogación de DACG 2018 [F1 Transitorios primero y segundo]\n\nValidez de autorización y revocación [F1 Artículos 45 y 50]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Impacto social",
+      "texto": "Plan de Gestión Social e inversión anual y beneficios sociales compartidos [F1 Artículos 28-34 y 38]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Trámites",
+      "texto": "Clasificación A B C por tipo y tamaño de proyecto [F1 Artículo 10 y anexos]\n\nReglas de transición de trámites y Ventanilla Energía [F1 Transitorios tercero a quinto]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas promoventes",
+      "accion": "Determinar formato aplicable y presentar Manifestación con gestión social.",
+      "tipo": "Obligación",
+      "condicion": "Proyecto sujeto a DACG",
+      "momento": "Antes de desarrollo de infraestructura",
+      "evidencia": "Artículos 10, 28-34 y 47",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Resolver conforme a los plazos y supuestos.",
+      "tipo": "Obligación",
+      "condicion": "Solicitud presentada y reglas de suspensión",
+      "momento": "Plazos del artículo 43",
+      "evidencia": "Artículos 39 y 43",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Habilitar módulo de Ventanilla Energía.",
+      "tipo": "Obligación",
+      "condicion": "Entrada en vigor",
+      "momento": "Hasta 90 días hábiles",
+      "evidencia": "Transitorio tercero",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "DOF 5780166 texto íntegro y anexos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5780166",
+      "localizador": "Encabezado y firma; Artículos 1-51, anexos A-C; Considerandos; Transitorios primero y segundo; Artículos 8-10; Artículos 28-50; Transitorio primero; Transitorio segundo; Artículos 1-3; Artículo 10 y anexos; Artículo 43; Artículo 47; Artículos 28-34 y 38; Artículo 39; Transitorios tercero a quinto; Artículos 45 y 50; Anexos, páginas 18-83"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-02-16. El expediente no incorpora información posterior a ese día.",
+    "Corte histórico 16 de febrero de 2026.",
+    "No se afirma habilitación efectiva posterior de Ventanilla Energía.",
+    "La huella de F1 corresponde a 824224 bytes HTML oficiales recuperados por el servidor; no es la huella del PDF aportado. La revisión independiente deberá verificar integridad material de anexos y equivalencia.",
+    "La autorización definitiva de impacto social precede al inicio del desarrollo de infraestructura; existen obligaciones de gestión y seguimiento."
+  ],
+  "pdf_oficial": null
+}
