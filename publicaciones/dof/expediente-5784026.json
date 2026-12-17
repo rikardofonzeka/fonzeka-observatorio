@@ -1,0 +1,66 @@
+{
+  "codigo_dof": "5784026",
+  "fecha_dof": "2026-04-03",
+  "institucion": "SENER",
+  "titulo": "CNE declara días sin cómputo de plazos del 11 al 18 de febrero de 2026",
+  "tema": "Procedimientos administrativos CNE",
+  "resumen": "Declara días sin cómputo del 11 al 18 de febrero de 2026 y determina excepciones, recepción de escritos, efectos y reanudación.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5784026",
+  "tipo": "Acuerdo",
+  "contexto": "Mantenimiento y actualización de sistemas CNE, incluida Oficialía de Partes Electrónica.",
+  "cambio": "Suspensión declarada de plazos con reanudación el 19 de febrero.",
+  "alcance": "Trámites y procedimientos ante CNE, salvo excepciones expresas.",
+  "vigencia": "confirmada · 2026-04-03 · Publicación DOF",
+  "actores": [
+    "Comisión Nacional de Energía · Procedimientos bajo su competencia",
+    "Personas promoventes y reguladas · Procedimientos incluidos y no exceptuados"
+  ],
+  "analisis": [
+    {
+      "titulo": "Cómputo administrativo de plazos",
+      "texto": "Del 11 al 18 de febrero de 2026 no corren plazos y términos de trámites, procedimientos administrativos y seguidos en forma de juicio ante la CNE. [F1 Primero]\n\nSe exceptúan adquisiciones, arrendamientos, servicios y sesiones del Comité Técnico. [F1 Segundo]\n\nLos escritos físicos recibidos del 11 al 18 de febrero se tienen por presentados el 19 de febrero. [F1 Tercero]\n\nLos actos administrativos emitidos del 11 al 18 de febrero inician efectos el 19 de febrero. [F1 Cuarto]\n\nEl cómputo de plazos se reanuda el 19 de febrero. [F1 Quinto]\n\nEl acuerdo entra en vigor el día de su publicación, 3 de abril de 2026. [F1 Transitorio único]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Personas promoventes y reguladas",
+      "accion": "Cotejar el cómputo individual y excepciones aplicables",
+      "tipo": "Verificación",
+      "condicion": "Trámite del periodo",
+      "momento": "Antes de determinar vencimiento",
+      "evidencia": "Acuses, actuaciones y acuerdo",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Nacional de Energía",
+      "accion": "Verificar la fecha de efectos de actos emitidos durante el periodo",
+      "tipo": "Verificación",
+      "condicion": "Actos emitidos del 11 al 18 de febrero",
+      "momento": "Al revisar el acto",
+      "evidencia": "Acto y constancia",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo oficial CNE 5784026, SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5784026",
+      "localizador": "Encabezado y firma; Primero a Quinto; Considerandos; Primero y Segundo; Primero a Quinto y Transitorio único; Transitorio único; Primero; Segundo; Tercero; Cuarto; Quinto; Firma"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-03. El expediente no incorpora información posterior a ese día.",
+    "Los avisos de febrero se citan en considerandos, pero no se han recuperado individualmente.",
+    "No se determinan vencimientos de expedientes individuales.",
+    "La entrada en vigor formal del 3 de abril debe distinguirse del periodo administrativo de febrero; el cómputo individual exige verificar expediente y régimen aplicable."
+  ],
+  "pdf_oficial": null
+}
