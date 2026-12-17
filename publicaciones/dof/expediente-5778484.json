@@ -1,0 +1,75 @@
+{
+  "codigo_dof": "5778484",
+  "fecha_dof": "2026-01-20",
+  "institucion": "CNE",
+  "titulo": "CNE acota precios máximos de gas LP a la distribución al usuario final",
+  "tema": "Precios máximos gas LP",
+  "resumen": "Se deja insubsistente parcialmente A/023/2022 respecto de comercialización y expendio en tres modalidades, conservando precios máximos para distribución al usuario final.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5778484",
+  "tipo": "Acuerdo regulatorio",
+  "contexto": "Las ejecutorias de amparo motivaron la decisión de la CNE; Comité Técnico aprobó proyecto el 12 de noviembre de 2025.",
+  "cambio": "Reforma 1.1 párrafos primero y tercero, deroga subincisos i y iii de 1.2 y numerales 2.3 y 2.8.",
+  "alcance": "Afecta bodegas de expendio, estaciones de servicio con fin específico y multimodales; la distribución conserva precios máximos obligatorios en todo México.",
+  "vigencia": "confirmada · 2026-01-21 · Día siguiente a publicación DOF",
+  "actores": [
+    "Comisión Nacional de Energía · Autoridad emisora",
+    "Permisionarios de comercialización y expendio en modalidades indicadas · Bodegas, estaciones específicas y multimodales",
+    "Permisionarios de distribución de gas LP · Distribución al usuario final"
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance jurídico",
+      "texto": "El acuerdo cumple ejecutorias de amparo respecto de tres modalidades de comercialización y expendio. [F1 pp.2-3 considerandos]\n\nReforma los párrafos primero y tercero del numeral 1.1 y deroga subincisos i y iii de 1.2 y numerales 2.3 y 2.8. [F1 pp.3-4 resolutivo]\n\nEntra en vigor el 21 de enero de 2026. [F1 p.4 transitorio único]\n\nLa insubsistencia es parcial y no elimina la metodología de precios máximos para distribución. [F1 p.3 numeral 1.1 y resolutivo]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Regulación económica",
+      "texto": "Reforma los párrafos primero y tercero del numeral 1.1 y deroga subincisos i y iii de 1.2 y numerales 2.3 y 2.8. [F1 pp.3-4 resolutivo]\n\nLos precios máximos siguen obligatorios para la distribución de gas LP al usuario final en todo el territorio nacional. [F1 p.3 numeral 1.1]\n\nLa insubsistencia es parcial y no elimina la metodología de precios máximos para distribución. [F1 p.3 numeral 1.1 y resolutivo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Permisionarios de distribución de gas LP",
+      "accion": "Cumplir precios máximos para distribución al usuario final.",
+      "tipo": "Obligación",
+      "condicion": "Actividad de distribución",
+      "momento": "Desde 21 de enero de 2026",
+      "evidencia": "p.3 numeral 1.1",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Permisionarios de comercialización y expendio en modalidades indicadas",
+      "accion": "Verificar modalidad permisionada y aplicabilidad de derogaciones.",
+      "tipo": "Recomendación",
+      "condicion": "Modalidades enumeradas",
+      "momento": "Desde entrada en vigor",
+      "evidencia": "p.3 resolutivo",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo CNE DOF 5778484",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5778484",
+      "localizador": "p.1 encabezado y p.4 firma; pp.3-4 resolutivo; pp.2-3 considerandos; p.3 resolutivo y numeral 1.1; p.3 numeral 1.1; p.4 transitorio único; pp.2-4 considerandos y resolutivo; p.1 encabezado; p.3 numeral 1.1 y resolutivo"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-01-20. El expediente no incorpora información posterior a ese día.",
+    "El acuerdo no contiene tablas de precios ni cifras nuevas.",
+    "El acuerdo no identifica expedientes judiciales individuales; no extrapolar efectos más allá del resolutivo.",
+    "El PDF aportado de cinco páginas fue contrastado con los datos de identidad y el cotejo de bytes de la fuente oficial F1; el servidor debe comprobar la coincidencia de huella registrada.",
+    "No existe eliminación general de precios máximos de gas LP; se modifica su alcance regulatorio por modalidad."
+  ],
+  "pdf_oficial": null
+}
