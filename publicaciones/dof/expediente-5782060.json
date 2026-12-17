@@ -1,0 +1,118 @@
+{
+  "codigo_dof": "5782060",
+  "fecha_dof": "2026-03-12",
+  "institucion": "SENER",
+  "titulo": "CONUEE simplifica cuatro trámites y elimina uno",
+  "tema": "Eficiencia energética y trámites CONUEE",
+  "resumen": "Cuatro trámites simplificados, uno renombrado dentro de esos cuatro y uno eliminado.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5782060",
+  "tipo": "Acuerdo",
+  "contexto": "Simplificación administrativa conforme considerandos.",
+  "cambio": "Reducción de plazos y reorganización de requisitos, con resolución inmediata UPAC.",
+  "alcance": "Fabricantes, importadores, solicitantes UPAC, participantes voluntarios y organismos de evaluación de conformidad.",
+  "vigencia": "prevista · 2026-03-13 · Día siguiente de publicación",
+  "actores": [
+    "CONUEE · Emisora y responsable de trámites",
+    "Solicitantes · Según homoclave aplicable"
+  ],
+  "analisis": [
+    {
+      "titulo": "Cambios por homoclave",
+      "texto": "CONUEE-03-001 cambia denominación a Celebración de Acuerdos Voluntarios para la Eficiencia Energética y Descarbonización. [F1 Primero]\n\nCONUEE-00-004 elimina RFC físico; exige formulario, informe PDF, acreditación de personalidad y actividad; metodología en español PDF si laboratorio no acreditado. [F1 Segundo, fila 1]\n\nCONUEE-01-001 integra datos solicitante, predio y propietario al formulario; elimina RFC físico; conserva acreditación personalidad. [F1 Segundo, fila 2]\n\nCONUEE-03-001 exige formato, diagnóstico o revisión energética, meta y acciones basadas en costo-beneficio y personalidad. [F1 Segundo, fila 3]\n\nCONUEE-2021-033-002-A exige formulario, acreditación NOM vigente, representación OEC, tarifas y metodología de costos, metodología evaluación y plan de negocios 12 meses con servicios e infraestructura. [F1 Segundo, fila 4]\n\nCONUEE-00-004 reduce máximo de 35 a 25 días hábiles. [F1 Tercero, fila 1]\n\nCONUEE-01-001 pasa de 120 días hábiles a inmediato. [F1 Tercero, fila 2]\n\nCONUEE-03-001 reduce máximo de 84 a 60 días hábiles. [F1 Tercero, fila 3]\n\nCONUEE-2021-033-002-A reduce máximo de 12 a 10 días hábiles. [F1 Tercero, fila 4]\n\nSe elimina CONUEE-02-001, aprobación de leyendas para incentivar uso eficiente de energía y beneficios ambientales. [F1 Cuarto]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Transitorios y aplicación",
+      "texto": "Entrada en vigor prevista el 13 de marzo de 2026. [F1 Transitorio primero]\n\nTrámites ingresados antes de vigencia se resuelven conforme normativa vigente al presentarlos. [F1 Transitorio segundo]\n\nCURP con datos biométricos, cuando se presente, excluye exigencia de otra identificación. [F1 Transitorio tercero]\n\nCONUEE debe actualizar Portal Ciudadano Único dentro de diez días hábiles desde publicación. [F1 Transitorio cuarto]\n\nCONUEE debe adecuar instrumentos vinculados dentro de un año desde entrada en vigor. [F1 Transitorio quinto]\n\nFirma del director general Israel Jáuregui Nares, 17 febrero 2026; CONUEE órgano desconcentrado SENER según considerandos. [F1 Encabezado, considerandos y firma]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes",
+      "accion": "Presentar requisitos actualizados según homoclave",
+      "tipo": "Obligación",
+      "condicion": "Trámite nuevo",
+      "momento": "Desde vigencia",
+      "evidencia": "Formulario y anexos",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CONUEE",
+      "accion": "Resolver conforme nuevos máximos",
+      "tipo": "Obligación",
+      "condicion": "Trámites sujetos al acuerdo",
+      "momento": "25 días, inmediato, 60 o 10 días hábiles según homoclave",
+      "evidencia": "Resolución",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CONUEE",
+      "accion": "Resolver expedientes previos conforme normativa al ingreso",
+      "tipo": "Obligación",
+      "condicion": "Ingreso anterior a vigencia",
+      "momento": "Según régimen previo",
+      "evidencia": "Resolución",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CONUEE",
+      "accion": "No exigir identificación adicional",
+      "tipo": "Obligación",
+      "condicion": "Presentación CURP biométrica",
+      "momento": "Al presentarse",
+      "evidencia": "Registro de identificación",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CONUEE",
+      "accion": "Actualizar portal ciudadano",
+      "tipo": "Obligación",
+      "condicion": "Publicación",
+      "momento": "10 días hábiles desde publicación",
+      "evidencia": "Portal actualizado",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CONUEE",
+      "accion": "Adecuar instrumentos normativos",
+      "tipo": "Obligación",
+      "condicion": "Entrada en vigor",
+      "momento": "Máximo un año",
+      "evidencia": "Instrumentos adecuados",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo CONUEE 5782060, texto oficial",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5782060",
+      "localizador": "Encabezado y firma; Primero a cuarto; Considerandos; Segundo y tercero; Segundo; Segundo a cuarto; transitorios; Transitorio primero; Primero; Segundo, fila 1; Segundo, fila 2; Segundo, fila 3; Segundo, fila 4; Tercero, fila 1; Tercero, fila 2; Tercero, fila 3; Tercero, fila 4; Cuarto; Transitorio segundo; Transitorio tercero; Transitorio cuarto; Transitorio quinto; Encabezado, considerandos y firma"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-03-12. El expediente no incorpora información posterior a ese día.",
+    "No se acredita implementación posterior al corte.",
+    "No se cotejan independientemente normas citadas en considerandos.",
+    "No se infiere eliminación de requisitos técnicos fuera de medidas expresas.",
+    "Reduce cargas administrativas sin acreditar eliminación general de obligaciones técnicas ni implementación efectiva."
+  ],
+  "pdf_oficial": null
+}
