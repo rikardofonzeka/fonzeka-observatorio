@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807972&fecha=17/12/2026",
+      "tema": "Régimen interno de suplencias temporales y vacancias",
+      "fecha_dof": "2026-12-17",
+      "titulo": "CENACE redefine las suplencias temporales y por vacancia en su Estatuto Orgánico",
+      "resumen": "El CENACE ajusta su Estatuto Orgánico para regular quién puede designar suplencias temporales o por vacancia en distintos niveles directivos y delimita las facultades de las personas designadas. La reforma entra en vigor el 18 de diciembre de 2026 y debe inscribirse en el Registro Público de Organismos Descentralizados.",
+      "institucion": "CENACE",
+      "codigo_dof": "5807972"
+    },
+    {
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807827&fecha=16/12/2026",
       "tema": "Programación mensual del gasto de CENAGAS",
       "titulo": "CENAGAS publica su calendario mensual de presupuesto autorizado para 2027",

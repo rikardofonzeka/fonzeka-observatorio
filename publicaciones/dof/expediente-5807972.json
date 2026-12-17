@@ -1,0 +1,93 @@
+{
+  "codigo_dof": "5807972",
+  "fecha_dof": "2026-12-17",
+  "institucion": "CENACE",
+  "titulo": "CENACE redefine las suplencias temporales y por vacancia en su Estatuto Orgánico",
+  "tema": "Régimen interno de suplencias temporales y vacancias",
+  "resumen": "El CENACE ajusta su Estatuto Orgánico para regular quién puede designar suplencias temporales o por vacancia en distintos niveles directivos y delimita las facultades de las personas designadas. La reforma entra en vigor el 18 de diciembre de 2026 y debe inscribirse en el Registro Público de Organismos Descentralizados.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807972&fecha=17/12/2026",
+  "tipo": "Acuerdo modificatorio de estatuto orgánico",
+  "contexto": "El acto fue aprobado por el Consejo de Administración del CENACE en su 4a Sesión Ordinaria del 10 de diciembre de 2026. Parte del Estatuto Orgánico publicado el 20 de abril de 2018 y responde a la necesidad institucional declarada de adecuar la organización a las responsabilidades actuales del organismo.",
+  "cambio": "Se adicionan facultades de designación en los artículos 9, fracción III Bis; 13, fracción IV Bis; y 18, fracción II Bis; se deroga el segundo párrafo del artículo 24; y se sustituye el artículo 76 por un régimen general de suplencias temporales o por vacancia. La persona designada ejerce las facultades del cargo suplido sin adquirir su titularidad y no puede delegar facultades mediante acuerdos publicados en el DOF.",
+  "alcance": "Aplicación interna al CENACE. No modifica por sí mismo reglas de operación del Sistema Eléctrico Nacional, del Mercado Eléctrico Mayorista ni derechos u obligaciones de participantes externos.",
+  "vigencia": "confirmada · 2026-12-18 · Publicación en el DOF el 17 de diciembre de 2026",
+  "actores": [
+    "Dirección General · Puede designar suplencias de Direcciones conforme al artículo 9, fracción III Bis.",
+    "Direcciones · Puede designar suplencias de Subdirecciones y Jefaturas de Unidad conforme al artículo 13, fracción IV Bis.",
+    "Subdirecciones · Puede designar suplencias de Gerencias y Subgerencias conforme al artículo 18, fracción II Bis.",
+    "Personas designadas · Ejercen facultades temporalmente, sin titularidad y sin delegación mediante acuerdos publicados en el DOF."
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza y suplencias",
+      "texto": "La reforma crea una cadena escalonada de facultades para designar suplencias en Direcciones, Subdirecciones/Jefaturas y Gerencias/Subgerencias. [F1 Resolutivo ÚNICO; artículos 9, fracción III Bis; 13, fracción IV Bis; 18, fracción II Bis.]\n\nLas suplencias son temporales, no confieren titularidad y comprenden las facultades de la unidad salvo la delegación mediante acuerdos publicados en el DOF. [F1 Artículo 76, párrafos primero y segundo.]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Vigencia",
+      "texto": "El Acuerdo entra en vigor el 18 de diciembre de 2026. [F1 Transitorio PRIMERO.]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Implementación institucional",
+      "texto": "La modificación debe inscribirse en el Registro Público de Organismos Descentralizados. [F1 Transitorio SEGUNDO.]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Dirección General",
+      "accion": "Actualizar instrumentos internos de designación y matrices de suplencia.",
+      "tipo": "Recomendación",
+      "condicion": "Para aplicar la nueva cadena de designación.",
+      "momento": "Desde el 18 de diciembre de 2026.",
+      "evidencia": "Instrumentos internos actualizados y designaciones emitidas.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas designadas",
+      "accion": "Delimitar cada suplencia y excluir la delegación mediante acuerdos publicados en el DOF.",
+      "tipo": "Obligación",
+      "condicion": "Cuando se emita una designación temporal o por vacancia.",
+      "momento": "Durante la vigencia de la designación.",
+      "evidencia": "Acto de designación y delimitación de facultades.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Dirección General",
+      "accion": "Inscribir la modificación en el Registro Público de Organismos Descentralizados.",
+      "tipo": "Obligación",
+      "condicion": "Por tratarse de modificación estatutaria.",
+      "momento": "Sin plazo específico en el acto.",
+      "evidencia": "Constancia registral.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto íntegro del Acuerdo modificatorio del Estatuto Orgánico del CENACE",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807972",
+      "localizador": "Encabezado: Centro Nacional de Control de Energía; Firma de Mauricio Cuéllar Ahumada, en funciones de Director General; Resolutivo y transitorios; Considerandos; Resolutivo ÚNICO y artículos 9, 13, 18, 24 y 76; Resolutivo ÚNICO; Artículos 9, 13, 18 y 76; Transitorio PRIMERO; Resolutivo ÚNICO; artículos 9, fracción III Bis; 13, fracción IV Bis; 18, fracción II Bis.; Artículo 76, párrafos primero y segundo.; Transitorio PRIMERO.; Transitorio SEGUNDO."
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-17.",
+    "El acto no fija un plazo específico para efectuar la inscripción registral.",
+    "No se infieren cambios técnicos u operativos del sistema eléctrico por una reforma de suplencias.",
+    "El efecto material es institucional: formaliza una cadena escalonada de designaciones y uniforma el alcance de las suplencias, conservando las competencias del Consejo de Administración en materia de nombramientos."
+  ],
+  "pdf_oficial": null
+}
