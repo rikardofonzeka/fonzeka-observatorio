@@ -1,0 +1,73 @@
+{
+  "codigo_dof": "5808119",
+  "fecha_dof": "2026-12-18",
+  "institucion": "SENER",
+  "titulo": "Biocombustibles: criterios vinculantes para permisos y autorizaciones",
+  "tema": "Planeación vinculante de biocombustibles",
+  "resumen": "La SENER establece criterios de planeación vinculante para evaluar permisos y autorizaciones de biocombustibles.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5808119&fecha=18/12/2026",
+  "tipo": "Acuerdo y disposiciones administrativas generales",
+  "contexto": "La Ley de Biocombustibles y su Reglamento sustentan la facultad de SENER para evaluar proyectos.",
+  "cambio": "Se requieren al menos dos criterios y soberanía energética es obligatoria en las actividades expresamente enumeradas, excluida importación.",
+  "alcance": "Permisos y autorizaciones de producción, aprovechamiento, almacenamiento, transporte, importación, exportación, comercialización, distribución y expendio.",
+  "vigencia": "prevista · 2026-12-19 · Día siguiente de publicación",
+  "actores": [
+    "Secretaría de Energía · Autoridad evaluadora",
+    "Solicitantes de permisos y autorizaciones · Proyectos sujetos al acuerdo"
+  ],
+  "analisis": [
+    {
+      "titulo": "Evaluación regulatoria",
+      "texto": "Cinco criterios de evaluación: soberanía y seguridad energética, productividad, transición y sostenibilidad, justicia energética, innovación tecnológica. [F1 Artículo 4]\n\nSENER determina cumplimiento con al menos dos criterios; el primero es obligatorio para las actividades enumeradas en artículo 5, sin incluir importación. [F1 Artículo 5, párrafo segundo]\n\nSi el proyecto no cumple planeación vinculante, SENER se abstiene de otorgar permiso o autorización. [F1 Artículo 5, párrafo tercero]\n\nCumplimiento no es trámite independiente ni garantiza otorgamiento. [F1 Artículo 6]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Vigencia",
+      "texto": "Entrada en vigor el 19 de diciembre de 2026. [F1 Transitorio Primero]\n\nSolicitudes previas se sustancian con normativa vigente al admitirse. [F1 Transitorio Segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Evaluar criterios y negar si incumple",
+      "tipo": "Obligación",
+      "condicion": "Solicitud regulada",
+      "momento": "Resolución",
+      "evidencia": "Resolución y expediente",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes de permisos y autorizaciones",
+      "accion": "Sustentar cumplimiento de criterios",
+      "tipo": "Recomendación",
+      "condicion": "Proyecto nuevo",
+      "momento": "Preparación",
+      "evidencia": "Memoria justificativa",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo oficial SIDOF 5808119",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808119",
+      "localizador": "Encabezado y firma; Artículos 1 a 6; Considerandos, páginas 1 a 3; Artículos 4 y 5; Artículo 1; Artículos 5 y 6; Transitorio Primero; Artículo 4; Artículo 5, párrafo segundo; Artículo 5, párrafo tercero; Artículo 6; Transitorio Segundo; Artículo 3"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-18.",
+    "Documento aportado es una representación PDF de ocho páginas; cotejo del servidor con URL primaria pendiente.",
+    "La importación no figura en la enumeración de actividades sujetas al criterio I obligatorio del artículo 5.",
+    "La falta de cumplimiento impide el permiso; cumplir no asegura su otorgamiento."
+  ],
+  "pdf_oficial": null
+}
