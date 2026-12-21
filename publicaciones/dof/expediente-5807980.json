@@ -1,0 +1,93 @@
+{
+  "codigo_dof": "5807980",
+  "fecha_dof": "2026-12-17",
+  "institucion": "CFE",
+  "titulo": "CFE aclara la denominación de dos coordinaciones de generación en su reforma estatutaria",
+  "tema": "Denominación de coordinaciones adscritas a la Subdirección de Generación",
+  "resumen": "La CFE corrige la publicación de sus modificaciones estatutarias del 9 de octubre de 2026 para incorporar expresamente dos fracciones del artículo 15 y las denominaciones de dos coordinaciones adscritas a la Subdirección de Generación.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5807980&fecha=17/12/2026",
+  "tipo": "Nota aclaratoria",
+  "contexto": "El acto original fue aprobado mediante Acuerdo CA-CFE-083/2026 en la sesión extraordinaria del 28 de septiembre de 2026 y publicado el 9 de octubre de 2026. La nota del 17 de diciembre contrasta dos pasajes del original.",
+  "cambio": "En el resolutivo Único se precisa que el artículo 15 comprende también las fracciones I.I y I.II. En el artículo 15 se sustituyen las elipsis correspondientes por las denominaciones Coordinación Nacional de Generación Termoeléctrica y Energías Renovables Variables y Coordinación Nacional de Energía Hidroeléctrica y Geotérmica.",
+  "alcance": "La aclaración se limita a dos denominaciones de áreas adscritas a la Subdirección de Generación. No reabre ni sustituye el resto de la reforma estatutaria del 9 de octubre.",
+  "vigencia": "confirmada · 2026-10-10 · Transitorio PRIMERO de reforma original; la nota aclaratoria carece de vigencia autónoma.",
+  "actores": [
+    "Dirección de Generación y Productores Externos de CFE · La aclaración precisa dos áreas adscritas en el artículo 15.",
+    "Subdirección de Generación · Las dos coordinaciones aclaradas quedan identificadas como áreas adscritas.",
+    "Áreas jurídicas y de organización de CFE · Deben conservar la lectura consolidada de la reforma y su nota aclaratoria."
+  ],
+  "analisis": [
+    {
+      "titulo": "Comparativo DICE/DEBE DECIR",
+      "texto": "El resolutivo Único debe incluir al artículo 15, fracciones I.I y I.II, entre las disposiciones modificadas. [F1 Tabla DICE/DEBE DECIR, primera fila; F2 Resolutivo Único]\n\nEl artículo 15 identifica expresamente a la Coordinación Nacional de Generación Termoeléctrica y Energías Renovables Variables y a la Coordinación Nacional de Energía Hidroeléctrica y Geotérmica. [F1 Tabla DICE/DEBE DECIR, segunda fila, fracciones I.I y I.II; F2 Artículo 15 publicado originalmente con elipsis I.I a I.VIII]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Estructura institucional",
+      "texto": "El artículo 15 identifica expresamente a la Coordinación Nacional de Generación Termoeléctrica y Energías Renovables Variables y a la Coordinación Nacional de Energía Hidroeléctrica y Geotérmica. [F1 Tabla DICE/DEBE DECIR, segunda fila, fracciones I.I y I.II; F2 Artículo 15 publicado originalmente con elipsis I.I a I.VIII]\n\nEl alcance declarado de la nota es indicar el cambio de denominación de dos coordinaciones, sin modificar otros pasajes. [F1 Párrafo introductorio y tabla de dos correcciones]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Vigencia",
+      "texto": "El alcance declarado de la nota es indicar el cambio de denominación de dos coordinaciones, sin modificar otros pasajes. [F1 Párrafo introductorio y tabla de dos correcciones]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Áreas jurídicas y de organización de CFE",
+      "accion": "Integrar la nota aclaratoria con la publicación del 9 de octubre al mantener versiones consolidadas del Estatuto.",
+      "tipo": "Recomendación",
+      "condicion": "Cuando se consulte o reproduzca el artículo 15 y el resolutivo de la reforma.",
+      "momento": "Desde la publicación de la nota.",
+      "evidencia": "Versión consolidada o control documental que enlace ambos actos.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Dirección de Generación y Productores Externos de CFE",
+      "accion": "Revisar que organigramas, manuales y referencias internas utilicen las dos denominaciones aclaradas.",
+      "tipo": "Verificación",
+      "condicion": "Si esos instrumentos reproducen el artículo 15.",
+      "momento": "En la siguiente actualización documental.",
+      "evidencia": "Documentos internos armonizados.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Nota Aclaratoria a las Modificaciones al Estatuto Orgánico de CFE",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5807980",
+      "localizador": "Encabezado institucional de la Comisión Federal de Electricidad; Firma del Prosecretario del Consejo de Administración; Tabla DICE/DEBE DECIR; Párrafo introductorio; Tabla DICE/DEBE DECIR, filas del resolutivo Único y artículo 15; Párrafo introductorio y tabla DICE/DEBE DECIR; Tabla DICE/DEBE DECIR, primera fila; Tabla DICE/DEBE DECIR, segunda fila, fracciones I.I y I.II; Párrafo introductorio y tabla de dos correcciones"
+    },
+    {
+      "id": "F2",
+      "titulo": "Modificaciones al Estatuto Orgánico de la Empresa Pública del Estado, Comisión Federal de Electricidad",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5800855",
+      "localizador": "Párrafo introductorio y resolutivo Único; Artículo 15 y resto del instrumento modificatorio; Transitorio PRIMERO, página 6; Resolutivo Único; Artículo 15 publicado originalmente con elipsis I.I a I.VIII"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-17.",
+    "10 de octubre de 2026 es fecha de vigencia del instrumento original, no vigencia autónoma de la nota aclaratoria.",
+    "DOC SIDOF y HTML DOF de F2 son representaciones distintas; preservar huellas separadas y discrepancia histórica.",
+    "La nota repara una omisión de publicación y permite leer de forma expresa la estructura interna de generación; no acredita por sí sola cambios adicionales de funciones, presupuesto u operación eléctrica.",
+    "Limitaciones de la fuente oficial · Incidencia histórica subsanada: el HTML anterior presentaba huella variable, pero la fuente material vigente DOC SIDOF fue recuperada y cotejada con SHA-256 coincidente por el servidor. (F2 · Antecedente HTML DOF 5800855 y DOC oficial SIDOF getDoc/5800855). Información no determinable: La representación HTML histórica tuvo huella binaria estable; no se afirma. Alcance sustentado: La fuente vigente F2 DOC tiene huella coincidente con los bytes recuperados y está acreditada. Restricción de aplicación: Preservar la incidencia y su materialidad original en dictámenes históricos; no sostener bloqueo documental actual por la representación sustituida.",
+    "Huella del expediente · 62747955db10c479840b17c818a707f93d5636596ee00c4458ee64b9833fbc3c"
+  ],
+  "pdf_oficial": null
+}
