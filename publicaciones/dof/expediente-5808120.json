@@ -1,0 +1,79 @@
+{
+  "codigo_dof": "5808120",
+  "fecha_dof": "2026-12-18",
+  "institucion": "SENER",
+  "titulo": "Geotermia: criterios vinculantes para permisos y concesiones",
+  "tema": "Regulación de geotermia y planeación energética",
+  "resumen": "SENER establece seis criterios para evaluar la alineación de proyectos geotérmicos con la planeación energética; establece umbrales diferenciados para usos diversos, exploración y concesiones.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5808120&fecha=18/12/2026",
+  "tipo": "Acuerdo con disposiciones administrativas de carácter general",
+  "contexto": "Se fundamenta en la Ley de Planeación y Transición Energética, Ley de Geotermia y sus reglamentos, según el considerando.",
+  "cambio": "Evaluación vinculante mediante seis criterios; prevalencia obligatoria para exploración y concesiones; incumplimiento impide otorgamiento.",
+  "alcance": "Aplica a solicitudes de permisos de exploración, usos diversos y concesiones en materia geotérmica; las presentadas anteriormente conservan régimen de admisión.",
+  "vigencia": "confirmada · 2026-12-19 · Día siguiente a publicación DOF 18/12/2026",
+  "actores": [
+    "Secretaría de Energía · Evaluación y resolución de solicitudes",
+    "Promoventes de proyectos geotérmicos · Solicitudes de permisos o concesiones"
+  ],
+  "analisis": [
+    {
+      "titulo": "Marco regulatorio y vigencia",
+      "texto": "SENER emite disposiciones generales para evaluar solicitudes de permisos y concesiones geotérmicas con criterios de planeación vinculante. [F1 artículo único y artículo 1]\n\nLos permisos para usos diversos requieren atender al menos uno de los criterios, según naturaleza, alcance y características del proyecto. [F1 artículo 5, fracción I]\n\nPermisos de exploración y concesiones requieren al menos dos criterios, obligatoriamente prevalencia. [F1 artículo 5, fracción II]\n\nSENER debe abstenerse de otorgar permiso o concesión si el proyecto no cumple con la planeación vinculante. [F1 artículo 5, párrafo final]\n\nLa evaluación no es un trámite independiente ni sustituye los demás requisitos legales; cumplirla no garantiza otorgamiento. [F1 artículo 6]\n\nEl acuerdo entra en vigor al día siguiente de su publicación el 18 de diciembre de 2026, es decir el 19 de diciembre de 2026. [F1 transitorio primero y encabezado DOF]\n\nLas solicitudes anteriores a la entrada en vigor se sustancian con la normativa vigente al momento de su admisión a trámite. [F1 transitorio segundo]\n\nSENER puede revisar y actualizar las disposiciones anualmente o cuando se actualicen instrumentos de planeación. [F1 artículo 7]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Planeación energética",
+      "texto": "Los instrumentos aplicables comprenden Estrategia, PLADESE, PLADESHi, PLATEASE y PROSENER. [F1 artículo 3]\n\nSeis criterios: soberanía y seguridad energéticas; satisfacción de demanda; transición y sostenibilidad; prevalencia; justicia energética; innovación y desarrollo tecnológico. [F1 artículo 4, fracciones I a VI]\n\nEl criterio de demanda regional de transmisión o gerencia de control regional corresponde a solicitudes de concesión; no establece por sí mismo reglas de despacho. [F1 artículo 4, fracción II]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Tramitación de proyectos",
+      "texto": "Los permisos para usos diversos requieren atender al menos uno de los criterios, según naturaleza, alcance y características del proyecto. [F1 artículo 5, fracción I]\n\nPermisos de exploración y concesiones requieren al menos dos criterios, obligatoriamente prevalencia. [F1 artículo 5, fracción II]\n\nLas solicitudes anteriores a la entrada en vigor se sustancian con la normativa vigente al momento de su admisión a trámite. [F1 transitorio segundo]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Evaluar los proyectos según criterios y umbrales correspondientes, y abstenerse de otorgar cuando no cumplan.",
+      "tipo": "Obligación",
+      "condicion": "Al resolver una solicitud sujeta al Acuerdo",
+      "momento": "Durante evaluación",
+      "evidencia": "Resolución y evaluación de criterios",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Promoventes de proyectos geotérmicos",
+      "accion": "Documentar la contribución del proyecto a los criterios aplicables y verificar el régimen transitorio.",
+      "tipo": "Recomendación",
+      "condicion": "Según clase y fecha de admisión de solicitud",
+      "momento": "Preparación y seguimiento del expediente",
+      "evidencia": "Memoria justificativa y acuse de admisión",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo por el que se emiten las disposiciones administrativas de carácter general para la planeación vinculante en la evaluación de solicitudes de permisos y concesiones en materia de geotermia.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808120",
+      "localizador": "Encabezado y firma del Acuerdo; artículos 1, 4 y 5; Considerandos; artículos 4-5; artículos 1, 5 y transitorio segundo; artículos 5-6; transitorio primero; artículo único y artículo 1; artículo 3; artículo 4, fracciones I a VI; artículo 5, fracción I; artículo 5, fracción II; artículo 5, párrafo final; artículo 6; transitorio primero y encabezado DOF; transitorio segundo; artículo 7; artículo 4, fracción II"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-19.",
+    "No se cotejaron de manera independiente los textos completos de los instrumentos de planeación mencionados; el alcance se limita a lo expresado en este Acuerdo.",
+    "La planeación vinculante se integra a la decisión de SENER sin constituir permiso adicional ni garantizar resolución favorable."
+  ],
+  "pdf_oficial": null
+}
