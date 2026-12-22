@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5808121&fecha=18/12/2026",
+      "institucion": "SENER",
+      "tema": "Presupuesto federal del Ramo 18 Energía, ejercicio 2027",
+      "codigo_dof": "5808121",
+      "resumen": "SENER publica el calendario de presupuesto autorizado para 2027 por unidad responsable, con total anual de 85,634,169,732 pesos.",
+      "fecha_dof": "2026-12-18",
+      "titulo": "Calendario mensual del presupuesto autorizado a SENER para 2027"
+    },
+    {
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5808120&fecha=18/12/2026",
       "institucion": "SENER",
       "tema": "Regulación de geotermia y planeación energética",

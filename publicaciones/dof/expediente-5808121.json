@@ -1,0 +1,64 @@
+{
+  "codigo_dof": "5808121",
+  "fecha_dof": "2026-12-18",
+  "institucion": "SENER",
+  "titulo": "Calendario mensual del presupuesto autorizado a SENER para 2027",
+  "tema": "Presupuesto federal del Ramo 18 Energía, ejercicio 2027",
+  "resumen": "SENER publica el calendario de presupuesto autorizado para 2027 por unidad responsable, con total anual de 85,634,169,732 pesos.",
+  "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5808121&fecha=18/12/2026",
+  "tipo": "Calendario presupuestario",
+  "contexto": "El calendario se comunica en seguimiento al Presupuesto de Egresos de la Federación 2027 y al oficio SHCP 411/UDPCSG/2026/31847.",
+  "cambio": "Da a conocer los importes mensuales y anuales por unidad responsable del Ramo 18, sin establecer por sí solo obras realizadas, pagos efectuados ni nuevas reglas de mercado.",
+  "alcance": "Comprende sector central, órganos administrativos desconcentrados y entidades paraestatales de la Secretaría de Energía.",
+  "vigencia": "no_aplica · Publicación de calendario correspondiente al ejercicio fiscal 2027; no contiene cláusula autónoma de entrada en vigor.",
+  "actores": [
+    "Secretaría de Energía · Unidades responsables del Ramo 18",
+    "Secretaría de Hacienda y Crédito Público · Comunicación presupuestaria citada"
+  ],
+  "analisis": [
+    {
+      "titulo": "Calendario y asignaciones presupuestarias",
+      "texto": "El calendario autorizado del Ramo 18 Energía para 2027 asciende a 85,634,169,732 pesos. [F1 página 1, fila TOTAL]\n\nEl sector central tiene 84,157,196,426 pesos y los órganos administrativos desconcentrados 718,647,204 pesos. [F1 páginas 1 y 3, filas Sector Central y Órganos Administrativos Desconcentrados]\n\nLa Subsecretaría de Hidrocarburos, clave 500, presenta 81,267,081,725 pesos; es una unidad responsable incluida en el sector central, no una partida adicional al total. [F1 página 2, clave 500]\n\nLa Subsecretaría de Electricidad, clave 300, registra 94,245,072 pesos. [F1 página 2, clave 300]\n\nLa Comisión Nacional de Energía, clave F00, registra 352,501,405 pesos. [F1 página 3, clave F00]\n\nEl documento contiene doce columnas de distribución mensual por unidad responsable y un total anual. [F1 páginas 1 a 3, encabezados y tablas]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Fundamento y alcance jurídico",
+      "texto": "El fundamento cita artículo 23 párrafo cuarto de la LFPRH y artículo 22 fracción IX inciso b de su Reglamento; menciona oficio SHCP 411/UDPCSG/2026/31847. [F1 página 1, párrafo inicial]\n\nEl instrumento está fechado y firmado el 11 de diciembre de 2026 por el titular de la Unidad de Administración y Finanzas José María Castañeda Lozano. [F1 página 3, cierre y firma]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Secretaría de Energía",
+      "accion": "Cotejar programación anual y mensual por unidad responsable con la versión oficial íntegra.",
+      "tipo": "Verificación",
+      "condicion": "Antes de utilizar cifras para reportes o seguimiento presupuestario.",
+      "momento": "Ejercicio fiscal 2027",
+      "evidencia": "Calendario oficial y registros presupuestarios correspondientes",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Calendario de presupuesto autorizado a la Secretaría de Energía para el ejercicio fiscal 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808121",
+      "localizador": "página 1, encabezado y sello; página 1, encabezado y fila TOTAL; página 1, exposición inicial; páginas 1 a 3, tablas; páginas 1 a 3, agrupaciones; páginas 1 a 3, título y tablas; página 1, título y encabezado; página 1, fila TOTAL; páginas 1 y 3, filas Sector Central y Órganos Administrativos Desconcentrados; página 2, clave 500; página 2, clave 300; página 3, clave F00; páginas 1 a 3, encabezados y tablas; página 1, párrafo inicial; página 3, cierre y firma"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-12-18. El expediente no incorpora información posterior a ese día.",
+    "No se cotejó independientemente el oficio SHCP ni el PEF 2027; no se atribuyen efectos distintos a los expresos en el calendario.",
+    "Los renglones de las tablas no deben sumarse indistintamente porque incluyen subtotales jerárquicos.",
+    "El HTML oficial y los dos PDF son representaciones con huellas propias. El cotejo independiente confirmó los 69 renglones y los 897 importes por PDF, con cero discrepancias. La verificación editorial formal corresponde a REC-10.2.",
+    "El calendario es un instrumento de programación presupuestaria; sus cifras son asignaciones autorizadas, no evidencia de ejercicio del gasto ni ejecución de proyectos.",
+    "Huella del expediente · 4e066637b0175b06ade0ecb5f741d899b5c1c46879ddc0298d910c99c3614567"
+  ],
+  "pdf_oficial": null
+}
