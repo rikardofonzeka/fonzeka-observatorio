@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      codigo_retiro:
+        description: Código DOF de un retiro autorizado en la Mesa
+        required: false
+        type: string
   schedule:
     - cron: '2-57/5 * * * *'
 permissions:
@@ -14,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   monitor:
-    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, '[solo-visor] ')
+    if: (inputs.codigo_retiro == '') && (github.event_name != 'push' || !startsWith(github.event.head_commit.message, '[solo-visor] '))
     runs-on: ubuntu-latest
     env:
       MESA_TOKEN: ${{ secrets.FONZEKA_MESA_SERVICE_TOKEN }}
@@ -55,6 +60,7 @@ jobs:
           MESA_TOKEN: ${{ secrets.FONZEKA_MESA_SERVICE_TOKEN }}
           MESA_ORIGIN: https://fonzeka-mesa-privada.rikardo-fonzeka.chatgpt.site
           EVENTO: ${{ github.event_name }}
+          RETIRO_CODIGO: ${{ inputs.codigo_retiro }}
           SOLO_VISOR: ${{ github.event_name == 'push' && startsWith(github.event.head_commit.message, '[solo-visor] ') }}
         run: |
           if [[ "$SOLO_VISOR" == true ]]; then
@@ -67,12 +73,28 @@ jobs:
             exit 0
           fi
           publicar=false
-          if [[ "$EVENTO" != schedule ]]; then publicar=true; fi
+          if [[ "$EVENTO" != schedule && -z "$RETIRO_CODIGO" ]]; then publicar=true; fi
+          ruta=/api/publication/historical
+          if [[ -n "$RETIRO_CODIGO" ]]; then
+            if [[ ! "$RETIRO_CODIGO" =~ ^[0-9]{7}$ || -z "$MESA_TOKEN" ]]; then
+              echo '::error::El retiro exige un código DOF y acceso de servicio a la Mesa.'
+              exit 1
+            fi
+            curl -fsS --max-time 20 'https://rikardofonzeka.github.io/fonzeka-observatorio/publicaciones/dof/catalogo.json' -o "$RUNNER_TEMP/catalogo-live.json"
+            if ! cmp -s publicaciones/dof/catalogo.json "$RUNNER_TEMP/catalogo-live.json"; then
+              echo '::error::El retiro se detiene porque el catálogo del repositorio difiere del público.'
+              exit 1
+            fi
+            ruta="$ruta?operacion=retirar&codigo=$RETIRO_CODIGO"
+          fi
           if [[ -n "$MESA_TOKEN" ]]; then
             curl --fail --silent --show-error --max-time 180 \
               -H "OAI-Sites-Authorization: Bearer $MESA_TOKEN" \
               -H "X-Fonzeka-Publisher-Key: $MESA_TOKEN" \
-              "$MESA_ORIGIN/api/publication/historical" -o "$RUNNER_TEMP/historicos.json"
+              "$MESA_ORIGIN$ruta" -o "$RUNNER_TEMP/historicos.json"
+            if [[ -n "$RETIRO_CODIGO" ]]; then
+              python -c 'import json, sys; q=json.load(open(sys.argv[1], encoding="utf-8")); sys.exit(0 if q.get("items")==[] and q.get("blocked")==[] and [r["codigo_dof"] for r in q.get("retiros", [])]==[sys.argv[2]] else "La Mesa no confirmó un único retiro para el código solicitado.")' "$RUNNER_TEMP/historicos.json" "$RETIRO_CODIGO"
+            fi
             python scripts/integrar_historicos.py "$RUNNER_TEMP/historicos.json"
             git add publicaciones/dof/
             if ! git diff --cached --quiet; then
@@ -80,9 +102,9 @@ jobs:
               git push origin HEAD:main
               publicar=true
             fi
-            if [[ "$publicar" == false ]] && ! curl -fsS --max-time 20 'https://rikardofonzeka.github.io/fonzeka-observatorio/publicaciones/dof/catalogo.json' -o "$RUNNER_TEMP/catalogo-live.json"; then
+            if [[ "$publicar" == false && -z "$RETIRO_CODIGO" ]] && ! curl -fsS --max-time 20 'https://rikardofonzeka.github.io/fonzeka-observatorio/publicaciones/dof/catalogo.json' -o "$RUNNER_TEMP/catalogo-live.json"; then
               publicar=true
-            elif [[ "$publicar" == false ]] && ! cmp -s publicaciones/dof/catalogo.json "$RUNNER_TEMP/catalogo-live.json"; then
+            elif [[ "$publicar" == false && -z "$RETIRO_CODIGO" ]] && ! cmp -s publicaciones/dof/catalogo.json "$RUNNER_TEMP/catalogo-live.json"; then
               publicar=true
             fi
           fi
