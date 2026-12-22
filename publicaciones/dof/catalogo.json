@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://sidof.segob.gob.mx/notas/5808376",
+      "institucion": "CENAGAS",
+      "resumen": "CENAGAS determinó para 2027 los días en que sus unidades administrativas suspenderán labores, precisó que esos días serán inhábiles y no correrán plazos legales, informó dos periodos vacacionales y ordenó mantener el personal necesario para no afectar los servicios sustantivos de transporte de gas natural.",
+      "tema": "Calendario institucional 2027 y continuidad de los servicios de transporte de gas natural",
+      "titulo": "CENAGAS fija los días de suspensión de labores y periodos vacacionales para 2027",
+      "codigo_dof": "5808376",
+      "fecha_dof": "2026-12-22"
+    },
+    {
       "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5808121&fecha=18/12/2026",
       "institucion": "SENER",
       "tema": "Presupuesto federal del Ramo 18 Energía, ejercicio 2027",

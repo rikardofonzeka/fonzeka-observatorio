@@ -1,0 +1,86 @@
+{
+  "codigo_dof": "5808376",
+  "fecha_dof": "2026-12-22",
+  "institucion": "CENAGAS",
+  "titulo": "CENAGAS fija los días de suspensión de labores y periodos vacacionales para 2027",
+  "tema": "Calendario institucional 2027 y continuidad de los servicios de transporte de gas natural",
+  "resumen": "CENAGAS determinó para 2027 los días en que sus unidades administrativas suspenderán labores, precisó que esos días serán inhábiles y no correrán plazos legales, informó dos periodos vacacionales y ordenó mantener el personal necesario para no afectar los servicios sustantivos de transporte de gas natural.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5808376",
+  "tipo": "Acuerdo administrativo",
+  "contexto": "El Acuerdo se apoya, entre otras disposiciones, en el artículo 28 de la Ley Federal de Procedimiento Administrativo para hacer públicos los días de suspensión de labores y en el régimen laboral aplicable al organismo.",
+  "cambio": "Además de sábados y domingos, el numeral PRIMERO enumera las suspensiones de 2027; el numeral TERCERO les atribuye carácter inhábil para todos los efectos legales y dispone que no corran los plazos aplicables.",
+  "alcance": "La regla alcanza a las unidades administrativas de CENAGAS y al cómputo de plazos en los actos y procedimientos bajo su competencia. No interrumpe los aspectos sustantivos de los servicios de transporte, para los cuales debe conservarse el personal necesario.",
+  "vigencia": "prevista · 2026-12-23 · El transitorio único fija la entrada en vigor al día siguiente de la publicación (22 de diciembre de 2026); a la fecha de corte, su entrada en vigor está prevista para el 23 de diciembre de 2026.",
+  "actores": [
+    "Unidades administrativas del Centro Nacional de Control del Gas Natural · Aplican el calendario de suspensión de labores y los efectos sobre plazos.",
+    "Personas y organizaciones con actos o procedimientos ante CENAGAS · Resultan afectadas por el cómputo de plazos en los días declarados inhábiles.",
+    "Personal operativo necesario de CENAGAS · Debe mantenerse en labores para no afectar los servicios sustantivos señalados."
+  ],
+  "analisis": [
+    {
+      "titulo": "Efectos jurídicos y cómputo de plazos",
+      "texto": "CENAGAS determinó que sus unidades administrativas suspenderán labores durante 2027, además de sábados y domingos, los días enumerados en el numeral PRIMERO. [F1 PRIMERO]\n\nLos días del numeral PRIMERO son inhábiles para todos los efectos legales y en ellos no corren los plazos aplicables. [F1 TERCERO]\n\nA la fecha de corte del 22 de diciembre de 2026, la entrada en vigor del Acuerdo está prevista para el 23 de diciembre de 2026 conforme al transitorio único. [F1 TRANSITORIO ÚNICO; publicación DOF 22/12/2026]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Organización institucional y continuidad operativa",
+      "texto": "El primer periodo vacacional será del 19 al 30 de julio de 2027 y el segundo del 22 de diciembre de 2027 al 4 de enero de 2028. [F1 SEGUNDO]\n\nCENAGAS debe mantener el personal necesario para no afectar los aspectos sustantivos de los servicios de transporte en los sistemas expresamente indicados. [F1 CUARTO]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Unidades administrativas del Centro Nacional de Control del Gas Natural",
+      "accion": "Aplicar el calendario publicado al cómputo de plazos administrativos.",
+      "tipo": "Obligación",
+      "condicion": "Cuando el plazo comprenda uno de los días del numeral PRIMERO.",
+      "momento": "Durante 2027.",
+      "evidencia": "Constancia de cómputo que excluya los días inhábiles aplicables.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Personas y organizaciones con actos o procedimientos ante CENAGAS",
+      "accion": "Verificar el calendario de CENAGAS antes de calcular vencimientos de trámites o procedimientos.",
+      "tipo": "Recomendación",
+      "condicion": "Cuando exista un asunto sujeto a plazo ante CENAGAS.",
+      "momento": "Antes de presentar o atender actuaciones durante 2027.",
+      "evidencia": "Cálculo documentado del plazo con referencia al Acuerdo.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Unidades administrativas del Centro Nacional de Control del Gas Natural",
+      "accion": "Disponer el personal necesario para preservar los servicios sustantivos de transporte indicados.",
+      "tipo": "Obligación",
+      "condicion": "Durante las suspensiones de labores.",
+      "momento": "En cada día de suspensión aplicable.",
+      "evidencia": "Programación institucional de continuidad operativa.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo por el que se determinan los días de suspensión de labores de las unidades administrativas del Centro Nacional de Control del Gas Natural para el año 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808376",
+      "localizador": "Encabezado, fundamento inicial y firma: Director General del Centro Nacional de Control del Gas Natural; Numerales PRIMERO a CUARTO; Fundamento inicial y apartados primero a cuarto de CONSIDERANDO; Numerales PRIMERO y TERCERO; Numerales PRIMERO, TERCERO y CUARTO; Numerales TERCERO y CUARTO; TRANSITORIO ÚNICO; PRIMERO; TERCERO; SEGUNDO; CUARTO; TRANSITORIO ÚNICO; publicación DOF 22/12/2026"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-22.",
+    "El expediente se limita al calendario y efectos expresamente publicados; no reconstruye calendarios internos de guardias ni procedimientos particulares.",
+    "Los periodos vacacionales se informan en el numeral SEGUNDO, pero el efecto de inhabilidad y suspensión de plazos se atribuye expresamente a los días del numeral PRIMERO.",
+    "Las áreas de CENAGAS y quienes tramiten asuntos ante el organismo deben considerar el calendario al calcular plazos de 2027, mientras la administración debe preservar la continuidad operativa indicada expresamente en el Acuerdo.",
+    "Huella del expediente · 5db4a74b6e8c62a7ac14ebfca8ae8288127ea028032b6a12c517743cd30772ea"
+  ],
+  "pdf_oficial": null
+}
