@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "institucion": "CFE",
+      "titulo": "CFE corrige la referencia a su Estatuto Orgánico en la publicación de tarifas finales de noviembre de 2026",
+      "fecha_dof": "2026-12-22",
+      "resumen": "La Nota Aclaratoria sustituye en el párrafo introductorio de la publicación tarifaria la referencia al artículo 26 del Estatuto Orgánico de CFE por el artículo 26 Ter, manteniendo la fracción XXIII y el resto del texto.",
+      "codigo_dof": "5808387",
+      "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5808387",
+      "tema": "Fundamento orgánico de la publicación de tarifas finales del Suministro Básico de noviembre de 2026"
+    },
+    {
       "url_oficial": "https://sidof.segob.gob.mx/notas/5808376",
       "institucion": "CENAGAS",
       "resumen": "CENAGAS determinó para 2027 los días en que sus unidades administrativas suspenderán labores, precisó que esos días serán inhábiles y no correrán plazos legales, informó dos periodos vacacionales y ordenó mantener el personal necesario para no afectar los servicios sustantivos de transporte de gas natural.",

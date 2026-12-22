@@ -1,0 +1,85 @@
+{
+  "codigo_dof": "5808387",
+  "fecha_dof": "2026-12-22",
+  "institucion": "CFE",
+  "titulo": "CFE corrige la referencia a su Estatuto Orgánico en la publicación de tarifas finales de noviembre de 2026",
+  "tema": "Fundamento orgánico de la publicación de tarifas finales del Suministro Básico de noviembre de 2026",
+  "resumen": "La Nota Aclaratoria sustituye en el párrafo introductorio de la publicación tarifaria la referencia al artículo 26 del Estatuto Orgánico de CFE por el artículo 26 Ter, manteniendo la fracción XXIII y el resto del texto.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/docFuente/5808387",
+  "tipo": "Nota aclaratoria",
+  "contexto": "La publicación original del 30 de noviembre de 2026 reprodujo el oficio F00.06.UE/2861/2026 y sus Anexos I y II sobre tarifas finales del Suministro Básico aplicables desde el 1 de noviembre de 2026.",
+  "cambio": "Donde el original decía «artículo 23, fracción VIII y 26, fracción XXIII del Estatuto Orgánico», la nota dispone que debe decir «artículo 23, fracción VIII y 26 Ter, fracción XXIII del Estatuto Orgánico».",
+  "alcance": "La corrección se limita al fundamento orgánico citado en la introducción. La nota no incorpora nuevos cuadros tarifarios ni sustituye el oficio o los Anexos I y II del original, por lo que no acredita cambios en importes, categorías, unidades o periodo de aplicación.",
+  "vigencia": "no_aplica · La Nota Aclaratoria no contiene cláusula de entrada en vigor ni modifica el periodo tarifario; corrige el texto de la publicación antecedente.",
+  "actores": [
+    "Comisión Federal de Electricidad · Emite la Nota Aclaratoria y conserva la publicación tarifaria antecedente.",
+    "Áreas jurídicas, comerciales y documentales de CFE · Deben usar la referencia orgánica corregida en la trazabilidad del instrumento.",
+    "Personas usuarias del Suministro Básico · El expediente no identifica un cambio de tarifas o periodo atribuible a esta nota."
+  ],
+  "analisis": [
+    {
+      "titulo": "Corrección jurídica y trazabilidad documental",
+      "texto": "La Nota Aclaratoria cambia la referencia «26, fracción XXIII» por «26 Ter, fracción XXIII» del Estatuto Orgánico de CFE. [F1 Apartados Dice y Debe decir]\n\nLa publicación original del 30 de noviembre de 2026 citó el artículo 26, fracción XXIII, en su párrafo introductorio. [F2 Párrafo introductorio]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Impacto tarifario",
+      "texto": "La Nota Aclaratoria no contiene nuevos cuadros, importes, categorías, unidades ni periodos tarifarios; su texto se limita a la referencia orgánica indicada. [F1 Texto íntegro; F2 Oficio y Anexos I y II íntegros]\n\nEl oficio antecedente mantiene las tarifas desde el 1 de noviembre de 2026 y hasta que sean modificadas o sustituidas; la nota no altera esa regla. [F2 Oficio F00.06.UE/2861/2026, párrafo que inicia «En virtud de lo anterior»; F1 Texto íntegro]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Áreas jurídicas, comerciales y documentales de CFE",
+      "accion": "Actualizar la referencia documental para citar el artículo 26 Ter, fracción XXIII, del Estatuto Orgánico.",
+      "tipo": "Verificación",
+      "condicion": "Cuando se registre, cite o revise la publicación tarifaria antecedente.",
+      "momento": "Desde la publicación de la Nota Aclaratoria.",
+      "evidencia": "Registro o cita que reproduzca el texto del apartado «Debe decir».",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Áreas jurídicas, comerciales y documentales de CFE",
+      "accion": "Conservar separados el ajuste documental y cualquier eventual modificación tarifaria.",
+      "tipo": "Recomendación",
+      "condicion": "Al comunicar o analizar los efectos de la Nota Aclaratoria.",
+      "momento": "En toda revisión posterior del instrumento.",
+      "evidencia": "Nota de trazabilidad que remita al código 5808387 y mantenga los Anexos I y II del código 5805862.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Nota Aclaratoria a las tarifas finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de suministradora de Servicios Básicos a sus usuarios, a partir del 1 de noviembre de 2026",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808387",
+      "localizador": "Sello institucional, encabezado y firma del Director de Política Comercial; Apartados Dice y Debe decir; Texto íntegro de la Nota Aclaratoria; Debe decir; Texto íntegro; ausencia de transitorios; Texto íntegro"
+    },
+    {
+      "id": "F2",
+      "titulo": "Tarifas Finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de Suministradora de Servicios Básicos a sus usuarios, a partir del 1 de noviembre de 2026",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5805862",
+      "localizador": "Párrafo introductorio; oficio F00.06.UE/2861/2026; Anexos I y II; Párrafo introductorio de la publicación original; Oficio F00.06.UE/2861/2026 y Anexos I y II íntegros; Párrafo introductorio y Anexo II; Oficio F00.06.UE/2861/2026: aplicación desde el 1 de noviembre de 2026 hasta modificación o sustitución; Párrafo introductorio; Oficio y Anexos I y II íntegros; Oficio F00.06.UE/2861/2026, párrafo que inicia «En virtud de lo anterior»"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-22.",
+    "La Nota Aclaratoria no reproduce ni sustituye los cuadros tarifarios; la comprobación de ausencia de cambios económicos se limita al alcance expreso de la corrección y al cotejo del original íntegro con sus anexos.",
+    "No se emite interpretación vinculante sobre la competencia orgánica; se documenta exclusivamente la referencia que CFE ordenó corregir.",
+    "Los registros jurídicos y editoriales deben referir el artículo 26 Ter, fracción XXIII, sin interpretar la Nota Aclaratoria como una actualización de las tarifas finales publicadas.",
+    "Huella del expediente · 0bff74f992d1ad44fbc18e6c4977b23a542550254d34297e2cc2cc817bcaeded"
+  ],
+  "pdf_oficial": null
+}
