@@ -1,0 +1,57 @@
+{
+  "codigo_dof": "5808224",
+  "fecha_dof": "2026-12-18",
+  "institucion": "SENER",
+  "titulo": "CNE establece días inhábiles de 2026 y 2027 con excepciones para trámites energéticos",
+  "tema": "Plazos y procedimientos administrativos ante CNE",
+  "resumen": "La CNE establece días inhábiles 2026-2027 y cinco excepciones relevantes; no hay suspensión universal de plazos.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5808224",
+  "tipo": "Acuerdo",
+  "contexto": "Acuerdo aprobado por el Comité Técnico CT/23.SO/66-2026 en sesión del 15 de diciembre de 2026, al amparo de la LFPA.",
+  "cambio": "Fija calendario y suspensión de términos administrativos con excepciones expresas.",
+  "alcance": "Actuaciones, notificaciones, requerimientos y procedimientos ante CNE, excepto materias expresamente identificadas.",
+  "vigencia": "confirmada · 2026-12-18 · Publicación en DOF",
+  "actores": [
+    "Comisión Nacional de Energía · Procedimientos de su competencia",
+    "Permisionarios y promoventes · Trámites y obligaciones aplicables"
+  ],
+  "analisis": [
+    {
+      "titulo": "Calendario de plazos y excepciones",
+      "texto": "Calendario inhábil 23 de diciembre de 2026 a 4 de enero de 2027. [F1 PRIMERO]\n\nDías inhábiles 2027: sábados, domingos; 1 febrero; 15, 25 y 26 marzo; 5 mayo; 16 septiembre; 2 y 15 noviembre. [F1 PRIMERO I-V]\n\nSuspensión del cómputo de plazos y términos procesales ante la CNE. [F1 SEGUNDO]\n\nExcepción para adquisiciones, arrendamientos, servicios y cierre presupuestario 2026. [F1 TERCERO I]\n\nExcepción para recepción de cumplimiento de obligaciones de permisionarios vigentes. [F1 TERCERO II]\n\nExcepción para autoconsumo eléctrico, convocatorias estratégicas SENER y migración de permisos LSPEE. [F1 TERCERO III]\n\nExcepción para determinación de tarifas, precios y contraprestaciones. [F1 TERCERO IV]\n\nExcepción para proyectos estratégicos y de infraestructura determinados por SENER. [F1 TERCERO V]\n\nCNE puede habilitar días y horas inhábiles conforme a LFPA artículo 28. [F1 TERCERO párrafo final]\n\nEntra en vigor el 18 de diciembre de 2026, día de publicación. [F1 TRANSITORIO ÚNICO]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Permisionarios y promoventes",
+      "accion": "Revisar las excepciones aplicables antes de calcular plazos.",
+      "tipo": "Recomendación",
+      "condicion": "Trámites ante CNE",
+      "momento": "Antes del vencimiento",
+      "evidencia": "TERCERO y expediente administrativo",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Acuerdo CNE días inhábiles DOF 5808224",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808224",
+      "localizador": "página 1 sello y página 2 firma; PRIMERO-TERCERO; CONSIDERANDOS; SEGUNDO-TERCERO; TRANSITORIO ÚNICO; PRIMERO; PRIMERO I-V; SEGUNDO; TERCERO I; TERCERO II; TERCERO III; TERCERO IV; TERCERO V; TERCERO párrafo final"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-19.",
+    "Cotejo de contenido con las páginas 52 y 53 de la edición vespertina. La fuente primaria para integridad binaria es el HTML documental oficial de SIDOF.",
+    "No calcular vencimientos particulares sin conocer procedimiento y excepciones.",
+    "Antes de calcular vencimientos debe verificarse si el procedimiento está exceptuado y si existe habilitación de días.",
+    "Limitaciones de la fuente oficial · El acuerdo fija días y excepciones generales, pero por sí mismo no permite establecer un vencimiento individual ni acredita la habilitación efectiva de una diligencia concreta. (F1 · Artículos Primero, Segundo y Tercero, fracciones I a V y párrafo final, y Transitorio Único). Información no determinable: Un vencimiento individual o el encuadre de un proyecto específico sin determinar sus antecedentes y actuaciones aplicables. Alcance sustentado: El texto permite identificar días, suspensión general, excepciones y la fecha de vigencia del acuerdo. Restricción de aplicación: Para aplicar el calendario se debe identificar el procedimiento, su excepción y cualquier habilitación específica antes de calcular el plazo.",
+    "Huella del expediente · 8e4eda7c12080619217d2f395337d7c51c18ec85a66404d55addda1dff8506c0"
+  ],
+  "pdf_oficial": null
+}
