@@ -1,0 +1,108 @@
+{
+  "codigo_dof": "5784039",
+  "fecha_dof": "2026-04-03",
+  "institucion": "CFE",
+  "titulo": "CNE notifica tarifas finales del suministro básico aplicables en marzo de 2026",
+  "tema": "Tarifas de suministro básico marzo 2026",
+  "resumen": "CFE reproduce el oficio CNE F00.06.UE/449/2026, con su fundamento y las tarifas de marzo por categoría y división.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5784039",
+  "tipo": "Oficio tarifario con anexos",
+  "contexto": "El acuerdo CT/11.SE/8-2025 y las tarifas reguladas de 2026 sustentan el cálculo.",
+  "cambio": "CNE notifica cuadros de marzo y factor de ajuste de generación de 0.06%, acreditando 1,198.52 millones de pesos del diferencial.",
+  "alcance": "CFE como suministradora básica y sus usuarios, por división y categoría; tarifas máximas y descuentos condicionados.",
+  "vigencia": "confirmada · 2026-03-01 · Desde el 1 de marzo hasta modificación o sustitución.",
+  "actores": [
+    "CFE Suministradora de Servicios Básicos · Aplicación y publicidad",
+    "Comisión Nacional de Energía · Determinación y supervisión",
+    "Usuarios de suministro básico · División y categoría"
+  ],
+  "analisis": [
+    {
+      "titulo": "Vigencia y publicidad",
+      "texto": "La CNE notificó mediante oficio F00.06.UE/449/2026 las tarifas aplicables desde el 1 de marzo de 2026 hasta modificación o sustitución. [F1 Oficio p.1]\n\nCFE debe publicar tarifas en su web dentro de dos días hábiles desde la notificación. [F1 Oficio fracción I p.1]\n\nCFE debe publicar oficio y anexos en DOF dentro de veinte días hábiles posteriores al 1 de marzo, sin condicionar la aplicación. [F1 Oficio fracción II p.1]\n\nCFE debe informar por escrito a CNE dentro de cinco días hábiles después de publicación DOF. [F1 Oficio fracción III p.2]\n\nEl texto publicado no incorpora el acuse con fecha de notificación efectiva del oficio de marzo, constancia fechada de publicación web ni el informe escrito a CNE; no acredita cumplimiento o incumplimiento de esas actuaciones al corte del 3 de abril de 2026. [F1 Oficio F00.06.UE/449/2026, numerales I–III, cuerpo y Anexo I]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Determinación económica",
+      "texto": "Las tarifas son máximas y los descuentos requieren criterios CNE validados por SENER. [F1 Oficio p.2 y Anexo I XI-XII p.3]\n\nEl ajuste de cargos de generación es 0.06% respecto a febrero; no representa incremento uniforme de factura. [F1 Anexo I XX p.4]\n\nSe acreditan 1,198,520,000 pesos del diferencial de costos de generación para marzo. [F1 Anexo I XIX p.4]\n\nEl antecedente de cálculo es acuerdo CT/11.SE/8-2025 y oficio 248/2026 para febrero. [F1 Anexo I XIII-XVI pp.3-4]\n\nSENER emitió opinión favorable 300.045/2026 el 26 de febrero. [F1 Anexo I XXII p.4]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Cuadros territoriales",
+      "texto": "Cuadros por divisiones y categorías expresan cargos en $/mes, $/kWh y $/kW. [F1 Cuadros pp.4-17]\n\nComo ejemplos del cuadro de marzo, la representación PDF muestra para DB1, DB2 y PDBT el cargo mensual de operación SSB de 41.49 pesos en Baja California y 50.20 pesos en Golfo Norte; no certifica todas las celdas para facturación. [F1 Anexo tarifario, divisiones Baja California y Golfo Norte, DB1, DB2 y PDBT, columna Operación SSB, renglón $/mes; contraste PDF nota pp.4 y 10, edición DOF pp.125 y 132]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "CFE Suministradora de Servicios Básicos",
+      "accion": "Publicar tarifas en web",
+      "tipo": "Obligación",
+      "condicion": "Notificación",
+      "momento": "Dos días hábiles",
+      "evidencia": "Oficio I",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE Suministradora de Servicios Básicos",
+      "accion": "Publicar oficio y anexos en DOF",
+      "tipo": "Obligación",
+      "condicion": "Desde 1 marzo",
+      "momento": "Veinte días hábiles",
+      "evidencia": "Oficio II",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE Suministradora de Servicios Básicos",
+      "accion": "Informar a CNE publicación DOF",
+      "tipo": "Obligación",
+      "condicion": "Publicación",
+      "momento": "Cinco días hábiles",
+      "evidencia": "Oficio III",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE Suministradora de Servicios Básicos",
+      "accion": "Comprobar división, categoría y unidad antes de calcular",
+      "tipo": "Recomendación",
+      "condicion": "Estimación individual",
+      "momento": "Aplicación marzo",
+      "evidencia": "Cuadros pp.4-17",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "SIDOF nota 5784039, oficio CNE y cuadros tarifarios",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5784039",
+      "localizador": "Encabezado y oficio pp.1-2; Oficio pp.1-2 y cuadros pp.4-17; Anexo I XIII-XVI pp.3-4; Anexo I XIX-XX y cuadros pp.4-17; Oficio p.2 y cuadros pp.4-17; Oficio II p.1 y Anexo I XX p.4; Oficio p.1; Anexo I XIII-XV pp.3-4; Oficio fracción I p.1; Oficio fracción II p.1; Oficio fracción III p.2; Oficio p.2 y Anexo I XI-XII p.3; Anexo I XX p.4; Anexo I XIX p.4; Cuadros pp.4-17; Anexo tarifario, divisiones Baja California y Golfo Norte, DB1, DB2 y PDBT, columna Operación SSB, renglón $/mes; contraste PDF nota pp.4 y 10, edición DOF pp.125 y 132; Oficio F00.06.UE/449/2026, numerales I–III, cuerpo y Anexo I; Anexo I XXII p.4"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-03. El expediente no incorpora información posterior a ese día.",
+    "La fuente F1 fue cotejada por servidor el 23-12-2026: HTTP 200, 2,319,901 bytes, SHA-256 coincidente con la versión vigente. La edición oficial DOF 03-04-2026 matutina (https://sidof.segob.gob.mx/notas/getNewsletter/03-04-2026/Matutina/326465#page=121) y el PDF aportado de 17 páginas corroboran la identidad y las afirmaciones seleccionadas; sus huellas de representación son distintas.",
+    "La síntesis describe el instrumento y su estructura tarifaria; no certifica todas las celdas ni constituye cálculo o liquidación individual.",
+    "El documento no contiene acuse de notificación efectiva, constancia fechada de publicación web ni informe escrito posterior a CNE. No se concluye cumplimiento ni incumplimiento al corte.",
+    "El oficio denomina Anexo II a los cuadros reproducidos bajo el encabezado Anexo Único.",
+    "No se incorporan hechos posteriores al corte.",
+    "El oficio establece la aplicación desde el 1 de marzo de 2026 hasta modificación o sustitución; el ajuste de generación no equivale a un incremento uniforme de la factura. No se certifica el cumplimiento de obligaciones de publicidad o informe.",
+    "Limitaciones de la fuente oficial · Falta de constancias externas de ejecución de obligaciones de publicidad e informe (F1 · Oficio F00.06.UE/449/2026, numerales I–III). Información no determinable: Cumplimiento de publicidad web o informe, fecha efectiva de notificación y cumplimiento de plazos. Alcance sustentado: El instrumento identifica obligaciones, condiciones y plazos expresos; fecha oficial de publicación y aplicación establecida. Restricción de aplicación: No se computan vencimientos ni se atribuye cumplimiento o incumplimiento.",
+    "Huella del expediente · 37bed6f633d1994cf65e47ace3f3197d68b2f042d9eef59a67851cff828f8e34"
+  ],
+  "pdf_oficial": null
+}
