@@ -1,0 +1,93 @@
+{
+  "codigo_dof": "5783849",
+  "fecha_dof": "2026-04-01",
+  "institucion": "SENER",
+  "titulo": "Programa Institucional ININ 2026-2030: investigación nuclear y aplicaciones pacíficas",
+  "tema": "Planeación de investigación nuclear 2026-2030",
+  "resumen": "Aviso de difusión de un programa institucional con tres objetivos, tres estrategias, 22 líneas de acción y cuatro indicadores; constituye planeación y no autorización de obras.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5783849",
+  "tipo": "Aviso",
+  "contexto": "Aprobación del Consejo Directivo del ININ el 16 de enero de 2026.",
+  "cambio": "Difusión del Programa Institucional ININ 2026-2030.",
+  "alcance": "Planeación institucional con acciones de investigación, salud, ambiente y personal.",
+  "vigencia": "no_aplica · Aviso informativo de difusión de un programa institucional con horizonte 2026-2030, aprobado y emitido el 16 de enero de 2026; el aviso no establece entrada en vigor jurídica autónoma ni fecha de ejecución efectiva.",
+  "actores": [
+    "Instituto Nacional de Investigaciones Nucleares · Único participante ejecutor.",
+    "Secretaría de Energía · Coordinadora sectorial."
+  ],
+  "analisis": [
+    {
+      "titulo": "Planeación",
+      "texto": "Tres objetivos: investigación energética, aplicaciones nucleares en salud y ambiente, formación de talento. [F2 p.42]\n\nDiez líneas de acción de investigación energética en estrategia 1.1. [F2 pp.52-53]\n\nOcho líneas de acción en salud, ambiente y seguridad radiológica en estrategia 2.1. [F2 p.54]\n\nIndicador 1.1 tiene fórmula multiplicada por 100, pero línea base 0.27 (9/33) y meta 0.34 (12/35): discrepancia de escala. [F2 pp.59-60]\n\nIndicador 1.2: línea base 1.23 (95/77) y meta 2030 1.23. [F2 pp.61-62]\n\nIndicador 2.1: línea base dos patentes y meta anual una patente. [F2 pp.63-64]\n\nIndicador 3.1: línea base y meta anual 100 estudiantes. [F2 pp.65-66]\n\nMenciones prospectivas de SMR, microreactores y horizonte 2038 no son autorizaciones de obra. [F2 pp.43-44]",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Regulación",
+      "texto": "Aviso del 1 de abril de 2026 publica las ligas al Programa ININ aprobado el 16 de enero por CDININ/1.RO/4-2026. [F1 aviso completo]\n\nMenciones prospectivas de SMR, microreactores y horizonte 2038 no son autorizaciones de obra. [F2 pp.43-44]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Gobernanza",
+      "texto": "Cuatro líneas de acción de formación y renovación de personal en estrategia 3.1. [F2 p.56]\n\nPrograma sujeto a presupuesto autorizado; único participante ININ. [F2 pp.5 y 67]",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Instituto Nacional de Investigaciones Nucleares",
+      "accion": "Dar seguimiento a metas anuales.",
+      "tipo": "Recomendación",
+      "condicion": "Sujeto a presupuesto.",
+      "momento": "2026-2030",
+      "evidencia": "F2 pp.59-66",
+      "fuentes": [
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Instituto Nacional de Investigaciones Nucleares",
+      "accion": "Aclarar escala del indicador 1.1.",
+      "tipo": "Verificación",
+      "condicion": "Antes de interpretarlo como porcentaje.",
+      "momento": "Seguimiento institucional",
+      "evidencia": "F2 pp.59-60",
+      "fuentes": [
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Aviso DOF 5783849, SIDOF",
+      "url": "https://sidof.segob.gob.mx/notas/getDoc/5783849",
+      "localizador": "firma y encabezado; fundamento; denominación y medios de consulta; Fundamento, fecha de emisión y medios de consulta, aviso íntegro; aviso completo"
+    },
+    {
+      "id": "F2",
+      "titulo": "Programa Institucional ININ 2026-2030, PDF oficial DOF de 68 páginas",
+      "url": "https://dof.gob.mx/2026/SENER/ProgramaInstitucionalININ.pdf",
+      "localizador": "pp.42,52-56,59-66; pp.42-67; pp.5,59-60,67; Portada, pp.5 y 67; pp.43-45,50-51; p.42; pp.52-53; p.54; p.56; pp.5 y 67; pp.59-60; pp.61-62; pp.63-64; pp.65-66; pp.43-44"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-04-01. El expediente no incorpora información posterior a ese día.",
+    "Corte histórico 2026-04-01.",
+    "Aviso informativo y PDF programático son documentos complementarios.",
+    "Indicador 1.1: fórmula x100 incompatible con cifras decimales literales.",
+    "No hay autorización de proyectos nucleares ni vigencia específica indicada.",
+    "URL F2 sin www, mismo documento oficial identificado por el aviso. Se exige coincidencia SHA-256 con la referencia aportada (1,546,728 bytes, 68 páginas); no se acredita por inferencia ni por la sola disponibilidad de una copia.",
+    "El aviso informa la difusión y el horizonte programático; ausencia de cláusula autónoma de entrada en vigor no equivale a ausencia de efectos de planeación.",
+    "El programa es de planeación institucional y está sujeto a presupuestos autorizados; la escala del indicador 1.1 requiere aclaración.",
+    "Limitaciones de la fuente oficial · Discrepancia de escala en indicador 1.1. (F2 · pp.59-60). Información no determinable: Correspondencia matemática entre fórmula y escala publicada. Alcance sustentado: Fórmula y valores literales. Restricción de aplicación: Evitar atribuir unidades porcentuales sin aclaración.",
+    "Huella del expediente · b59da61ef424754aabe77d2fdb155f171a3df5322bbe06949e0c99c1deb78158"
+  ],
+  "pdf_oficial": null
+}
