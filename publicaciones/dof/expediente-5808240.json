@@ -1,0 +1,53 @@
+{
+  "codigo_dof": "5808240",
+  "fecha_dof": "2026-12-18",
+  "institucion": "CENACE",
+  "titulo": "Calendario presupuestario CENACE 2027 por 4,242.7 millones de pesos",
+  "tema": "Presupuesto CENACE 2027",
+  "resumen": "CENACE publica gasto total y programable 2027 de 4,242,699,012 pesos.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5808240",
+  "tipo": "Calendario presupuestario",
+  "contexto": "Calendario conforme al artículo 23 LFPRH y artículo 22 de su Reglamento.",
+  "cambio": "Distribución mensual del presupuesto autorizado del CENACE, Ramo 18 Energía.",
+  "alcance": "Programación presupuestaria 2027, no ejercicio de recursos.",
+  "vigencia": "no_aplica · Publicación informativa de ejercicio 2027 sin transitorio específico.",
+  "actores": [
+    "Centro Nacional de Control de Energía · Entidad presupuestaria"
+  ],
+  "analisis": [
+    {
+      "titulo": "Conciliación de presupuesto mensual",
+      "texto": "Gasto total autorizado 2027: 4,242,699,012 pesos. [F1 p.2 Gasto Total]\n\nGasto programable autorizado 2027: 4,242,699,012 pesos. [F1 p.2 Gasto programable]\n\nLas doce asignaciones mensuales suman 4,242,699,012 pesos; diferencia cero. [F1 p.2 tabla mensual]\n\nEmite la Directora de Administración y Finanzas Teresa Monroy Ramírez, firma de 14 diciembre 2026. [F1 p.2 firma]\n\nEl calendario de gasto autorizado no acredita ejecución presupuestaria. [F1 p.2 tabla]\n\nenero de 2027: 319305771 pesos de gasto total y programable. [F1 p.2 tabla enero]\n\nfebrero de 2027: 388642149 pesos de gasto total y programable. [F1 p.2 tabla febrero]\n\nmarzo de 2027: 393628695 pesos de gasto total y programable. [F1 p.2 tabla marzo]\n\nabril de 2027: 338641681 pesos de gasto total y programable. [F1 p.2 tabla abril]\n\nmayo de 2027: 333602575 pesos de gasto total y programable. [F1 p.2 tabla mayo]\n\njunio de 2027: 252097461 pesos de gasto total y programable. [F1 p.2 tabla junio]\n\njulio de 2027: 436031975 pesos de gasto total y programable. [F1 p.2 tabla julio]\n\nagosto de 2027: 267518495 pesos de gasto total y programable. [F1 p.2 tabla agosto]\n\nseptiembre de 2027: 362295953 pesos de gasto total y programable. [F1 p.2 tabla septiembre]\n\noctubre de 2027: 272382439 pesos de gasto total y programable. [F1 p.2 tabla octubre]\n\nnoviembre de 2027: 451107196 pesos de gasto total y programable. [F1 p.2 tabla noviembre]\n\ndiciembre de 2027: 427444622 pesos de gasto total y programable. [F1 p.2 tabla diciembre]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Centro Nacional de Control de Energía",
+      "accion": "Conciliar calendario autorizado contra reportes de ejecución posteriores.",
+      "tipo": "Recomendación",
+      "condicion": "Evaluación presupuestaria posterior",
+      "momento": "Durante 2027",
+      "evidencia": "Calendario y reportes oficiales",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Calendario presupuesto autorizado CENACE 2027",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808240",
+      "localizador": "p.1 encabezado y p.2 sello y firma; p.2 tabla; p.2 fundamento; p.2 calendario; p.2 Gasto Total; p.2 Gasto programable; p.2 tabla mensual; p.2 firma; p.2 tabla enero; p.2 tabla febrero; p.2 tabla marzo; p.2 tabla abril; p.2 tabla mayo; p.2 tabla junio; p.2 tabla julio; p.2 tabla agosto; p.2 tabla septiembre; p.2 tabla octubre; p.2 tabla noviembre; p.2 tabla diciembre"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-19.",
+    "El calendario autorizado no acredita gasto ejercido.",
+    "Los doce meses suman exactamente el total anual publicado."
+  ],
+  "pdf_oficial": null
+}
