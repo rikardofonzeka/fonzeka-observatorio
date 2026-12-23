@@ -1,0 +1,111 @@
+{
+  "codigo_dof": "4432273",
+  "fecha_dof": "1917-02-05",
+  "institucion": "SECRETARIA DE GOBERNACION",
+  "titulo": "La Constitución de 1917 establece las bases nacionales del aprovechamiento de los recursos energéticos",
+  "tema": "Fundamento constitucional de los recursos energéticos, aguas, concesiones, industria y trabajo",
+  "resumen": "El Congreso Constituyente expide un nuevo orden constitucional, promulgado por Venustiano Carranza. Para el sector energético destacan el dominio nacional de los hidrocarburos y determinados recursos hídricos, las condiciones de concesión y las bases generales de industria y trabajo.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/4432273",
+  "tipo": "Constitución Política",
+  "contexto": "La disposición reforma la Constitución de 1857 según su encabezado. Se expide en Querétaro el 31 de enero de 1917 y se promulga el 5 de febrero. El análisis se limita al texto publicado ese día.",
+  "cambio": "Se reconoce la titularidad originaria de la Nación sobre tierras y aguas y el dominio directo sobre combustibles minerales, petróleo e hidrocarburos. El texto admite concesiones federales condicionadas a trabajos regulares y requisitos legales; no establece una reserva exclusiva de generación eléctrica.",
+  "alcance": "El interés público y la conservación orientan las modalidades de la propiedad; el Congreso recibe facultades en minería y aguas federales. La industria queda sujeta a principios de concurrencia y bases laborales. Son disposiciones constitucionales generales, no normas técnicas de operación eléctrica.",
+  "vigencia": "prevista · 1917-05-01 · Primero transitorio fija vigencia general el 1 de mayo de 1917; excepción inmediata de disposiciones electorales federales y estatales. No se acredita implementación futura al corte.",
+  "actores": [
+    "Nación y Gobierno Federal · Dominio directo y facultades de concesión de los recursos señalados.",
+    "Particulares y sociedades · Explotación sujeta al régimen de concesión y requisitos aplicables.",
+    "Congreso de la Unión y legislaturas estatales · Competencias legislativas constitucionales.",
+    "Empresarios y trabajadores · Relaciones industriales sujetas a las bases de trabajo."
+  ],
+  "analisis": [
+    {
+      "titulo": "Régimen constitucional de recursos",
+      "texto": "El artículo 27 reconoce dominio directo nacional sobre combustibles minerales sólidos, petróleo y carburos de hidrógeno de diversos estados físicos. [F1 Página 150, artículo 27, párrafo de dominio directo; F2 Página 150, artículo 27, párrafo de dominio directo]\n\nEl artículo 27 prevé concesiones federales a particulares o sociedades constituidas conforme a leyes mexicanas, condicionadas a trabajos regulares de explotación y requisitos legales; prevé reglas específicas para extranjeros. [F1 Página 151, artículo 27, párrafo sobre concesiones y fracción I; F2 Página 151, artículo 27, párrafo sobre concesiones y fracción I]\n\nEl artículo 27 reconoce la facultad de regular el aprovechamiento de elementos naturales y enumera aguas nacionales; el artículo 73, fracciones X y XVII, atribuye al Congreso legislación minera y sobre uso de aguas federales. [F1 Páginas 150–151 y 154, artículos 27 y 73 X, XVII; F2 Páginas 150–151 y 154, artículos 27 y 73 X, XVII]\n\nEl artículo 28 prohíbe monopolios con excepciones expresas y establece principios contra restricciones a la concurrencia. El texto original no enumera electricidad o petróleo entre esas excepciones. [F1 Página 151, artículo 28; F2 Página 151, artículo 28]\n\nEl texto constituye un fundamento para regulación posterior de recursos energéticos, sin establecer reglas de operación o tarifas eléctricas. [F1 Artículos 27, 28, 73; páginas 150–151 y 154; F2 Artículos 27, 28, 73; páginas 150–151 y 154]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Gobernanza y trabajo",
+      "texto": "El Congreso Constituyente expidió el texto y Venustiano Carranza ordenó su publicación el 5 de febrero de 1917. [F1 Páginas 149, 160–161, encabezado y cierre; F2 Páginas 149, 160–161, encabezado y cierre]\n\nEl artículo 27 reconoce la facultad de regular el aprovechamiento de elementos naturales y enumera aguas nacionales; el artículo 73, fracciones X y XVII, atribuye al Congreso legislación minera y sobre uso de aguas federales. [F1 Páginas 150–151 y 154, artículos 27 y 73 X, XVII; F2 Páginas 150–151 y 154, artículos 27 y 73 X, XVII]\n\nEl artículo 123 establece bases generales laborales, incluyendo jornada máxima de ocho horas, descanso y responsabilidad por accidentes de trabajo; ordena legislación federal y estatal. [F1 Páginas 158–159, artículo 123, encabezado y fracciones I, IV, XIV; F2 Páginas 158–159, artículo 123, encabezado y fracciones I, IV, XIV]\n\nEl artículo 134 dispone licitación en subasta para contratos gubernamentales de ejecución de obras públicas, conforme a su texto original. [F1 Página 160, artículo 134; F2 Página 160, artículo 134]\n\nEl primer transitorio prevé vigencia general a partir del 1 de mayo de 1917; las disposiciones electorales entran en vigor desde luego. [F1 Página 160, transitorio primero; F2 Página 160, transitorio primero]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Particulares y sociedades",
+      "accion": "Identificar recursos comprendidos y requisitos legales aplicables a concesiones y trabajos regulares.",
+      "tipo": "Verificación",
+      "condicion": "Cuando corresponda a la explotación regulada en el artículo 27, tras la vigencia aplicable.",
+      "momento": "A partir de la vigencia general prevista; sujeto al régimen legal correspondiente.",
+      "evidencia": "Artículo 27, título de concesión y requisitos legales aplicables.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Congreso de la Unión y legislaturas estatales",
+      "accion": "Expedir legislación laboral con las bases constitucionales; identificar la competencia federal respecto de minería y aguas.",
+      "tipo": "Obligación",
+      "condicion": "De acuerdo con artículo 123 y transitorio 11; artículo 73 establece competencias.",
+      "momento": "Según régimen transitorio, desde la vigencia general prevista.",
+      "evidencia": "Leyes expedidas y cotejo con artículos 73 y 123 y transitorio 11.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Nación y Gobierno Federal",
+      "accion": "Adjudicar mediante subasta los contratos de ejecución de obras públicas conforme al artículo 134.",
+      "tipo": "Obligación",
+      "condicion": "Contratos gubernamentales de obra pública alcanzados por la disposición.",
+      "momento": "Desde vigencia general prevista.",
+      "evidencia": "Convocatoria, proposiciones y adjudicación documentada.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Facsímil de la publicación original del Diario Oficial, tomo V, núm. 30, páginas 149–161, Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum/CPEUM_orig_05feb1917_ima.pdf",
+      "localizador": "Páginas impresas 149 y 160–161, encabezado, firmas y promulgación; Páginas 149–151, 158–161; artículos 27, 28, 123; transitorio primero; Páginas 149, 160–161, encabezado y firmas; Páginas 150–151, artículo 27; artículo 28; Páginas 150–151, 154, 158–160; artículos 27, 28, 73, 123, 134; Artículos 27, 28, 73 y 123, páginas 150–151, 154, 158–159; Página 160, transitorio primero; Página 149, título y encabezado; Páginas 149, 160–161, encabezado y cierre; Página 150, artículo 27, párrafo de dominio directo; Página 151, artículo 27, párrafo sobre concesiones y fracción I; Páginas 150–151 y 154, artículos 27 y 73 X, XVII; Página 151, artículo 28; Páginas 158–159, artículo 123, encabezado y fracciones I, IV, XIV; Página 160, artículo 134; Artículos 27, 28, 73; páginas 150–151 y 154"
+    },
+    {
+      "id": "F2",
+      "titulo": "Edición textual de la publicación original del 5 de febrero de 1917, Dirección General de Bibliotecas de la Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum/CPEUM_orig_05feb1917.pdf",
+      "localizador": "Páginas impresas 149 y 160–161, encabezado, firmas y promulgación; Páginas 149–151, 158–161; artículos 27, 28, 123; transitorio primero; Páginas 149, 160–161, encabezado y firmas; Páginas 150–151, artículo 27; artículo 28; Páginas 150–151, 154, 158–160; artículos 27, 28, 73, 123, 134; Artículos 27, 28, 73 y 123, páginas 150–151, 154, 158–159; Página 160, transitorio primero; Página 149, título y encabezado; Páginas 149, 160–161, encabezado y cierre; Página 150, artículo 27, párrafo de dominio directo; Página 151, artículo 27, párrafo sobre concesiones y fracción I; Páginas 150–151 y 154, artículos 27 y 73 X, XVII; Página 151, artículo 28; Páginas 158–159, artículo 123, encabezado y fracciones I, IV, XIV; Página 160, artículo 134; Artículos 27, 28, 73; páginas 150–151 y 154"
+    },
+    {
+      "id": "F3",
+      "titulo": "Ficha del Diario Oficial de la Federación",
+      "url": "https://sidof.segob.gob.mx/notas/4432273",
+      "localizador": "Identidad bibliográfica de la publicación"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 1917-02-05. El expediente no incorpora información posterior a ese día.",
+    "Se excluyen todas las reformas, interpretaciones y fe de erratas posteriores al 5 de febrero de 1917, incluida la del 6 de febrero.",
+    "La ficha y docFuente SIDOF no pudieron recuperarse mediante la consulta directa. Se usó el facsímil del impreso conservado por la Cámara de Diputados, 13 páginas consecutivas 149–161, y la edición textual de esa misma publicación, no un texto constitucional actualizado. En p.161 el acto concluye antes de la siguiente nota del Diario.",
+    "Cobertura documental: páginas 149–151 garantías, recursos y concurrencia; 152–155 nacionalidad, soberanía y legislación; 156–158 poderes, justicia y estados; 158–160 trabajo, prevenciones y reformas; 160–161 transitorios y firmas. Cotejo visual de continuidad de las 13 páginas y lectura textual de las secciones materiales. No se acredita cotejo literal integral de cada artículo no sectorial.",
+    "No se extrapolan instituciones, legislación ni resultados futuros; no contiene tarifas, capacidades ni reglas específicas del sistema eléctrico.",
+    "La recepción anterior conserva el antecedente de la ruta SIDOF sin texto. El facsímil corresponde a la edición original, con cotejo de sus bytes y contraste con la edición textual institucional pareada.",
+    "El texto constituye un antecedente constitucional directo para el aprovechamiento de recursos energéticos y la actividad industrial. La aplicación de las concesiones y leyes sectoriales requerirá los instrumentos legales pertinentes; no se afirma que existan instituciones, reservas o reformas posteriores al corte.",
+    "Huella del expediente · d8539e5668d05d5cc2bec1181a80d8392ca8319d8bda0c23b77d4bf0f39ae33c"
+  ],
+  "pdf_oficial": {
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum/CPEUM_orig_05feb1917_ima.pdf",
+    "tipo": "individual",
+    "paginas": "149–161"
+  }
+}
