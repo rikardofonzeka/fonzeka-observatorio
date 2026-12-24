@@ -4,12 +4,36 @@
   const panel=(id,title)=>{const s=add(detail,'section','','dof-panel');s.id=id;add(s,'h2',title);const n=add($('navigation'),'a',title);n.href='#'+id;return s;};
   const paragraph=(p,s)=>add(p,'p',s);
   const link=(p,t,url)=>{const a=add(p,'a',t,'dof-button');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
-  const official=value=>{try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&(u.hostname==='gob.mx'||u.hostname.endsWith('.gob.mx')||u.hostname==='cfe.mx'||u.hostname.endsWith('.cfe.mx'));}catch{return false;}};const note=value=>{if(!official(value))return false;const u=new URL(value);return (u.hostname==='sidof.segob.gob.mx'&&['/notas/'+code,'/notas/docFuente/'+code].includes(u.pathname))||(u.hostname==='dof.gob.mx'&&u.pathname==='/nota_detalle.php'&&u.searchParams.get('codigo')===code);};
+  const official=value=>{try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&(u.hostname==='gob.mx'||u.hostname.endsWith('.gob.mx')||u.hostname==='cfe.mx'||u.hostname.endsWith('.cfe.mx'));}catch{return false;}};const note=(value,recordCode)=>{if(!official(value))return false;const u=new URL(value);return (u.hostname==='sidof.segob.gob.mx'&&['/notas/'+recordCode,'/notas/docFuente/'+recordCode].includes(u.pathname))||(u.hostname==='dof.gob.mx'&&u.pathname==='/nota_detalle.php'&&u.searchParams.get('codigo')===recordCode);};
   if(!/^\d{7}$/.test(code||'')){status.textContent='Expediente no disponible. Selecciona una publicación en el catálogo.';return;}
-  fetch('catalogo.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(list=>{if(list.schema!==2||!list.expedientes.find(d=>d.codigo_dof===code))throw Error('Este expediente todavía no está publicado.');return fetch('expediente-'+code+'.json',{cache:'no-cache'});}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{
-    if(d.codigo_dof!==code||!note(d.url_oficial))throw Error();document.title=d.titulo+' | fonzeka® Insights';$('title').textContent=d.titulo;for(const v of [d.institucion,d.fecha_dof,'DOF '+code,d.tipo])add($('meta'),'span',v,'dof-tag');status.hidden=true;
-    const buttons=$('buttons'),b=add(buttons,'button','Imprimir análisis / PDF','dof-button primary');b.type='button';b.addEventListener('click',()=>window.print());link(buttons,'Consultar original DOF',d.url_oficial);if(d.pdf_oficial&&official(d.pdf_oficial.url))link(buttons,d.pdf_oficial.tipo==='individual'?'PDF original / imprimir':'PDF de la edición oficial / imprimir',d.pdf_oficial.url);buttons.hidden=false;if(d.pdf_oficial?.tipo==='edicion')add(buttons,'p','El PDF contiene la edición oficial completa.'+(d.pdf_oficial.paginas?' Páginas de referencia: '+d.pdf_oficial.paginas+'.':''),'dof-no-print');$('navigation').hidden=false;
+  const metadata=import(new URL('familias.js',document.currentScript.src).href)
+    .then(async m=>({m,index:await m.loadDocumentaryFamilies()})).catch(()=>null);
+  let relations,recordCode,listed;
+  fetch('catalogo.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(async list=>{
+    if(list.schema!==2||!Array.isArray(list.expedientes))throw Error();
+    listed=new Set(list.expedientes.map(d=>d.codigo_dof));
+    relations=await metadata;
+    recordCode=relations?relations.m.publishedActCode(relations.index,listed,code):listed.has(code)?code:null;
+    if(!recordCode)throw Error('Este expediente todavía no está publicado.');
+    return fetch('expediente-'+recordCode+'.json',{cache:'no-cache'});
+  }).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{
+    if(d.codigo_dof!==recordCode||!note(d.url_oficial,recordCode))throw Error();document.title=d.titulo+' | fonzeka® Insights';$('title').textContent=d.titulo;const selected=relations?.index.get(code);for(const v of [d.institucion,selected?.identificador.fecha??d.fecha_dof,'DOF '+code,d.tipo])add($('meta'),'span',v,'dof-tag');status.hidden=true;
+    const buttons=$('buttons'),b=add(buttons,'button','Imprimir análisis / PDF','dof-button primary');b.type='button';b.addEventListener('click',()=>window.print());link(buttons,'Consultar fuente oficial DOF',selected?.identificador.url??d.url_oficial);if(d.pdf_oficial&&official(d.pdf_oficial.url))link(buttons,d.pdf_oficial.tipo==='individual'?'PDF original / imprimir':'PDF de la edición oficial / imprimir',d.pdf_oficial.url);buttons.hidden=false;if(d.pdf_oficial?.tipo==='edicion')add(buttons,'p','El PDF contiene la edición oficial completa.'+(d.pdf_oficial.paginas?' Páginas de referencia: '+d.pdf_oficial.paginas+'.':''),'dof-no-print');$('navigation').hidden=false;
     const sources=new Map(d.fuentes.map(f=>[f.id,f]));const refs=(p,ids)=>{if(!ids?.length)return;const x=add(p,'p','Fuentes: ','dof-source');for(const id of ids){const f=sources.get(id);if(f&&official(f.url)){const a=add(x,'a',id+' · '+f.titulo);a.href=f.url;a.target='_blank';a.rel='noopener noreferrer';add(x,'span',' · ');}}};
+    if(selected){
+      const family=panel('secuencia','Secuencia documental');
+      paragraph(family,selected.familia.oficio+' · '+selected.familia.periodo);
+      if(recordCode!==code)paragraph(family,'El análisis corresponde al mismo acto publicado con el identificador DOF '+recordCode+'.');
+      const sequence=add(family,'ul');
+      for(const i of relations.m.familySequence(relations.index,listed,code)){
+        const item=add(sequence,'li');
+        if(i.publicado_como){const a=add(item,'a','DOF '+i.codigo);a.href='expediente.html?codigo='+i.codigo;}
+        else add(item,'strong','DOF '+i.codigo);
+        textNode(item,' · '+i.fecha+' · '+relations.m.familyRelations[i.funcion]+(i.principal?' · Referencia oficial principal del acto':''));
+        add(item,'p',i.vigencia);
+        const a=add(item,'a','Fuente oficial');a.href=i.url;a.target='_blank';a.rel='noopener noreferrer';
+      }
+    }
     let s=panel('resumen','Resumen ejecutivo');paragraph(s,d.resumen);s=panel('contexto','Contexto y antecedentes');paragraph(s,d.contexto);s=panel('cambio','Qué cambia');paragraph(s,d.cambio);s=panel('alcance','A quién afecta');paragraph(s,d.alcance);paragraph(s,'Vigencia: '+d.vigencia);for(const a of d.actores)paragraph(s,a);
     s=panel('analisis','Análisis especializado');for(const m of d.analisis){add(s,'h3',m.titulo);paragraph(s,m.texto);refs(s,m.fuentes);}
     s=panel('acciones','Acciones por interesado');for(const a of d.acciones){const r=add(s,'article','','dof-action');add(r,'span',a.tipo,'dof-tag');add(r,'h3',a.interesado);paragraph(r,a.accion);for(const [k,v] of [['Condición',a.condicion],['Momento',a.momento],['Evidencia',a.evidencia]])if(v)paragraph(r,k+': '+v);refs(r,a.fuentes);}

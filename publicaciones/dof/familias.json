@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "familias": [
+    {
+      "id": "5805862",
+      "institucion": "CFE",
+      "materia": "Tarifas finales del Suministro Básico",
+      "instrumento": "Notificación de tarifas finales del Suministro Básico que aplica CFE",
+      "oficio": "CNE F00.06.UE/2861/2026",
+      "fecha_oficio": "2026-10-28",
+      "periodo": "Noviembre de 2026",
+      "actos": [
+        {
+          "id": "5805862",
+          "tipo": "original",
+          "principal": "5805862",
+          "evidencia": {
+            "oficio": "CNE F00.06.UE/2861/2026",
+            "localizador": "Oficio incluido en la publicación original y Anexo II"
+          },
+          "vigencia": "Aplicación tarifaria desde el 1 de noviembre de 2026 y hasta que las tarifas sean modificadas o sustituidas, conforme al oficio original.",
+          "identificadores": [
+            { "codigo": "5805862", "fecha": "2026-11-30", "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805862&fecha=30/11/2026", "sha256": "5f78fad2f98455a0cd657fc123459bc25920f78a13d2acaf4ab7174209d620ae" }
+          ]
+        },
+        {
+          "id": "5808387",
+          "tipo": "aclaracion",
+          "principal": "5808668",
+          "antecedente": "5805862",
+          "evidencia": {
+            "oficio": "CNE F00.06.UE/2861/2026",
+            "localizador": "La nota identifica expresamente la publicación del 30 de noviembre y aclara la referencia al artículo 26 Ter, fracción XXIII.",
+            "sha256_antecedente": "5f78fad2f98455a0cd657fc123459bc25920f78a13d2acaf4ab7174209d620ae"
+          },
+          "vigencia": "La aclaración corrige el fundamento orgánico. Conserva el periodo y los cuadros tarifarios del oficio original.",
+          "identificadores": [
+            { "codigo": "5808387", "fecha": "2026-12-22", "url": "https://sidof.segob.gob.mx/notas/docFuente/5808387", "sha256": "cd25e08eec87c5e7cfa6349bc7287d8241835867988a656e650e0b5358169b01" },
+            { "codigo": "5808668", "fecha": "2026-12-22", "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808668&fecha=22/12/2026", "sha256": "cd25e08eec87c5e7cfa6349bc7287d8241835867988a656e650e0b5358169b01" }
+          ]
+        }
+      ]
+    }
+  ]
+}
