@@ -23,4 +23,64 @@
 <h2>Áreas de observación previstas</h2><div class="grid"><div class="tile"><div class="kicker">01 · Normatividad</div><strong>Marco regulatorio</strong><p>Leyes, acuerdos, disposiciones, permisos y transitorios publicados por instituciones oficiales.</p></div><div class="tile"><div class="kicker">02 · Infraestructura</div><strong>Proyectos eléctricos</strong><p>Generación, transmisión, distribución, interconexión y fechas de entrada en operación.</p></div><div class="tile"><div class="kicker">03 · Evaluación</div><strong>Implicaciones verificables</strong><p>Riesgos técnicos, regulatorios y de ejecución, diferenciando hechos de interpretaciones.</p></div></div>
 <h2>Metodología editorial</h2><div class="steps"><ol><li><strong>Identificar.</strong> Localizar la publicación en una fuente oficial.</li><li><strong>Conservar.</strong> Registrar procedencia, fecha, documento y versión.</li><li><strong>Comparar.</strong> Distinguir cambios textuales y su contexto normativo.</li><li><strong>Evaluar.</strong> Contrastar implicaciones, evidencia y nivel de incertidumbre antes de publicar.</li><li><strong>Publicar.</strong> Emitir informes ejecutivos con evidencia consultable, una vez validados.</li></ol></div>
 <h2>Fuentes institucionales de referencia</h2><p>Diario Oficial de la Federación, Secretaría de Energía, Comisión Nacional de Energía, Centro Nacional de Control de Energía y Comisión Federal de Electricidad. Las publicaciones incluyen enlaces a las fuentes oficiales pertinentes para que el lector pueda consultar los documentos originales.</p><div class="links"><a href="https://www.dof.gob.mx/" target="_blank" rel="noopener noreferrer">DOF ↗</a><a href="https://www.gob.mx/sener" target="_blank" rel="noopener noreferrer">SENER ↗</a><a href="https://www.cne.gob.mx/" target="_blank" rel="noopener noreferrer">CNE ↗</a><a href="https://www.cenace.gob.mx/" target="_blank" rel="noopener noreferrer">CENACE ↗</a><a href="https://www.cfe.mx/" target="_blank" rel="noopener noreferrer">CFE ↗</a></div>
-<p class="small">fonzeka® es responsable de sus análisis editoriales. Esta plataforma no es un sitio gubernamental ni está afiliada a las instituciones citadas.</p></main><footer class="foot">fonzeka® Insights · Observatorio Inteligente del Sector Eléctrico Mexicano · Proyecto piloto 2026</footer><script src="publicaciones/dof/catalogo.js"></script></body></html>
+<p class="small">fonzeka® es responsable de sus análisis editoriales. Esta plataforma no es un sitio gubernamental ni está afiliada a las instituciones citadas.</p></main><footer class="foot">fonzeka® Insights · Observatorio Inteligente del Sector Eléctrico Mexicano · Proyecto piloto 2026</footer><script src="publicaciones/dof/catalogo.js"></script>
+<script>
+(() => {
+  if (location.origin !== 'https://rikardofonzeka.github.io'
+      || location.pathname !== '/fonzeka-observatorio/observatorio.html') return;
+
+  const storageKey = 'fonzeka-audiencia';
+  function measure() {
+    const now = Date.now();
+    let last = 0;
+    let canEstimateSession = true;
+    try {
+      last = Number(sessionStorage.getItem(storageKey)) || 0;
+    } catch {
+      canEstimateSession = false;
+    }
+    if (last && now - last < 30_000) return;
+    const session = canEstimateSession && now - last >= 30 * 60_000 ? 1 : 0;
+
+    let channel = 'directo';
+    if (document.referrer) {
+      const source = new URL(document.referrer);
+      if (source.origin === location.origin) channel = 'interno';
+      else if (/(^|\.)(google\.(?:com|com\.mx|mx)|bing\.com|duckduckgo\.com|search\.yahoo\.com)$/i.test(source.hostname)) channel = 'buscador';
+      else if (/(^|\.)(linkedin\.com|lnkd\.in|facebook\.com|instagram\.com|t\.co|x\.com|twitter\.com|reddit\.com|bsky\.app|threads\.(?:net|com))$/i.test(source.hostname)) channel = 'social';
+      else channel = 'referencia';
+    }
+    const agent = navigator.userAgent;
+    const device = !agent ? 'desconocido'
+      : /iPad|Tablet|PlayBook|Silk/i.test(agent) || (/Android/i.test(agent) && !/Mobile/i.test(agent))
+        || (/Macintosh/i.test(agent) && navigator.maxTouchPoints > 1) ? 'tableta'
+      : /Mobile|iPhone|iPod|Android/i.test(agent) ? 'movil' : 'escritorio';
+
+    fetch('https://fonzeka.rikardo-fonzeka.chatgpt.site/api/audiencia/visita', {
+      method: 'POST',
+      credentials: 'omit',
+      cache: 'no-store',
+      referrerPolicy: 'no-referrer',
+      redirect: 'error',
+      keepalive: true,
+      headers: { 'Content-Type': 'text/plain' },
+      body: [channel, device, session].join(','),
+    }).then(response => {
+      if (response.status === 204 && canEstimateSession) sessionStorage.setItem(storageKey, String(now));
+    }).catch(() => {});
+  }
+
+  let timer;
+  function schedule() {
+    clearTimeout(timer);
+    if (document.visibilityState !== 'visible') return;
+    timer = setTimeout(() => {
+      document.removeEventListener('visibilitychange', schedule);
+      measure();
+    }, 1000);
+  }
+  document.addEventListener('visibilitychange', schedule);
+  schedule();
+})();
+</script>
+</body></html>
