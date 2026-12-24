@@ -86,6 +86,9 @@ def public_files(root):
     payload=json.loads(path.read_text(encoding='utf-8'));fields(payload,{'schema','expedientes'});require(payload['schema']==2,'Esquema público incorrecto')
     records=payload['expedientes'];require(isinstance(records,list),'Catálogo inválido')
     codes=set(); names=['publicaciones/dof/'+n for n in ('index.html','catalogo.json','catalogo.js','catalogo.css','expediente.html','expediente.js')]
+    for name in ('familias.json', 'familias.js'):
+        if (folder / name).is_file():
+            names.append('publicaciones/dof/' + name)
     for row in records:
         card(row);code=row['codigo_dof'];require(code not in codes,'Código DOF duplicado');codes.add(code)
         name='expediente-'+code+'.json';p=folder/name
