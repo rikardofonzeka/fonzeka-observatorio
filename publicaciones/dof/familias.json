@@ -40,6 +40,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "5808376",
+      "institucion": "CENAGAS",
+      "materia": "Suspensión de labores y plazos administrativos",
+      "instrumento": "Acuerdo de suspensión de labores de CENAGAS para 2027",
+      "oficio": "Acuerdo de CENAGAS firmado el 11 de diciembre de 2026",
+      "fecha_oficio": "2026-12-11",
+      "periodo": "Calendario 2027",
+      "actos": [
+        {
+          "id": "5808376",
+          "tipo": "original",
+          "principal": "5808657",
+          "evidencia": {
+            "oficio": "Acuerdo de CENAGAS firmado el 11 de diciembre de 2026",
+            "localizador": "Encabezado, numerales PRIMERO a CUARTO, transitorio único y firma del Director General. La huella verificada de F1 coincide con la fuente del expediente publicado con el código 5808376."
+          },
+          "vigencia": "El transitorio único fija la entrada en vigor el 23 de diciembre de 2026. El acuerdo establece el calendario de suspensión de labores para 2027.",
+          "identificadores": [
+            {
+              "codigo": "5808376",
+              "fecha": "2026-12-22",
+              "url": "https://sidof.segob.gob.mx/notas/5808376",
+              "sha256": "d4f572a5ff8df83eab2c328af04be8ea567f0951f6c7927eaedf3e6a5c51d897"
+            },
+            {
+              "codigo": "5808657",
+              "fecha": "2026-12-22",
+              "url": "https://sidof.segob.gob.mx/notas/5808657",
+              "sha256": "d4f572a5ff8df83eab2c328af04be8ea567f0951f6c7927eaedf3e6a5c51d897"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
