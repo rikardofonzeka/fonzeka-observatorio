@@ -1,0 +1,99 @@
+{
+  "codigo_dof": "5029330",
+  "fecha_dof": "2008-02-01",
+  "institucion": "SENER",
+  "titulo": "México expide la Ley de Promoción y Desarrollo de los Bioenergéticos",
+  "tema": "Transición energética · Bioenergéticos",
+  "resumen": "El decreto expide una ley de alcance nacional para promover los bioenergéticos. Define sujetos, crea una comisión intersecretarial, distribuye competencias y establece el marco de fomento, permisos y sanciones.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5029330",
+  "tipo": "Decreto legislativo",
+  "contexto": "La ley se presenta como reglamentaria de los artículos 25 y 27, fracción XX, constitucionales. Sus objetivos incluyen diversificación energética, desarrollo sustentable y apoyo al campo.",
+  "cambio": "Se crea el marco legal para los bioenergéticos y se distinguen competencias de SENER, SAGARPA y SEMARNAT. La ley prevé permisos, instrumentos de fomento y reglas de impugnación.",
+  "alcance": "Alcanza a sujetos rurales y a personas físicas o morales con actividades vinculadas a los bioenergéticos. El requisito de permiso depende de la actividad, la autoridad competente y las condiciones o exclusiones expresas.",
+  "vigencia": "prevista · 2008-02-02 · Transitorio primero. Día calendario siguiente a la publicación del 1 de febrero de 2008.",
+  "actores": [
+    "Ejecutivo Federal · Promulga el decreto y ejecuta las disposiciones dentro de sus atribuciones.",
+    "Comisión Intersecretarial para el Desarrollo de los Bioenergéticos · Coordina programas y acciones en los términos del artículo 8.",
+    "Secretaría de Energía · Autoridad sectorial dentro de las facultades del artículo 12.",
+    "Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación · Autoridad en materia de insumos dentro de las facultades del artículo 11.",
+    "Secretaría de Medio Ambiente y Recursos Naturales · Autoridad ambiental dentro de las facultades del artículo 13.",
+    "Productores y operadores de bioenergéticos · Sujetos de la ley cuando realizan las actividades comprendidas."
+  ],
+  "analisis": [
+    {
+      "titulo": "Gobernanza y política de bioenergéticos",
+      "texto": "El Congreso expide una ley de alcance nacional para promover los bioenergéticos, diversificar la oferta energética y apoyar el desarrollo sustentable y rural. [F1 Artículo único y artículos 1–4, pp. 75–76]\n\nLa ley crea una comisión intersecretarial y distribuye funciones de aplicación entre SENER, SAGARPA y SEMARNAT, dentro de sus competencias. [F1 Artículos 6–13, pp. 76–79]\n\nLa ley contempla instrumentos de fomento, coordinación e investigación. Las acciones federales para ejecutarla quedan sujetas a disponibilidad presupuestaria. [F1 Artículos 14–23, pp. 79–81]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Permisos y aplicación",
+      "texto": "El uso de grano de maíz para producir bioenergéticos queda sujeto al permiso previo de SAGARPA, condicionado a que haya excedentes de producción interna para satisfacer el consumo nacional. [F1 Artículo 11, fracción VIII, p. 77]\n\nLa producción, el almacenamiento, el transporte y la distribución por ductos y la comercialización quedan sujetos al permiso previo de SENER en los términos del artículo 24 y las exclusiones expresas de los criterios y lineamientos. [F1 Artículo 12, fracciones III y IV, y artículo 24, pp. 77–78 y 81]\n\nEl texto establece infracciones, sanciones y vías de impugnación. Distingue supuestos de falta de permiso, incumplimiento del título e incumplimiento normativo. [F1 Artículos 25–31, pp. 81–82]\n\nEl decreto prevé entrada en vigor el día siguiente a su publicación. Con la publicación del 1 de febrero de 2008, la fecha prevista es el 2 de febrero de 2008. [F1 Fecha de la edición y transitorio primero, pp. 75 y 82]\n\nLos transitorios prevén hasta seis meses desde la entrada en vigor para los programas señalados, instalación de la Comisión dentro del mes siguiente y hasta tres meses desde su instalación para proponer su reglamento interno. El reglamento general debe expedirse en un plazo no mayor a nueve meses desde la publicación. [F1 Transitorios segundo, tercero y cuarto, p. 82]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Productores y operadores de bioenergéticos",
+      "accion": "Identificar el permiso aplicable y conservar su resolución antes de iniciar las actividades comprendidas.",
+      "tipo": "Obligación",
+      "condicion": "Para actividades a las que aplique el artículo 24 y que no estén expresamente excluidas.",
+      "momento": "Antes de realizar la actividad sujeta a permiso, a partir de la vigencia aplicable.",
+      "evidencia": "Permiso expedido por SENER y cotejo de la actividad contra el artículo 24 y los criterios aplicables.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación",
+      "accion": "Verificar los excedentes de producción interna antes de otorgar permisos para producción de bioenergéticos a partir de grano de maíz.",
+      "tipo": "Obligación",
+      "condicion": "Para las solicitudes encuadradas en el artículo 11, fracción VIII.",
+      "momento": "Durante la evaluación previa al otorgamiento.",
+      "evidencia": "Resolución de permiso y evidencia del supuesto de excedentes.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Ejecutivo Federal",
+      "accion": "Expedir el reglamento de la ley en el plazo señalado por el transitorio cuarto.",
+      "tipo": "Obligación",
+      "condicion": "Plazo contado a partir de la publicación de la ley.",
+      "momento": "Dentro de nueve meses desde la publicación, conforme al transitorio cuarto.",
+      "evidencia": "Publicación del reglamento en el DOF.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Comisión Intersecretarial para el Desarrollo de los Bioenergéticos",
+      "accion": "Documentar la instalación y presentar al Ejecutivo la propuesta de reglamento interno.",
+      "tipo": "Obligación",
+      "condicion": "En los términos del transitorio tercero.",
+      "momento": "Instalación dentro del mes siguiente a la entrada en vigor y propuesta dentro de tres meses desde la instalación.",
+      "evidencia": "Acta de instalación y propuesta fechada.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "DOF 5029330 · Decreto de expedición de la Ley de Promoción y Desarrollo de los Bioenergéticos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5029330",
+      "localizador": "Encabezado, artículo único y rúbricas del decreto, pp. 75 y 82; Artículo único y artículos 1, 3, 6–13 y 24–31, pp. 75–82; Artículo 1, p. 75; Artículos 8, 11–13, 14–23 y 24–31, pp. 76–82; Artículos 3, 11 VIII, 12 III–IV y 24, pp. 76–78 y 81; Artículos 1, 8, 11–14, 24 y transitorios, pp. 75–82; Edición matutina de 01/02/2008, encabezado p. 75, y transitorio primero p. 82; Artículo único y artículos 1–4, pp. 75–76; Artículos 6–13, pp. 76–79; Artículo 11, fracción VIII, p. 77; Artículo 12, fracciones III y IV, y artículo 24, pp. 77–78 y 81; Artículos 14–23, pp. 79–81; Artículos 25–31, pp. 81–82; Fecha de la edición y transitorio primero, pp. 75 y 82; Transitorios segundo, tercero y cuarto, p. 82"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2008-02-01. El expediente no incorpora información posterior a ese día.",
+    "Análisis de la edición original al 1 de febrero de 2008. Los programas, instalación de la Comisión, reglamento y actos concretos de aplicación requieren evidencia fechada propia.",
+    "La publicación fija el régimen legal inicial y sus obligaciones de implementación. Al corte, la entrada en vigor se encuentra prevista para el día siguiente. La instalación, los programas y el reglamento se presentan como mandatos del decreto, con ejecución por acreditar mediante los actos correspondientes.",
+    "Huella del expediente · 9fcb6863f5e7781cf9ee466afb1fe0e1c58864084216489b36225abbc11c9b03"
+  ],
+  "pdf_oficial": null
+}
