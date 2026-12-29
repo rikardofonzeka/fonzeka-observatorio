@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://sidof.segob.gob.mx/notas/5809058",
+      "codigo_dof": "5809058",
+      "tema": "tarifas de suministro básico",
+      "resumen": "CFE reproduce el oficio CNE F00.06.UE/3103/2026 del 27 de noviembre y sus anexos I y II, que determinan las tarifas máximas del suministro básico aplicables desde el 1 de diciembre de 2026.",
+      "fecha_dof": "2026-12-28",
+      "titulo": "CFE publica tarifas finales del suministro básico aplicables desde diciembre de 2026",
+      "institucion": "CFE"
+    },
+    {
       "institucion": "CFE",
       "titulo": "CFE corrige la referencia a su Estatuto Orgánico en la publicación de tarifas finales de noviembre de 2026",
       "fecha_dof": "2026-12-22",

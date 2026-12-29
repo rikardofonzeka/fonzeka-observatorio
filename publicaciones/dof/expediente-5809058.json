@@ -1,0 +1,75 @@
+{
+  "codigo_dof": "5809058",
+  "fecha_dof": "2026-12-28",
+  "institucion": "CFE",
+  "titulo": "CFE publica tarifas finales del suministro básico aplicables desde diciembre de 2026",
+  "tema": "tarifas de suministro básico",
+  "resumen": "CFE reproduce el oficio CNE F00.06.UE/3103/2026 del 27 de noviembre y sus anexos I y II, que determinan las tarifas máximas del suministro básico aplicables desde el 1 de diciembre de 2026.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5809058",
+  "tipo": "acto administrativo",
+  "contexto": "La CNE determina y notifica las tarifas conforme al acuerdo CT/11.SE/8-2025, para 2026. El oficio refiere como mes anterior noviembre de 2026 y la notificación F00.06.UE/2861/2026. Estas referencias son antecedentes citados por el oficio, no cotejo independiente de esos instrumentos.",
+  "cambio": "Factor de ajuste de cargos de generación del 0.00% respecto de noviembre, sin implicar que toda tarifa final permanezca idéntica; se acredita un diferencial pendiente por $1,122,500,000 MXN. Los diferenciales CCYP, MEM, SLP y PSE se reconocen en 1, 24, 1 y 1 meses respectivamente desde diciembre.",
+  "alcance": "Anexo II contiene cuadros por 17 divisiones, cada una con 12 categorías tarifarias (DB1 a DIT): 204 combinaciones división-categoría. Incluye cargos en pesos por mes, kWh y kW, con periodos horarios donde corresponden. Se revisó continuidad de los encabezados, categorías, unidades y cierre de los 17 cuadros; no se afirma equivalencia de cada importe con una segunda representación ni se calculan facturas.",
+  "vigencia": "confirmada · 2026-12-01 · Aplicación expresamente fijada desde esa fecha y hasta modificación o sustitución; no se condiciona al inicio de la publicación DOF.",
+  "actores": [
+    "CFE · aplica tarifas",
+    "Comisión Nacional de Energía · Determina y notifica las tarifas y recibe aviso de publicación.",
+    "Personas usuarias del suministro básico · Sujetos a tarifas aplicables según categoría."
+  ],
+  "analisis": [
+    {
+      "titulo": "Regulación",
+      "texto": "La CFE debe publicar en web las tarifas dentro de 2 días hábiles de la notificación, en DOF el oficio y anexos dentro de 20 días hábiles posteriores al 1 diciembre y notificar por escrito a CNE dentro de 5 días hábiles de publicación DOF. La aplicación no está condicionada a la publicación DOF. [F1 Oficio L27-L31]\n\nEl Anexo II contiene 17 cuadros divisionales con 12 categorías cada uno; 204 combinaciones división-categoría, con cargos diferenciados por unidades y periodos horarios cuando corresponde. [F1 Anexo II L69-L3516, encabezados divisionales L72,286,488,690,892,1094,1296,1498,1700,1902,2104,2306,2508,2710,2912,3114,3316]\n\nCFE debe aplicar las tarifas máximas notificadas desde el 1 de diciembre de 2026 hasta modificación o sustitución; descuentos sujetos a los criterios regulatorios correspondientes. [F1 Oficio L26, L32-L33; Anexo I XX L65]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Economía y tarifas",
+      "texto": "Se acredita un monto de $1,122,500,000 MXN de diferencial pendiente y un factor de ajuste de cargos de generación del 0.00% respecto de noviembre de 2026; no equivale a una variación cero de todas las tarifas finales. [F1 Anexo I XIX-XX, L64-L65]\n\nEl Anexo II contiene 17 cuadros divisionales con 12 categorías cada uno; 204 combinaciones división-categoría, con cargos diferenciados por unidades y periodos horarios cuando corresponde. [F1 Anexo II L69-L3516, encabezados divisionales L72,286,488,690,892,1094,1296,1498,1700,1902,2104,2306,2508,2710,2912,3114,3316]\n\nReconocimiento de diferenciales CCYP, MEM, SLP y PSE en 1, 24, 1 y 1 meses, respectivamente desde diciembre de 2026. [F1 Anexo I XVIII L62-L63]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "CFE",
+      "accion": "Publicar en web, publicar en DOF y comunicar por escrito la publicación a CNE.",
+      "tipo": "Obligación",
+      "condicion": "Según los detonantes y plazos del oficio; cumplimiento web y escrito no acreditado.",
+      "momento": "2, 20 y 5 días hábiles respectivamente según oficio; sin cálculo de vencimientos.",
+      "evidencia": "Anexo II publicado en web, nota DOF y escrito con acuse.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "CFE",
+      "accion": "Aplicar cuadros tarifarios aplicables y verificar correspondencia de categoría, división y unidad.",
+      "tipo": "Obligación",
+      "condicion": "Suministro básico; tarifas máximas y criterios aplicables.",
+      "momento": "Desde 1 diciembre 2026 hasta modificación o sustitución.",
+      "evidencia": "Oficio y Anexo II.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto íntegro SIDOF 5809058",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809058",
+      "localizador": "L0-L18; Oficio, L3-L13, L25-L33; Oficio L25-L26; Anexo I XII-XV, L56-L59; Anexo I XVIII-XXII, L62-L67; Anexo II L69-L3516; Baja California L72-L285; Baja California Sur L286-L487; Bajío L488-L689; Centro Occidente L690-L891; Centro Oriente L892-L1093; Centro Sur L1094-L1295; Golfo Centro L1296-L1497; Golfo Norte L1498-L1699; Jalisco L1700-L1901; Noroeste L1902-L2103; Norte L2104-L2305; Oriente L2306-L2507; Peninsular L2508-L2709; Sureste L2710-L2911; Valle de México Centro L2912-L3113; Valle de México Norte L3114-L3315; Valle de México Sur L3316-L3516; Oficio L26-L33; ficha oficial fecha 28-12-2026; Anexo I XX L65; Oficio L26-L31; Anexo I XX L65; Anexo I XIX-XX, L64-L65; Oficio L27-L31; Anexo II L69-L3516, encabezados divisionales L72,286,488,690,892,1094,1296,1498,1700,1902,2104,2306,2508,2710,2912,3114,3316; Anexo I XVIII L62-L63; Oficio L26, L32-L33; Anexo I XX L65"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2026-12-28. El expediente no incorpora información posterior a ese día.",
+    "No se comprobó la fecha de publicación web de CFE ni la presentación del escrito de cumplimiento ante CNE; no se afirma cumplimiento o incumplimiento. El oficio establece plazos de 2 días hábiles desde notificación, 20 desde el 1 de diciembre para DOF y 5 desde publicación DOF para aviso; no se computa vencimiento por falta de calendario y fecha fehaciente de notificación. Son seguimiento y no condición de aplicación tarifaria.",
+    "El análisis documenta estructura y cobertura del Anexo II y las magnitudes del Anexo I; no certifica facturas ni valida una transcripción integral de importes frente a otra representación.",
+    "La aplicación desde el 1 de diciembre está expresamente establecida y no depende de la difusión en el DOF. Publicación web, publicación DOF y aviso escrito a CNE son obligaciones de publicidad y seguimiento; no se acredita cumplimiento web ni escrito, ni se presume incumplimiento. El DOF del 28 de diciembre acredita la publicación, no su oportunidad legal.",
+    "Huella del expediente · ee9dd2d83340d3a04257ee078a2c2787db8bef10d608788a8bd1ddb3cdb0e5e8"
+  ],
+  "pdf_oficial": null
+}
