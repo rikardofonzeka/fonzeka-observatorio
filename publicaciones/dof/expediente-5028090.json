@@ -1,0 +1,55 @@
+{
+  "codigo_dof": "5028090",
+  "fecha_dof": "2008-01-02",
+  "institucion": "CRE",
+  "titulo": "La CRE publica el objeto de un permiso de almacenamiento subterráneo de gas natural en Veracruz",
+  "tema": "Hidrocarburos · Almacenamiento subterráneo de gas natural",
+  "resumen": "La Comisión Reguladora de Energía publicó la descripción del objeto del permiso G/202/ALM/2007, otorgado a Almacenamiento Subterráneo del Istmo mediante la resolución RES/396/2007. El texto identifica un sistema de acceso abierto en Tuzandépetl, Veracruz.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5028090",
+  "tipo": "Descripción del objeto de un permiso",
+  "contexto": "El encabezado remite a la resolución RES/396/2007, fechada el 30 de octubre de 2007. El texto sitúa el sistema en la localidad de Tuzandépetl, municipio de Ixhuatlán del Sureste, Veracruz.",
+  "cambio": "La publicación da a conocer el objeto del permiso y el alcance de la actividad descrita, desde la recepción del gas natural hasta su entrega en la interconexión con otro sistema.",
+  "alcance": "La descripción identifica al permisionario, la ubicación, el carácter de acceso abierto y las actividades comprendidas. También remite a las condiciones del permiso y al marco regulatorio aplicable.",
+  "vigencia": "no_aplica · La descripción publicada el 2 de enero de 2008 carece de una regla propia de entrada en vigor. La vigencia del permiso G/202/ALM/2007 queda fuera del alcance del expediente.",
+  "actores": [
+    "Comisión Reguladora de Energía · Emite la descripción publicada y figura como autoridad que otorgó el permiso referido.",
+    "Almacenamiento Subterráneo del Istmo, S.A. de C.V. · Titular del permiso identificado en el encabezado."
+  ],
+  "analisis": [
+    {
+      "titulo": "Alcance regulatorio del almacenamiento subterráneo",
+      "texto": "La CRE publicó la descripción del objeto del permiso G/202/ALM/2007 para Almacenamiento Subterráneo del Istmo. El encabezado identifica la resolución RES/396/2007 de 30 de octubre de 2007 como antecedente. [F1 p. 43, título y encabezado de la CRE, oficio SE/3431/2007]\n\nEl sistema descrito era de acceso abierto en domo salino y su ubicación prevista era Tuzandépetl, en Ixhuatlán del Sureste, Veracruz. [F1 p. 43, primer párrafo después del encabezado]\n\nEl alcance descrito comprende recibir, conducir, comprimir, almacenar, extraer y entregar el gas natural en el punto de interconexión con otro sistema. [F1 p. 43, segundo párrafo después del encabezado]\n\nEl aviso remite al marco regulatorio de gas natural y a las condiciones del permiso para el ejercicio de la actividad. [F1 p. 43, tercer párrafo después del encabezado]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Almacenamiento Subterráneo del Istmo, S.A. de C.V.",
+      "accion": "Cotejar el título íntegro y la resolución RES/396/2007 cuando se requiera acreditar las condiciones del permiso o su vigencia.",
+      "tipo": "Verificación",
+      "condicion": "Cuando el análisis se amplíe a vigencia, plazo o condiciones particulares del título.",
+      "momento": "Antes de formular una conclusión sobre esos extremos, con fuentes fechadas hasta el corte.",
+      "evidencia": "Resolución y título del permiso, debidamente identificados.",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "DOF 5028090 · Descripción del objeto del permiso G/202/ALM/2007",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5028090",
+      "localizador": "p. 43, título y encabezado de la CRE, oficio SE/3431/2007; p. 43, título y encabezado de la CRE, oficio SE/3431/2007 y p. 43, primer párrafo después del encabezado; p. 43, título y encabezado de la CRE, oficio SE/3431/2007 y p. 43, segundo párrafo después del encabezado; p. 43, título y encabezado de la CRE, oficio SE/3431/2007; p. 43, primer párrafo después del encabezado; p. 43, segundo párrafo después del encabezado; p. 43, tercer párrafo después del encabezado; p. 43, descripción íntegra desde el encabezado hasta la firma y clave R.- 261249; p. 43, primer párrafo después del encabezado; p. 43, segundo párrafo después del encabezado; p. 43, tercer párrafo después del encabezado"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2008-01-02. El expediente no incorpora información posterior a ese día.",
+    "El análisis se refiere a la descripción del objeto publicada el 2 de enero de 2008. El título íntegro del permiso y la puesta en operación requieren evidencia documental específica.",
+    "El acto documenta el alcance publicado de infraestructura de almacenamiento subterráneo de gas natural. La vigencia y las condiciones particulares requieren cotejar el título íntegro. El estado operativo requiere evidencia independiente.",
+    "Huella del expediente · 209435120a144fda46f69d8f994ab528d2ee7fbc7bd90aba394703c2e9b1ac24"
+  ],
+  "pdf_oficial": null
+}
