@@ -1,0 +1,110 @@
+{
+  "codigo_dof": "5094933",
+  "fecha_dof": "2009-06-18",
+  "institucion": "SENER",
+  "titulo": "El Ejecutivo reglamenta los permisos y el desarrollo de los bioenergéticos",
+  "tema": "Transición energética · Bioenergéticos",
+  "resumen": "El reglamento desarrolla la Ley de Promoción y Desarrollo de los Bioenergéticos en materia de programas, permisos, inicio de operaciones, sustentabilidad y sanciones.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5094933",
+  "tipo": "Reglamento",
+  "contexto": "Se expide en ejercicio de la facultad reglamentaria del Ejecutivo Federal. La ley que desarrolla fue publicada el 1 de febrero de 2008.",
+  "cambio": "Se detallan las autoridades y procedimientos de permisos, la distinción para maíz de origen nacional e importado y el aviso previo de inicio de operaciones.",
+  "alcance": "Comprende programas públicos y sujetos cuyas actividades requieren permiso o aviso conforme al capítulo III. Incluye criterios de protección ambiental y verificación en el ámbito de las autoridades federales.",
+  "vigencia": "prevista · 2009-06-19 · Día siguiente a la publicación del 18 de junio de 2009, conforme al transitorio primero.",
+  "actores": [
+    "Ejecutivo Federal · Emisor del reglamento.",
+    "Comisión Intersecretarial para el Desarrollo de los Bioenergéticos · Coordina y sigue programas en el marco del reglamento.",
+    "Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación · Interviene en permisos y avisos vinculados a insumos y maíz.",
+    "Secretaría de Energía · Autoridad en el régimen de permisos y avisos de su competencia.",
+    "Comisión Reguladora de Energía · Interviene en el otorgamiento de permisos de transporte y distribución por ductos.",
+    "Secretaría de Medio Ambiente y Recursos Naturales · Autoridad ambiental y de sustentabilidad dentro de su competencia.",
+    "Solicitantes y permisionarios de bioenergéticos · Sujetos a los requisitos de su actividad y modalidad."
+  ],
+  "analisis": [
+    {
+      "titulo": "Reglamentación, competencias y programación",
+      "texto": "El Ejecutivo expide un reglamento para desarrollar la ley publicada el 1 de febrero de 2008, con aplicación federal por conducto de SAGARPA, SENER y SEMARNAT. [F1 Preámbulo y artículos 1–3, p. 23; F2 Artículo único del decreto y artículo 1 de la ley, p. 75]\n\nEl reglamento desarrolla programación, convenios, coordinación, reglas para participación social y privada y evaluación periódica de impactos. [F1 Artículos 4–13, pp. 23–25]\n\nEl transitorio primero prevé vigencia desde el día siguiente a la publicación del 18 de junio de 2009, es decir, el 19 de junio de 2009. [F1 Fecha del ejemplar p. 23 y transitorio primero, p. 36]\n\nLos transitorios segundo y cuarto fijan plazos de seis meses desde la vigencia para los instrumentos señalados de SENER y SEMARNAT. El quinto prevé noventa días hábiles desde el día siguiente a la entrada en vigor para los formatos y demás disposiciones de SAGARPA y SENER dentro de su competencia. [F1 Transitorios segundo, cuarto y quinto, p. 36]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "titulo": "Permisos, avisos y control ambiental",
+      "texto": "Para maíz de producción interna, el reglamento exige excedentes y permiso de SAGARPA. Para maíz importado establece un aviso a esa Secretaría y el régimen del artículo 20. [F1 Artículos 14 y 20–23, pp. 25–27; F2 Artículo 11, fracción VIII, p. 77]\n\nSENER otorga los permisos de su competencia. Los de transporte y distribución por ductos se tramitan por conducto de la CRE. Las solicitudes se presentan ante la autoridad competente con los formatos aplicables. [F1 Artículos 14–16 y 25–35, pp. 25–30; F2 Artículos 12 y 24, pp. 77–78 y 81]\n\nEl reglamento regula contenido, vigencia y prórroga de permisos de SENER, así como registros, aviso y constancia de inicio de operaciones. El aviso se presenta a más tardar treinta días hábiles antes del inicio. [F1 Artículos 36–48, pp. 30–33, especialmente artículo 40, p. 31]\n\nEl reglamento contiene reglas de sustentabilidad e impacto ambiental, atribuciones de verificación y criterios de sanción en el ámbito de cada autoridad. [F1 Artículos 49–64, pp. 33–36]",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Solicitantes y permisionarios de bioenergéticos",
+      "accion": "Solicitar a la autoridad competente el permiso que corresponda a la actividad en los formatos aplicables.",
+      "tipo": "Obligación",
+      "condicion": "Cuando la actividad encuadre en las modalidades sujetas a permiso.",
+      "momento": "En el trámite de obtención del permiso aplicable.",
+      "evidencia": "Solicitud, trámite y resolución de la autoridad competente.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "interesado": "Solicitantes y permisionarios de bioenergéticos",
+      "accion": "Presentar a la SENER el aviso de inicio de operaciones y acompañar los documentos exigidos para la modalidad.",
+      "tipo": "Obligación",
+      "condicion": "Para permisionarios sujetos a los artículos 40–44.",
+      "momento": "A más tardar treinta días hábiles antes del inicio de operaciones.",
+      "evidencia": "Aviso, documentos anexos, acuse y constancia de inicio, cuando corresponda.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Secretaría de Medio Ambiente y Recursos Naturales",
+      "accion": "Expedir los instrumentos de sustentabilidad y evaluación de impacto ambiental previstos.",
+      "tipo": "Obligación",
+      "condicion": "De acuerdo con el transitorio cuarto.",
+      "momento": "Dentro de los seis meses siguientes a la entrada en vigor.",
+      "evidencia": "Instrumentos fechados y constancia de su expedición.",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "interesado": "Solicitantes y permisionarios de bioenergéticos",
+      "accion": "Dar aviso a SAGARPA cuando se produzcan o se pretenda producir bioenergéticos a partir de maíz importado.",
+      "tipo": "Obligación",
+      "condicion": "En el supuesto de utilización parcial o total de maíz importado del artículo 20.",
+      "momento": "En el supuesto previsto por dicho artículo.",
+      "evidencia": "Aviso presentado a SAGARPA y documentos que permitan identificar las importaciones.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "DOF 5094933 · Reglamento de la Ley de Promoción y Desarrollo de los Bioenergéticos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5094933",
+      "localizador": "Preámbulo y rúbricas, pp. 23 y 36; Artículo 1 y capítulos II–V, pp. 23–36; Preámbulo y artículo 1, p. 23; Artículos 14–25 y 39–44, pp. 25–27 y 31–32; Artículos 3–15, 20, 24, 40 y 49–64, pp. 23–27 y 31–36; Artículos 1, 14–25, 40–44 y transitorios, pp. 23, 25–27, 31–32 y 36; Encabezado p. 23 y transitorio primero p. 36; Preámbulo y artículos 1–3, p. 23; Artículos 4–13, pp. 23–25; Artículos 14 y 20–23, pp. 25–27; Artículos 14–16 y 25–35, pp. 25–30; Artículos 36–48, pp. 30–33, especialmente artículo 40, p. 31; Artículos 49–64, pp. 33–36; Fecha del ejemplar p. 23 y transitorio primero, p. 36; Transitorios segundo, cuarto y quinto, p. 36"
+    },
+    {
+      "id": "F2",
+      "titulo": "DOF 5029330 · Ley de Promoción y Desarrollo de los Bioenergéticos",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5029330",
+      "localizador": "Artículo único del decreto y artículo 1 de la ley, p. 75; Artículo 11, fracción VIII, p. 77; Artículos 12 y 24, pp. 77–78 y 81"
+    }
+  ],
+  "limites": [
+    "Fecha de corte histórica: 2009-06-18. El expediente no incorpora información posterior a ese día.",
+    "Corte al 18 de junio de 2009. Los plazos se presentan conforme al texto y sus detonantes. La emisión posterior de disposiciones y los permisos, avisos o constancias de cada operador requieren comprobación con documentos propios.",
+    "El reglamento instrumenta la ley y fija requisitos por actividad y autoridad. Su entrada en vigor se prevé para el 19 de junio de 2009. El análisis se circunscribe a la publicación original y a los actos previos expresamente identificados.",
+    "Huella del expediente · 462331b1847fa80f601dfd2786b51eab551e5bb3bc33faf9ad0958a4d654c4ac"
+  ],
+  "pdf_oficial": null
+}
