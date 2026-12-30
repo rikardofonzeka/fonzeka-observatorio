@@ -1,0 +1,62 @@
+{
+  "codigo_dof": "5809157",
+  "fecha_dof": "2026-12-29",
+  "institucion": "SENER",
+  "titulo": "SENER amplía hasta 2028 el régimen transitorio de la NOM-001-CRE/SCFI-2019",
+  "tema": "medición eléctrica y evaluación de la conformidad",
+  "resumen": "El acuerdo modifica los transitorios tercero, cuarto, octavo y noveno: extiende hasta el 30 de junio de 2028 la adquisición, comercialización y uso de medidores y transformadores sin aprobación de modelo o prototipo y certificado; a partir del 1 de julio de 2028 exige instalar equipos conformes, sin perjuicio de la excepción preexistente para existencias adquiridas por transportistas y distribuidores que conserven características metrológicas. Los informes previos al 1 de julio de 2028 podrán utilizarse, sujetos a validación técnica, para certificación o aprobación de modelo.",
+  "url_oficial": "https://sidof.segob.gob.mx/notas/5809157",
+  "tipo": "acuerdo modificatorio de NOM",
+  "contexto": "El acuerdo declara una infraestructura insuficiente de evaluación de conformidad y un proceso de actualización normativa. Es una motivación oficial atribuida a las autoridades, no una constatación independiente de infraestructura instalada.",
+  "cambio": "Las fechas transitorias que vencían el 1 de enero de 2027 se sustituyen por el 30 de junio de 2028 o el 1 de julio de 2028, según el supuesto.",
+  "alcance": "Fabricantes, transportistas, distribuidores, organismos de certificación, laboratorios, unidades de inspección y usuarias finales.",
+  "vigencia": "confirmada · 2026-12-29 · publicación en el DOF",
+  "actores": [
+    "Secretaría de Energía · autoridad normalizadora",
+    "Transportistas y Distribuidores · instalación y uso de equipos conforme al régimen aplicable"
+  ],
+  "analisis": [
+    {
+      "titulo": "Regulación",
+      "texto": "Se modifican los transitorios Tercero, Cuarto, Octavo y Noveno. [F1 L29-L43]\n\nEl plazo de adquisición, comercialización y uso de equipos sin aprobación y certificado llega al 30 de junio de 2028; la instalación conforme a NOM se exige desde el 1 de julio de 2028, con la excepción preexistente para equipos acreditadamente adquiridos antes de esa fecha por transportistas y distribuidores, si conservan sus características metrológicas. [F1 L35-L43]\n\nLos informes de pruebas anteriores al 1 de julio de 2028 podrán utilizarse para certificación previa validación de un organismo acreditado y aprobado, o para aprobación de modelo/prototipo previa validación del Centro Nacional de Metrología. [F1 Cuadro comparativo, transitorios Octavo y Noveno]\n\nLa insuficiencia de infraestructura es la motivación expresada por las autoridades en los considerandos; no se acredita independientemente la capacidad instalada. [F1 Considerandos sobre infraestructura y actualización normativa]",
+      "fuentes": [
+        "F1"
+      ]
+    },
+    {
+      "titulo": "Operación sectorial",
+      "texto": "El plazo de adquisición, comercialización y uso de equipos sin aprobación y certificado llega al 30 de junio de 2028; la instalación conforme a NOM se exige desde el 1 de julio de 2028, con la excepción preexistente para equipos acreditadamente adquiridos antes de esa fecha por transportistas y distribuidores, si conservan sus características metrológicas. [F1 L35-L43]\n\nLos informes de pruebas anteriores al 1 de julio de 2028 podrán utilizarse para certificación previa validación de un organismo acreditado y aprobado, o para aprobación de modelo/prototipo previa validación del Centro Nacional de Metrología. [F1 Cuadro comparativo, transitorios Octavo y Noveno]",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "interesado": "Transportistas y Distribuidores",
+      "accion": "Verificar la conformidad de equipos antes de su instalación conforme al régimen transitorio aplicable",
+      "tipo": "Verificación",
+      "condicion": "Desde el 1 de julio de 2028, con la excepción prevista para equipos adquiridos previamente",
+      "momento": "A partir del 1 de julio de 2028",
+      "evidencia": "F1, transitorio Cuarto",
+      "fuentes": [
+        "F1"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F1",
+      "titulo": "Texto íntegro SIDOF de la publicación 5809157",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5809157",
+      "localizador": "L0-L2; L29-L48; L13-L22; L35-L43; L13-L18; L29-L50; L46-L50; L29-L43; Cuadro comparativo, transitorios Octavo y Noveno; Considerandos sobre infraestructura y actualización normativa"
+    }
+  ],
+  "limites": [
+    "Fecha de corte del análisis ordinario: 2026-12-29.",
+    "La infraestructura de evaluación de conformidad se describe exclusivamente según los considerandos del acuerdo; no se afirma una comprobación externa independiente de su capacidad real. Esta medición externa no es necesaria para acreditar la modificación normativa ni sus fechas.",
+    "El acuerdo entra en vigor el 29 de diciembre de 2026 y difiere la exigibilidad de las obligaciones transitorias en los supuestos indicados. La fecha de entrada en vigor no debe confundirse con las nuevas fechas de exigibilidad.",
+    "Huella del expediente · 5939563f9a1f7b514cb667ad6577ce257e101ea98401ccc1e544cf9341a7996b"
+  ],
+  "pdf_oficial": null
+}

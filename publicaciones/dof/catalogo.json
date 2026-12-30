@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "tema": "medición eléctrica y evaluación de la conformidad",
+      "fecha_dof": "2026-12-29",
+      "url_oficial": "https://sidof.segob.gob.mx/notas/5809157",
+      "codigo_dof": "5809157",
+      "resumen": "El acuerdo modifica los transitorios tercero, cuarto, octavo y noveno: extiende hasta el 30 de junio de 2028 la adquisición, comercialización y uso de medidores y transformadores sin aprobación de modelo o prototipo y certificado; a partir del 1 de julio de 2028 exige instalar equipos conformes, sin perjuicio de la excepción preexistente para existencias adquiridas por transportistas y distribuidores que conserven características metrológicas. Los informes previos al 1 de julio de 2028 podrán utilizarse, sujetos a validación técnica, para certificación o aprobación de modelo.",
+      "institucion": "SENER",
+      "titulo": "SENER amplía hasta 2028 el régimen transitorio de la NOM-001-CRE/SCFI-2019"
+    },
+    {
       "url_oficial": "https://sidof.segob.gob.mx/notas/5809058",
       "codigo_dof": "5809058",
       "tema": "tarifas de suministro básico",
