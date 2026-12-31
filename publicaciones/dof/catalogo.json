@@ -2,6 +2,15 @@
   "schema": 2,
   "expedientes": [
     {
+      "url_oficial": "https://dof.gob.mx/nota_detalle.php?codigo=5809900&fecha=30/12/2026",
+      "tema": "ENE-05 Medio ambiente y sostenibilidad energética; ENE-01 Sector eléctrico; ENE-02 Hidrocarburos; ENE-03 Transición energética.",
+      "fecha_dof": "2026-12-30",
+      "titulo": "Nueva Ley General de Protección Ecológica y Justicia Ambiental: alcance para la planeación y los proyectos energéticos",
+      "codigo_dof": "5809900",
+      "institucion": "PRES",
+      "resumen": "El decreto establece un nuevo marco general ambiental con efectos directos y condicionados para la industria eléctrica, los hidrocarburos, los biocombustibles, la geotermia y la planeación de energías limpias. La disposición de entrada en vigor está prevista para el 31 de diciembre de 2026. El análisis tiene corte en la fecha de publicación; no acredita implementación posterior."
+    },
+    {
       "tema": "medición eléctrica y evaluación de la conformidad",
       "fecha_dof": "2026-12-29",
       "url_oficial": "https://sidof.segob.gob.mx/notas/5809157",
